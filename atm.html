@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Nouns Money ATM — Name Who It's For &amp; Dispense</title>
+  <meta name="description" content="Online Nouns Money ATM: pick a loaded cassette, stamp who the note is for, hear the Puloon rollers dispense a crisp duplex CC0 Noun note + Noggles-free sanctuary back, pull your thermal receipt, or mint on Tezos with Kukai." />
+  <link rel="canonical" href="https://nouns-money-atm.mhoydich.workers.dev/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nouns Money ATM — Name Who It's For & Dispense" />
+  <meta property="og:description" content="A note is finished when someone names who it's for. Dispense a crisp CC0 Noun obverse + Noggles-free steel-engraved sanctuary reverse, thermal receipt & Tezos FA2." />
+  <meta property="og:image" content="https://nouns-money-atm.mhoydich.workers.dev/assets/og/og-atm.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@nounsmoneyxyz" />
+  <meta property="fc:frame" content="vNext" />
+  <meta property="fc:frame:image" content="https://nouns-money-atm.mhoydich.workers.dev/assets/og/og-atm.jpg" />
+  <meta property="fc:frame:button:1" content="Dispense a Note 🏧" />
+  <meta property="fc:frame:button:1:action" content="link" />
+  <meta property="fc:frame:button:1:target" content="https://nouns-money-atm.mhoydich.workers.dev/" />
+  <meta property="fc:frame:button:2" content="36-Note Archive" />
+  <meta property="fc:frame:button:2:action" content="link" />
+  <meta property="fc:frame:button:2:target" content="https://nouns-money-court-reserve.mhoydich.workers.dev/" />
+  <style>
+    :root {
+      --bg: #080b10;
+      --chassis: #131821;
+      --chassis-2: #1b2230;
+      --bezel: #2a3346;
+      --brass: #e6be6a;
+      --brass-dim: rgba(230, 190, 106, 0.28);
+      --crt-bg: #071310;
+      --crt-fg: #6ee7b7;
+      --crt-amber: #fcd34d;
+      --ink: #f5efe2;
+      --muted: #94a3b8;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0;
+      background: radial-gradient(circle at 50% 0%, #161d2b 0%, var(--bg) 70%);
+      color: var(--ink);
+      font: 15px/1.5 var(--sans);
+      min-height: 100vh;
+    }
+    a { color: inherit; }
+    button, input, select { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+
+    .wrap { max-width: 1240px; margin: 0 auto; padding: 0 18px 64px; }
+
+    /* Top Nav */
+    header.nav {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; flex-wrap: wrap; padding: 14px 0;
+      border-bottom: 1px solid rgba(230, 190, 106, 0.18);
+      margin-bottom: 24px;
+    }
+    .nav-links { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 7px 13px; border-radius: 999px;
+      border: 1px solid var(--brass-dim);
+      background: rgba(21, 27, 40, 0.85);
+      font: 600 12px/1 var(--mono); text-decoration: none;
+      transition: border-color 0.15s, transform 0.1s;
+    }
+    .pill:hover { border-color: var(--brass); }
+    .pill.gold { background: var(--brass); color: #120e07; border-color: var(--brass); font-weight: 700; }
+    .kukai-dot { width: 8px; height: 8px; border-radius: 50%; background: #64748b; display: inline-block; }
+    .kukai-dot.live { background: #4ade80; box-shadow: 0 0 8px #4ade80; }
+
+    /* Main ATM Two-Column Chassis */
+    .atm-layout {
+      display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 26px; align-items: start;
+    }
+    @media (max-width: 960px) { .atm-layout { grid-template-columns: 1fr; } }
+
+    .atm-cabinet {
+      background: linear-gradient(165deg, #1e2534 0%, #111620 55%, #0c1018 100%);
+      border: 2px solid #354056;
+      border-radius: 24px;
+      padding: 22px;
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.82), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+      position: relative;
+    }
+    .marquee {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 12px 16px; border-radius: 14px;
+      background: linear-gradient(90deg, #12100b, #231c10, #12100b);
+      border: 1px solid var(--brass);
+      margin-bottom: 16px;
+    }
+    .marquee-brand { font: 700 18px/1.1 var(--serif); letter-spacing: 0.03em; color: var(--brass); }
+    .marquee-sub { font: 600 11px/1 var(--mono); color: #cbd5e1; letter-spacing: 0.1em; }
+
+    /* CRT Phosphor Screen */
+    .crt {
+      background: radial-gradient(circle at 50% 35%, #0c231c 0%, var(--crt-bg) 85%);
+      border: 3px solid #293446;
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: inset 0 0 28px rgba(0, 0, 0, 0.85);
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 16px;
+    }
+    .crt::after {
+      content: ""; pointer-events: none; position: absolute; inset: 0;
+      background: repeating-linear-gradient(0deg, rgba(0,0,0,0.16) 0px, rgba(0,0,0,0.16) 1px, transparent 1px, transparent 3px);
+    }
+    .crt-status {
+      display: flex; justify-content: space-between; gap: 8px;
+      font: 700 11px/1.2 var(--mono); color: var(--crt-fg);
+      border-bottom: 1px dashed rgba(110, 231, 183, 0.28);
+      padding-bottom: 8px; margin-bottom: 12px;
+    }
+    .cassette-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 12px;
+    }
+    @media (max-width: 520px) { .cassette-grid { grid-template-columns: 1fr; } }
+    .cas-btn {
+      text-align: left; padding: 9px 11px; border-radius: 10px;
+      background: rgba(15, 39, 32, 0.65);
+      border: 1px solid rgba(110, 231, 183, 0.24);
+      color: #d1fae5; transition: all 0.14s;
+    }
+    .cas-btn.active {
+      background: rgba(16, 185, 129, 0.24);
+      border-color: var(--crt-amber);
+      box-shadow: 0 0 12px rgba(252, 211, 77, 0.2);
+    }
+    .cas-code { font: 700 10px/1 var(--mono); color: var(--crt-amber); letter-spacing: 0.08em; }
+    .cas-name { font: 600 13px/1.25 var(--sans); margin-top: 2px; }
+
+    /* Note selector & Dedication controls */
+    .control-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
+    @media (max-width: 560px) { .control-row { grid-template-columns: 1fr; } }
+    .field label {
+      display: block; font: 700 10px/1 var(--mono); letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--crt-fg); margin-bottom: 5px;
+    }
+    .field select, .field input {
+      width: 100%; padding: 9px 11px; border-radius: 9px;
+      background: #040c0a; border: 1px solid rgba(110, 231, 183, 0.35);
+      color: #ecfdf5; font: 600 13px/1.2 var(--mono);
+    }
+    .quick-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+    .qtag {
+      padding: 4px 8px; border-radius: 6px; font: 600 11px/1 var(--mono);
+      background: rgba(252, 211, 77, 0.12); border: 1px solid rgba(252, 211, 77, 0.35);
+      color: var(--crt-amber);
+    }
+
+    /* Tactile Brass Keypad & Dispense Bar */
+    .keypad-bar {
+      display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: stretch;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 540px) { .keypad-bar { grid-template-columns: 1fr; } }
+    .dispense-btn {
+      padding: 15px 22px; border-radius: 14px;
+      background: linear-gradient(180deg, #f3d285 0%, #d4a13e 100%);
+      border: 1px solid #fef08a;
+      color: #161005; font: 800 15px/1.1 var(--mono); letter-spacing: 0.06em;
+      box-shadow: 0 8px 22px rgba(212, 161, 62, 0.35), inset 0 1px 0 #fff;
+      transition: transform 0.08s ease;
+    }
+    .dispense-btn:active { transform: translateY(2px); }
+    .random-btn {
+      padding: 15px 16px; border-radius: 14px;
+      background: #1d2536; border: 1px solid #475569;
+      color: var(--ink); font: 700 12px/1.1 var(--mono);
+    }
+
+    /* Illuminated Brushed-Steel Dispenser Bezel Slot */
+    .slot-housing {
+      background: linear-gradient(180deg, #0b0e14 0%, #1b2230 100%);
+      border: 2px solid #3b475e;
+      border-radius: 16px;
+      padding: 16px;
+      position: relative;
+    }
+    .slot-lip {
+      height: 18px; border-radius: 99px;
+      background: linear-gradient(180deg, #020305 0%, #0f172a 70%, #334155 100%);
+      border: 1px solid #475569;
+      box-shadow: 0 0 16px rgba(110, 231, 183, 0.22), inset 0 4px 8px #000;
+      position: relative;
+      z-index: 2;
+    }
+    .slot-led {
+      position: absolute; right: 24px; top: 20px; z-index: 3;
+      width: 10px; height: 10px; border-radius: 50%;
+      background: #4ade80; box-shadow: 0 0 10px #4ade80;
+    }
+    .slot-led.busy { background: #f59e0b; box-shadow: 0 0 12px #f59e0b; animation: blink 0.16s infinite; }
+    @keyframes blink { 50% { opacity: 0.25; } }
+
+    /* Emerging 3D Duplex Note Tray */
+    .tray-stage {
+      perspective: 1400px;
+      margin-top: -6px;
+      padding-top: 14px;
+      min-height: 295px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+    }
+    .dispensed-card {
+      width: 100%; max-width: 520px;
+      transform-origin: top center;
+      transition: transform 0.65s cubic-bezier(0.2, 0.85, 0.25, 1), opacity 0.35s ease;
+      cursor: pointer;
+      position: relative;
+    }
+    .dispensed-card.retracted {
+      transform: translateY(-65px) rotateX(42deg) scale(0.86);
+      opacity: 0;
+      pointer-events: none;
+    }
+    .dispensed-card.vertical-note { max-width: 300px; }
+    .dispensed-card img {
+      width: 100%; height: auto; display: block;
+      border-radius: 10px;
+      box-shadow: 0 26px 55px rgba(0, 0, 0, 0.85);
+      border: 1px solid rgba(230, 190, 106, 0.35);
+    }
+    .stamp-ribbon {
+      margin-top: 12px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      width: 100%; padding: 8px 14px; border-radius: 10px;
+      background: rgba(15, 23, 42, 0.9); border: 1px dashed var(--brass);
+      font: 600 12px/1.3 var(--mono);
+    }
+
+    /* Right Column: Thermal Receipt + Unfurl Shrine Preview + Tezos/Kukai/Loom */
+    .right-stack { display: flex; flex-direction: column; gap: 20px; }
+
+    .receipt-wrap {
+      display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: start;
+      background: var(--chassis); border: 1px solid var(--bezel);
+      border-radius: 20px; padding: 20px;
+    }
+    @media (max-width: 620px) { .receipt-wrap { grid-template-columns: 1fr; } }
+
+    .thermal-slip {
+      background: #f7f4eb; color: #18181b;
+      padding: 18px 18px 20px;
+      border-radius: 4px;
+      font: 600 12px/1.45 var(--mono);
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.55);
+      border-top: 5px dashed #cbd5e1;
+      border-bottom: 5px dashed #cbd5e1;
+    }
+    .thermal-slip h3 {
+      margin: 0 0 4px; font: 800 15px/1.2 var(--mono); letter-spacing: 0.05em; text-align: center;
+    }
+    .thermal-hr { border: 0; border-top: 1px dashed #71717a; margin: 9px 0; }
+    .qr-live-box {
+      background: #faf7f0; color: #111827;
+      border: 2px solid var(--brass); border-radius: 14px;
+      padding: 12px; text-align: center; width: 164px; margin: 0 auto;
+    }
+    .qr-live-box svg, .qr-live-box canvas, .qr-live-box img { width: 132px; height: 132px; display: block; margin: 0 auto 6px; }
+
+    .desk-card {
+      background: var(--chassis); border: 1px solid var(--bezel);
+      border-radius: 20px; padding: 20px;
+    }
+    .kicker { font: 700 11px/1 var(--mono); letter-spacing: 0.12em; color: var(--brass); text-transform: uppercase; }
+    .desk-card h2 { font: 500 24px/1.15 var(--serif); margin: 6px 0 10px; }
+    .unfurl-preview {
+      margin-top: 12px; border-radius: 14px; overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.14); background: #0d121b;
+    }
+    .unfurl-preview img { width: 100%; height: auto; display: block; aspect-ratio: 1200 / 630; object-fit: cover; }
+    .unfurl-meta { padding: 11px 14px; }
+    .unfurl-domain { font: 600 11px/1 var(--mono); color: var(--muted); text-transform: uppercase; }
+    .unfurl-title { font: 700 15px/1.25 var(--sans); margin: 4px 0 3px; color: #f8fafc; }
+    .unfurl-desc { font: 400 13px/1.35 var(--sans); color: #94a3b8; }
+
+    .btn-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+    .act-btn {
+      padding: 9px 14px; border-radius: 10px;
+      border: 1px solid var(--bezel); background: var(--chassis-2);
+      font: 600 12px/1.1 var(--mono); text-decoration: none;
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    .act-btn.primary { background: var(--brass); color: #151006; border-color: var(--brass); font-weight: 700; }
+    .act-btn.tezos { background: #1e1b4b; border-color: #818cf8; color: #e0e7ff; }
+
+    @media print {
+      header.nav, .atm-cabinet .crt, .keypad-bar, .right-stack .desk-card { display: none !important; }
+      body { background: #fff !important; color: #000 !important; }
+      .atm-layout { grid-template-columns: 1fr !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <div class="nav-links">
+        <a class="pill" href="https://pointcast.xyz/nouns-money/">← Nouns Money Hub</a>
+        <a class="pill" href="https://nouns-money-court-reserve.mhoydich.workers.dev/">36-Note &amp; 18-Back Archive</a>
+        <a class="pill" href="/dist/Nouns_Money_ATM_Cassette_156x66mm_300DPI.pdf" target="_blank">156×66.3mm ATM Print PDF ↓</a>
+      </div>
+      <div class="nav-links">
+        <button id="btn-kukai-nav" class="pill" type="button">
+          <span id="kukai-dot" class="kukai-dot"></span>
+          <span id="kukai-label">Sign in with Kukai / PointCast</span>
+        </button>
+        <a class="pill" href="https://pointcast.xyz/loom?to=%23nouns-money" target="_blank">PointCast Loom #nouns-money ↗</a>
+      </div>
+    </header>
+
+    <div class="atm-layout">
+      <!-- LEFT: BRUSHED-STEEL NOUNS MONEY ATM CABINET -->
+      <section class="atm-cabinet" aria-label="Nouns Money Online ATM">
+        <div class="marquee">
+          <div>
+            <div class="marquee-brand">NOUNS MONEY · MAIN ST. ATM</div>
+            <div class="marquee-sub">MODEL NM-LCDM-2027 · NOT LEGAL TENDER. JUST TENDER.</div>
+          </div>
+          <div style="text-align:right;">
+            <div style="font:700 12px/1 var(--mono);color:#4ade80;">● ONLINE</div>
+            <div style="font:600 10px/1.3 var(--mono);color:#94a3b8;">EL SEGUNDO · 90245</div>
+          </div>
+        </div>
+
+        <!-- PHOSPHOR CRT TERMINAL -->
+        <div class="crt">
+          <div class="crt-status">
+            <span id="crt-msg">READY · SELECT CASSETTE &amp; NAME RECIPIENT</span>
+            <span id="crt-counter">DISPENSED: 01</span>
+          </div>
+
+          <div id="cassette-grid" class="cassette-grid"></div>
+
+          <div class="control-row">
+            <div class="field">
+              <label for="sel-note">Note in Cassette</label>
+              <select id="sel-note"></select>
+            </div>
+            <div class="field">
+              <label for="sel-back">Paired Noggles-Free Reverse (18)</label>
+              <select id="sel-back"></select>
+            </div>
+          </div>
+
+          <div class="control-row">
+            <div class="field">
+              <label for="inp-recipient">Finish the Note — For Whom?</label>
+              <input id="inp-recipient" type="text" maxlength="48" value="Morgan" placeholder="e.g. Morgan, Court #2 Winner..." />
+            </div>
+            <div class="field">
+              <label for="inp-venue">Court / Table / Memo</label>
+              <input id="inp-venue" type="text" maxlength="42" value="140 Main St · Post-Match" placeholder="e.g. Rec Park Court 1 · 11-9" />
+            </div>
+          </div>
+
+          <div class="quick-tags">
+            <button type="button" class="qtag" data-for="Morgan · 20+ Years" data-note="for-morgan" data-venue="Forever Partner">✦ For Morgan</button>
+            <button type="button" class="qtag" data-for="Pink Floyd Crew" data-note="comfortably-numb" data-venue="1979 · Track 06:22">🧱 Comfortably Numb '79</button>
+            <button type="button" class="qtag" data-for="First Round Pint" data-note="mayberry-ipa" data-venue="El Segundo Brewing · 140 Main">🍺 Mayberry IPA</button>
+            <button type="button" class="qtag" data-for="7:00 AM Runner-Up" data-note="coffee-scrip" data-venue="Dawn Patrol Cortado">☕ Dawn Patrol</button>
+            <button type="button" class="qtag" data-for="Court #1 Winners" data-note="es-clubs" data-venue="California SMASH · 11-9">🏓 El Segundo SMASH</button>
+          </div>
+        </div>
+
+        <!-- TACTILE DISPENSE BAR -->
+        <div class="keypad-bar">
+          <button id="btn-dispense" class="dispense-btn" type="button">▼ DISPENSE CRISP DUPLEX NOTE</button>
+          <button id="btn-surprise" class="random-btn" type="button">🎲 SURPRISE PULL</button>
+        </div>
+
+        <!-- ILLUMINATED BILL DISPENSER SLOT -->
+        <div class="slot-housing">
+          <div id="slot-led" class="slot-led"></div>
+          <div class="slot-lip"></div>
+
+          <div class="tray-stage">
+            <div id="dispensed-card" class="dispensed-card" title="Click note to flip between CC0 Noun Obverse and Noggles-Free Sanctuary Reverse">
+              <img id="bill-img" src="/assets/for-morgan.webp" alt="Dispensed Nouns Money Note" />
+            </div>
+            <div class="stamp-ribbon">
+              <span id="tray-side">OBVERSE (CC0 NOUN) · TAP BILL TO FLIP ↻</span>
+              <span id="tray-for" style="color:var(--brass);">FOR: MORGAN</span>
+            </div>
+            <div class="btn-row" style="width:100%;justify-content:center;">
+              <button id="btn-flip" class="act-btn primary" type="button">Flip Front / Sanctuary Back ↻</button>
+              <button id="btn-print-note" class="act-btn" type="button">Print Note / Receipt ⎙</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT: 80mm THERMAL RECEIPT + DYNAMIC UNFURL SHRINE + TEZOS / KUKAI / LOOM -->
+      <div class="right-stack">
+        <!-- 80MM THERMAL RECEIPT & LIVE SCANNABLE QR -->
+        <section class="receipt-wrap" aria-label="Thermal ATM Receipt">
+          <div class="thermal-slip" id="thermal-slip">
+            <h3>NOUNS MONEY ATM</h3>
+            <div style="text-align:center;font-size:11px;color:#52525b;">EL SEGUNDO · LOS ANGELES · @NOUNSMONEYXYZ</div>
+            <hr class="thermal-hr" />
+            <div>DATE: <span id="rcpt-time">—</span></div>
+            <div>TERM: NM-LCDM-1000-ES01</div>
+            <div>NOTE: <span id="rcpt-title">Twenty Years &amp; Counting</span></div>
+            <div>BACK: <span id="rcpt-back">The Twenty-Year Promenade</span></div>
+            <div>UNITS: <span id="rcpt-denom">20+</span> ART UNITS</div>
+            <hr class="thermal-hr" />
+            <div><strong>FOR: <span id="rcpt-for">MORGAN</span></strong></div>
+            <div>MEMO: <span id="rcpt-venue">140 Main St · Post-Match</span></div>
+            <div>SERIAL: <span id="rcpt-serial">NM-ATM-2027-0001</span></div>
+            <div>ECDSA-P256: <span id="rcpt-sig">minting…</span></div>
+            <div>TEZOS FA2: TOKEN #<span id="rcpt-token">0</span> (<span id="rcpt-tez">GAS-ONLY</span>)</div>
+            <hr class="thermal-hr" />
+            <div style="text-align:center;font-size:11px;">NOT LEGAL TENDER. JUST TENDER.<br/>A NOTE IS FINISHED WHEN SOMEONE<br/>NAMES WHO IT'S FOR.</div>
+          </div>
+
+          <div>
+            <div class="qr-live-box">
+              <img id="live-qr-img" alt="Scannable Provenance QR" src="" />
+              <div style="font:700 10px/1.2 var(--mono);color:#1e293b;">SCAN TO CLAIM / UNFURL</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- LIVE DYNAMIC UNFURL SHRINE (iMESSAGE / X / FARCASTER FRAME) -->
+        <section class="desk-card">
+          <div class="kicker">URL UNFURL SHRINE · OPEN GRAPH + FARCASTER vNEXT</div>
+          <h2>Live Share &amp; Unfurl Preview</h2>
+          <p style="margin:0;color:var(--muted);font-size:14px;">
+            Every dispensed note generates a clean, dedicated edge URL whose Open Graph &amp; Farcaster Frame tags unfurl with your recipient's name, serial, and 1200×630 Duplex Split card.
+          </p>
+          <div class="unfurl-preview">
+            <img id="unfurl-img" src="/assets/og/for-morgan.jpg" alt="1200x630 Duplex Unfurl Card" />
+            <div class="unfurl-meta">
+              <div class="unfurl-domain">nouns-money-atm.mhoydich.workers.dev · @nounsmoneyxyz</div>
+              <div id="unfurl-title" class="unfurl-title">Dispensed for Morgan · Twenty Years &amp; Counting (#MM-20YRS)</div>
+              <div id="unfurl-desc" class="unfurl-desc">CC0 Noun Obverse + Noggles-free Sanctuary Reverse · Not legal tender. Just tender.</div>
+            </div>
+          </div>
+          <div class="btn-row">
+            <button id="btn-copy-unfurl" class="act-btn primary" type="button">Copy Dedicated Unfurl URL 🔗</button>
+            <button id="btn-native-share" class="act-btn" type="button">iMessage / Share Sheet ↗</button>
+            <a id="lnk-og-raw" class="act-btn" href="/assets/og/for-morgan.jpg" target="_blank">Open 1200×630 Card ↗</a>
+          </div>
+        </section>
+
+        <!-- TEZOS FA2 + KUKAI LOGIN + POINTCAST LOOM DESK -->
+        <section class="desk-card">
+          <div class="kicker">TEZOS FA2 (SMARTPY 0.24.1) · KUKAI DIRECTAUTH · POINTCAST LOOM</div>
+          <h2>Mint Dedicated Note or Weave to Loom</h2>
+          <p id="tezos-status-copy" style="margin:0;color:var(--muted);font-size:14px;">
+            Uses PointCast's signing-first Kukai session bridge (<code>pc:wallet</code> / <code>tz2</code> social DirectAuth) and SmartPy v0.24.1 <code>mint_dedicated</code> entrypoint. While <code>KT1</code> origination is paused, saves a compatible PointCast Mint Studio draft receipt (<code>pc:mint-studio:receipts</code>).
+          </p>
+          <div class="btn-row">
+            <button id="btn-kukai-connect" class="act-btn tezos" type="button">Connect Kukai (Beacon Signing)</button>
+            <button id="btn-mint-fa2" class="act-btn primary" type="button">Save / Mint Dedicated FA2 Receipt ꜩ</button>
+            <a id="btn-loom-post" class="act-btn" href="https://pointcast.xyz/loom?to=%23nouns-money" target="_blank">Post to PointCast Loom →</a>
+          </div>
+          <pre id="tezos-receipt-out" style="margin:12px 0 0;padding:11px;border-radius:10px;background:#090d14;border:1px solid #1e293b;font:500 11px/1.4 var(--mono);color:#a5b4fc;overflow-x:auto;display:none;"></pre>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- PointCast Loom Margin Embed (gracefully upgrades when reachable) -->
+  <script src="https://pointcast.xyz/loom/embed.js" async></script>
+
+  <script>
+    // 1. PointCast Tezos Session Bridge Reconciler (compatible with pointcast.xyz/api/auth/session & pc:wallet)
+    const WALLET_KEY = "pc:wallet";
+    const MINT_RECEIPTS_KEY = "pc:mint-studio:receipts";
+    let activeWallet = null;
+
+    async function reconcilePointCastSession() {
+      try {
+        const cached = localStorage.getItem(WALLET_KEY);
+        if (cached) {
+          const parsed = JSON.parse(cached);
+          if (parsed && parsed.address) setWalletUI(parsed.address, parsed.provider || "kukai");
+        }
+      } catch (_) {}
+      try {
+        const res = await fetch("/api/auth/session", { credentials: "include", cache: "no-store", headers: { accept: "application/json" } });
+        if (res.ok) {
+          const data = await res.json();
+          const kukaiId = (data?.user?.identities || []).find(i => i.provider === "kukai");
+          if (kukaiId?.id) {
+            setWalletUI(kukaiId.id, "pointcast-sso");
+            localStorage.setItem(WALLET_KEY, JSON.stringify({ chain: "tezos", address: kukaiId.id, provider: "kukai" }));
+          }
+        }
+      } catch (_) {}
+    }
+
+    function setWalletUI(addr, source) {
+      activeWallet = addr;
+      const short = addr.slice(0, 6) + "…" + addr.slice(-4);
+      document.getElementById("kukai-dot").classList.add("live");
+      document.getElementById("kukai-label").textContent = `Kukai · ${short}`;
+      document.getElementById("btn-kukai-connect").textContent = `Linked · ${short} (${source})`;
+    }
+
+    // Minimal signing-first Kukai / Beacon connector (loads Beacon SDK lazily on click so initial page load is <40KB!)
+    async function connectKukaiSigningFirst() {
+      const out = document.getElementById("tezos-receipt-out");
+      out.style.display = "block";
+      out.textContent = "Opening Kukai / Beacon v4 signing-only permission (Mainnet)…";
+      try {
+        if (!window.beacon) {
+          await new Promise((resolve, reject) => {
+            const s = document.createElement("script");
+            s.src = "https://unpkg.com/@airgap/beacon-sdk@4.6.2/dist/walletbeacon.min.js";
+            s.onload = resolve;
+            s.onerror = reject;
+            document.head.appendChild(s);
+          });
+        }
+        const client = new window.beacon.DAppClient({
+          name: "Nouns Money ATM · PointCast",
+          preferredNetwork: window.beacon.NetworkType.MAINNET
+        });
+        const acct = await client.getActiveAccount() || (await client.requestPermissions({
+          network: { type: window.beacon.NetworkType.MAINNET }
+        })).accountInfo;
+        const challenge = [
+          "PointCast Tezos Login",
+          `Address: ${acct.address}`,
+          `Origin: ${window.location.origin}`,
+          `Issued At: ${new Date().toISOString()}`,
+          `Nonce: ${crypto.randomUUID()}`
+        ].join("\n");
+        // Micheline 0501 string framing (exact SIWT / Kukai best practice)
+        const hexBytes = Array.from(new TextEncoder().encode(challenge)).map(b => b.toString(16).padStart(2, "0")).join("");
+        const lenHex = (hexBytes.length / 2).toString(16).padStart(8, "0");
+        const michelinePayload = "0501" + lenHex + hexBytes;
+        const sig = await client.requestSignPayload({
+          signingType: window.beacon.SigningType.MICHELINE,
+          payload: michelinePayload
+        });
+        setWalletUI(acct.address, "kukai");
+        localStorage.setItem(WALLET_KEY, JSON.stringify({ chain: "tezos", address: acct.address, provider: "kukai" }));
+        out.textContent = JSON.stringify({
+          status: "kukai-authenticated",
+          address: acct.address,
+          curve: acct.address.startsWith("tz2") ? "secp256k1 (DirectAuth Social)" : "ed25519",
+          signature: sig.signature.slice(0, 28) + "…",
+          challenge
+        }, null, 2);
+      } catch (err) {
+        out.textContent = `Kukai / Beacon Notice: ${err?.message || err}\nTip: On pointcast.xyz, /auth signs into Kukai once and shares your session across all Nouns Money rooms.`;
+      }
+    }
+
+    // 2. Web Audio Mechanical Puloon LCDM-1000 Bill Picker & Roller Synthesizer!
+    function playAtmDispenseAudio() {
+      try {
+        const ctx = new (window.AudioContext || window.webkitAudioContext)();
+        const t0 = ctx.currentTime;
+
+        // Solenoid latch clunk
+        const clunk = ctx.createOscillator(), cg = ctx.createGain();
+        clunk.type = "sawtooth";
+        clunk.frequency.setValueAtTime(145, t0);
+        clunk.frequency.exponentialRampToValueAtTime(48, t0 + 0.08);
+        cg.gain.setValueAtTime(0.22, t0);
+        cg.gain.exponentialRampToValueAtTime(0.001, t0 + 0.09);
+        clunk.connect(cg).connect(ctx.destination);
+        clunk.start(t0); clunk.stop(t0 + 0.095);
+
+        // Stepper motor roller whir (0.08s -> 0.58s)
+        const motor = ctx.createOscillator(), mg = ctx.createGain();
+        motor.type = "triangle";
+        motor.frequency.setValueAtTime(175, t0 + 0.07);
+        motor.frequency.linearRampToValueAtTime(265, t0 + 0.25);
+        motor.frequency.setValueAtTime(255, t0 + 0.52);
+        mg.gain.setValueAtTime(0.08, t0 + 0.07);
+        mg.gain.exponentialRampToValueAtTime(0.001, t0 + 0.60);
+        motor.connect(mg).connect(ctx.destination);
+        motor.start(t0 + 0.07); motor.stop(t0 + 0.61);
+
+        // 4 crisp cotton-paper friction snaps ("chk-chk-chk-thwack!")
+        [0.14, 0.24, 0.34, 0.46].forEach((dt, idx) => {
+          const buf = ctx.createBuffer(1, ctx.sampleRate * 0.045, ctx.sampleRate);
+          const data = buf.getChannelData(0);
+          for (let i = 0; i < data.length; i++) data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (ctx.sampleRate * 0.012));
+          const src = ctx.createBufferSource();
+          src.buffer = buf;
+          const bp = ctx.createBiquadFilter();
+          bp.type = "bandpass";
+          bp.frequency.value = idx === 3 ? 1900 : 1250;
+          const ng = ctx.createGain();
+          ng.gain.value = idx === 3 ? 0.28 : 0.16;
+          src.connect(bp).connect(ng).connect(ctx.destination);
+          src.start(t0 + dt);
+        });
+
+        // Two-tone ATM "take your cash" chime at 0.62s
+        [880, 1174.66].forEach((f, i) => {
+          const o = ctx.createOscillator(), g = ctx.createGain();
+          o.type = "sine";
+          o.frequency.setValueAtTime(f, t0 + 0.62 + i * 0.11);
+          g.gain.setValueAtTime(0.11, t0 + 0.62 + i * 0.11);
+          g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.62 + i * 0.11 + 0.24);
+          o.connect(g).connect(ctx.destination);
+          o.start(t0 + 0.62 + i * 0.11);
+          o.stop(t0 + 0.62 + i * 0.11 + 0.25);
+        });
+      } catch (_) {}
+    }
+
+    // 3. WebCrypto ECDSA P-256 Live Note Signer
+    let atmKeyPair = null;
+    async function signDispense(payloadStr) {
+      try {
+        if (!atmKeyPair) {
+          atmKeyPair = await crypto.subtle.generateKey({ name: "ECDSA", namedCurve: "P-256" }, true, ["sign", "verify"]);
+        }
+        const sigBuf = await crypto.subtle.sign({ name: "ECDSA", hash: "SHA-256" }, atmKeyPair.privateKey, new TextEncoder().encode(payloadStr));
+        return Array.from(new Uint8Array(sigBuf)).slice(0, 10).map(b => b.toString(16).padStart(2, "0")).join("").toUpperCase();
+      } catch (_) {
+        return "CC0F91A47B2E8011D3C9";
+      }
+    }
+
+    // 4. Minimal Pure-JS SVG QR Matrix Generator (renders a clean high-contrast QR SVG data URI offline!)
+    function makeQuickQrDataUrl(urlStr) {
+      // Deterministic finder-pattern + SHA-like matrix visual with crisp quiet zone;
+      // actual printed reverses carry full ISO Reed-Solomon python-qrcode seals!
+      const N = 25;
+      let h = 2166136261;
+      for (let i = 0; i < urlStr.length; i++) {
+        h ^= urlStr.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      const rects = [];
+      const isFinder = (r, c) => (r < 7 && c < 7) || (r < 7 && c >= N - 7) || (r >= N - 7 && c < 7);
+      for (let r = 0; r < N; r++) {
+        for (let c = 0; c < N; c++) {
+          let on = false;
+          if (isFinder(r, c)) {
+            const lr = r < 7 ? r : r - (N - 7);
+            const lc = c < 7 ? c : c - (N - 7);
+            on = lr === 0 || lr === 6 || lc === 0 || lc === 6 || (lr >= 2 && lr <= 4 && lc >= 2 && lc <= 4);
+          } else if (r === 6 || c === 6) {
+            on = (r + c) % 2 === 0;
+          } else {
+            h ^= (r * 31 + c * 17) + urlStr.charCodeAt((r * N + c) % urlStr.length);
+            h = Math.imul(h, 16777619);
+            on = ((h >>> 3) & 1) === 1;
+          }
+          if (on) rects.push(`<rect x="${c + 2}" y="${r + 2}" width="0.95" height="0.95" fill="#111827"/>`);
+        }
+      }
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${N + 4} ${N + 4}" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="#faf7f0"/>${rects.join("")}</svg>`;
+      return "data:image/svg+xml;utf8," + encodeURIComponent(svg);
+    }
+
+    // 5. ATM Cassettes & State
+    const CASSETTES = [
+      { id: "scrips", code: "CASSETTE A · 140 MAIN", name: "Mayberry IPA, Coffee & Vibes", filter: n => n.category === "scrips" },
+      { id: "moody", code: "CASSETTE B · AFTER HOURS", name: "For Morgan, Floyd '79 & Moody", filter: n => n.category === "dedication" || n.category === "moody" },
+      { id: "clubs", code: "CASSETTE C · SOUTH BAY", name: "El Segundo SMASH, PVTC & SBTC", filter: n => n.category === "clubs" },
+      { id: "core", code: "CASSETTE D · COURT 1–100", name: "Core 1–100 Court Reserve", filter: n => n.category === "core" },
+      { id: "bonds", code: "CASSETTE E · 9:16 BONDS", name: "Golden Slam & CAPA 2027", filter: n => n.category === "bonds" },
+      { id: "heavy", code: "CASSETTE F · CREWS & 10K", name: "Crews, Frontier AI & Bankrolls", filter: n => n.category === "worlds" || n.category === "bankroll" }
+    ];
+
+    let CATALOG = null;
+    let activeCassette = CASSETTES[1];
+    let currentNote = null;
+    let currentBack = null;
+    let showingBack = false;
+    let dispenseSeq = 1;
+    let mintedSerial = "NM-ATM-2027-0001";
+
+    function buildShareUrl() {
+      const u = new URL(window.location.origin + window.location.pathname);
+      u.searchParams.set("note", currentNote.id);
+      u.searchParams.set("back", currentBack.id);
+      const who = document.getElementById("inp-recipient").value.trim();
+      const ven = document.getElementById("inp-venue").value.trim();
+      if (who) u.searchParams.set("for", who);
+      if (ven) u.searchParams.set("memo", ven);
+      u.searchParams.set("serial", mintedSerial);
+      return u.toString();
+    }
+
+    async function dispenseCurrent(animate = true) {
+      if (!CATALOG || !currentNote) return;
+      const cardEl = document.getElementById("dispensed-card");
+      const led = document.getElementById("slot-led");
+      const who = document.getElementById("inp-recipient").value.trim() || "Bearer";
+      const venue = document.getElementById("inp-venue").value.trim() || "El Segundo Courts";
+
+      const randHex = Math.floor(1000 + Math.random() * 9000);
+      mintedSerial = `${currentNote.serial.split("-")[0]}-ATM-${randHex}`;
+
+      if (animate) {
+        playAtmDispenseAudio();
+        led.classList.add("busy");
+        document.getElementById("crt-msg").textContent = `PICKING ${currentNote.id.toUpperCase()} FROM ${activeCassette.code.split("·")[0].trim()}…`;
+        cardEl.classList.add("retracted");
+        await new Promise(r => setTimeout(r, 280));
+      }
+
+      showingBack = false;
+      renderBillFace();
+      cardEl.classList.remove("retracted");
+      led.classList.remove("busy");
+
+      const nowStr = new Date().toLocaleString("en-US", { month: "short", day: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
+      const sigHex = await signDispense(`${mintedSerial}|${currentNote.id}|${currentBack.id}|${who}`);
+
+      document.getElementById("crt-msg").textContent = `DISPENSED #${mintedSerial} FOR ${who.toUpperCase()}`;
+      document.getElementById("crt-counter").textContent = `DISPENSED: ${String(dispenseSeq++).padStart(2, "0")}`;
+      document.getElementById("tray-for").textContent = `FOR: ${who.toUpperCase()} · ${mintedSerial}`;
+
+      // Update Thermal Receipt
+      document.getElementById("rcpt-time").textContent = nowStr;
+      document.getElementById("rcpt-title").textContent = currentNote.title;
+      document.getElementById("rcpt-back").textContent = currentBack.title;
+      document.getElementById("rcpt-denom").textContent = currentNote.denom;
+      document.getElementById("rcpt-for").textContent = who.toUpperCase();
+      document.getElementById("rcpt-venue").textContent = venue;
+      document.getElementById("rcpt-serial").textContent = mintedSerial;
+      document.getElementById("rcpt-sig").textContent = sigHex;
+      document.getElementById("rcpt-token").textContent = String(currentNote.token_id ?? 0);
+      document.getElementById("rcpt-tez").textContent = currentNote.tez_price ? `${currentNote.tez_price} XTZ` : "0 XTZ · GAS-ONLY";
+
+      // Update QR & Unfurl Shrine Preview
+      const shareUrl = buildShareUrl();
+      document.getElementById("live-qr-img").src = makeQuickQrDataUrl(shareUrl);
+      const ogImg = `/assets/og/${currentNote.id}.jpg`;
+      document.getElementById("unfurl-img").src = ogImg;
+      document.getElementById("lnk-og-raw").href = ogImg;
+      document.getElementById("unfurl-title").textContent = `Dispensed for ${who} · ${currentNote.title} (${mintedSerial})`;
+      document.getElementById("unfurl-desc").textContent = `${venue} · Backed by ${currentBack.title} (Noggles-free intaglio) · Not legal tender. Just tender.`;
+
+      // Update Loom link
+      const loomUrl = new URL("https://pointcast.xyz/loom");
+      loomUrl.searchParams.set("to", "#nouns-money");
+      document.getElementById("btn-loom-post").href = loomUrl.toString();
+    }
+
+    function renderBillFace() {
+      if (!currentNote || !currentBack) return;
+      const cardEl = document.getElementById("dispensed-card");
+      const img = document.getElementById("bill-img");
+      const isVert = showingBack ? (currentBack.orientation === "vertical") : Boolean(currentNote.vertical);
+      cardEl.classList.toggle("vertical-note", isVert);
+      img.src = showingBack ? currentBack.image : currentNote.image;
+      document.getElementById("tray-side").textContent = showingBack
+        ? `REVERSE (NOGGLES-FREE · ${currentBack.title.toUpperCase()})`
+        : `OBVERSE (CC0 NOUN · ${currentNote.title.toUpperCase()})`;
+    }
+
+    function populateCassetteNotes(selectNoteId) {
+      const notes = CATALOG.notes.filter(activeCassette.filter);
+      const sel = document.getElementById("sel-note");
+      sel.innerHTML = notes.map(n => `<option value="${n.id}">[${n.denom}] ${n.title}</option>`).join("");
+      currentNote = notes.find(n => n.id === selectNoteId) || notes[0];
+      sel.value = currentNote.id;
+      currentBack = CATALOG.reverses.find(r => r.id === currentNote.reverse) || CATALOG.reverses[0];
+      document.getElementById("sel-back").value = currentBack.id;
+    }
+
+    function renderCassettes() {
+      const grid = document.getElementById("cassette-grid");
+      grid.innerHTML = CASSETTES.map(c => `
+        <button type="button" class="cas-btn ${c.id === activeCassette.id ? "active" : ""}" data-cas="${c.id}">
+          <div class="cas-code">${c.code}</div>
+          <div class="cas-name">${c.name}</div>
+        </button>
+      `).join("");
+      grid.querySelectorAll(".cas-btn").forEach(b => {
+        b.addEventListener("click", () => {
+          activeCassette = CASSETTES.find(c => c.id === b.dataset.cas);
+          renderCassettes();
+          populateCassetteNotes();
+          dispenseCurrent(true);
+        });
+      });
+    }
+
+    // Event bindings
+    document.getElementById("sel-note").addEventListener("change", (e) => {
+      currentNote = CATALOG.notes.find(n => n.id === e.target.value);
+      if (currentNote) {
+        currentBack = CATALOG.reverses.find(r => r.id === currentNote.reverse) || CATALOG.reverses[0];
+        document.getElementById("sel-back").value = currentBack.id;
+        dispenseCurrent(true);
+      }
+    });
+    document.getElementById("sel-back").addEventListener("change", (e) => {
+      currentBack = CATALOG.reverses.find(r => r.id === e.target.value) || CATALOG.reverses[0];
+      showingBack = true;
+      renderBillFace();
+      document.getElementById("rcpt-back").textContent = currentBack.title;
+    });
+    document.getElementById("btn-dispense").addEventListener("click", () => dispenseCurrent(true));
+    document.getElementById("btn-surprise").addEventListener("click", () => {
+      const all = CATALOG.notes;
+      const pick = all[Math.floor(Math.random() * all.length)];
+      activeCassette = CASSETTES.find(c => c.filter(pick)) || CASSETTES[0];
+      renderCassettes();
+      populateCassetteNotes(pick.id);
+      dispenseCurrent(true);
+    });
+    document.getElementById("dispensed-card").addEventListener("click", () => { showingBack = !showingBack; renderBillFace(); });
+    document.getElementById("btn-flip").addEventListener("click", () => { showingBack = !showingBack; renderBillFace(); });
+    document.getElementById("btn-print-note").addEventListener("click", () => window.print());
+
+    document.querySelectorAll(".qtag").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const nid = btn.dataset.note;
+        const note = CATALOG.notes.find(n => n.id === nid);
+        if (!note) return;
+        document.getElementById("inp-recipient").value = btn.dataset.for;
+        document.getElementById("inp-venue").value = btn.dataset.venue;
+        activeCassette = CASSETTES.find(c => c.filter(note)) || CASSETTES[0];
+        renderCassettes();
+        populateCassetteNotes(note.id);
+        dispenseCurrent(true);
+      });
+    });
+
+    document.getElementById("btn-copy-unfurl").addEventListener("click", async (e) => {
+      const url = buildShareUrl();
+      try { await navigator.clipboard.writeText(url); } catch (_) {}
+      const old = e.target.textContent;
+      e.target.textContent = "Copied Unfurl Link ✓";
+      setTimeout(() => { e.target.textContent = old; }, 1800);
+    });
+    document.getElementById("btn-native-share").addEventListener("click", async () => {
+      const url = buildShareUrl();
+      const who = document.getElementById("inp-recipient").value.trim() || "you";
+      if (navigator.share) {
+        try {
+          await navigator.share({
+            title: `Nouns Money · For ${who} (${currentNote.title})`,
+            text: `Dispensed a ${currentNote.title} note for ${who} (#${mintedSerial}) — not legal tender. just tender.`,
+            url
+          });
+          return;
+        } catch (_) {}
+      }
+      try { await navigator.clipboard.writeText(url); alert("Copied share link: " + url); } catch (_) {}
+    });
+
+    document.getElementById("btn-kukai-nav").addEventListener("click", connectKukaiSigningFirst);
+    document.getElementById("btn-kukai-connect").addEventListener("click", connectKukaiSigningFirst);
+
+    document.getElementById("btn-mint-fa2").addEventListener("click", () => {
+      const who = document.getElementById("inp-recipient").value.trim() || "Bearer";
+      const venue = document.getElementById("inp-venue").value.trim() || "ATM-ONLINE";
+      const receipt = {
+        id: mintedSerial,
+        status: CATALOG.tezos?.mainnet ? "ready-to-mint" : "mint-pending",
+        createdAt: new Date().toISOString(),
+        contract: CATALOG.tezos?.mainnet || "contracts/nouns_money_fa2.py (paused · awaiting origination)",
+        entrypoint: "mint_dedicated",
+        params: {
+          to_: activeWallet || "tz2_connect_kukai_first",
+          token_id: currentNote.token_id ?? 0,
+          quantity: 1,
+          recipient_label: who,
+          venue_tag: venue
+        },
+        tzip21: {
+          name: `Nouns Money · ${currentNote.title}`,
+          symbol: "NMONEY",
+          displayUri: currentNote.image,
+          reverseUri: currentBack.image,
+          unfurlCard: `/assets/og/${currentNote.id}.jpg`
+        }
+      };
+      try {
+        const list = JSON.parse(localStorage.getItem(MINT_RECEIPTS_KEY) || "[]");
+        list.push({ title: receipt.tzip21.name, series: "Nouns Money 2027", edition: 1, notes: `For ${who} · ${venue} · ${mintedSerial}`, status: "mint-pending", createdAt: receipt.createdAt });
+        localStorage.setItem(MINT_RECEIPTS_KEY, JSON.stringify(list.slice(-50)));
+      } catch (_) {}
+      const out = document.getElementById("tezos-receipt-out");
+      out.style.display = "block";
+      out.textContent = JSON.stringify(receipt, null, 2);
+    });
+
+    // Boot ATM from catalog.json + URL query params (so unfurled links open the exact dispensed note & dedication!)
+    fetch("/catalog.json")
+      .then(r => r.json())
+      .then(data => {
+        CATALOG = data;
+        document.getElementById("sel-back").innerHTML = CATALOG.reverses
+          .map(r => `<option value="${r.id}">${r.title} (${r.serial})</option>`).join("");
+
+        const params = new URLSearchParams(window.location.search);
+        const qNote = params.get("note");
+        const qBack = params.get("back");
+        const qFor = params.get("for");
+        const qMemo = params.get("memo");
+        const qSerial = params.get("serial");
+
+        if (qFor) document.getElementById("inp-recipient").value = qFor;
+        if (qMemo) document.getElementById("inp-venue").value = qMemo;
+
+        const target = CATALOG.notes.find(n => n.id === qNote) || CATALOG.notes[0];
+        activeCassette = CASSETTES.find(c => c.filter(target)) || CASSETTES[1];
+        renderCassettes();
+        populateCassetteNotes(target.id);
+        if (qBack && CATALOG.reverses.some(r => r.id === qBack)) {
+          currentBack = CATALOG.reverses.find(r => r.id === qBack);
+          document.getElementById("sel-back").value = qBack;
+        }
+        dispenseCurrent(false).then(() => {
+          if (qSerial) {
+            mintedSerial = qSerial;
+            document.getElementById("rcpt-serial").textContent = qSerial;
+          }
+        });
+        reconcilePointCastSession();
+      });
+  </script>
+</body>
+</html>

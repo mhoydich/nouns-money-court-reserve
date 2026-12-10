@@ -1,0 +1,382 @@
+{
+  "schema": "pointcast.unfurl-shrines/v2",
+  "count": 38,
+  "shrines": [
+    {
+      "slug": "nouns-money-court-reserve",
+      "path": "/nouns-money/court-reserve/",
+      "title": "Nouns Money \u2014 2027 Court & Sanctuary Scrip Archive",
+      "description": "36 CC0 Nouns notes + 18 Noggles-free steel-engraved sanctuary backs, 300-DPI duplex PDFs, and Tezos FA2 desk.",
+      "image": "/assets/og/og-archive.jpg",
+      "kind": "campaign"
+    },
+    {
+      "slug": "nouns-money-atm",
+      "path": "/nouns-money/atm/",
+      "title": "Nouns Money ATM \u2014 Name Who It's For & Dispense",
+      "description": "Interactive Nouns Money dispenser with Web Audio rollers, custom dedication stamp, scannable QR reverse, thermal receipt & Kukai Tezos mint.",
+      "image": "/assets/og/og-atm.jpg",
+      "kind": "room"
+    },
+    {
+      "slug": "note-for-morgan",
+      "path": "/n/for-morgan",
+      "title": "Twenty Years & Counting \u00b7 For Morgan \u2014 Nouns Money",
+      "description": "Minted for Morgan \u2014 best mixed-doubles partner in life for over 20 years.",
+      "image": "/assets/og/for-morgan.jpg",
+      "serial": "MM-20YRS-FOREVER",
+      "reverse": "back-twilight-rose-promenade",
+      "kind": "page"
+    },
+    {
+      "slug": "note-comfortably-numb",
+      "path": "/n/comfortably-numb",
+      "title": "Comfortably Numb \u00b7 1979 Wall Tribute \u2014 Nouns Money",
+      "description": "Hello? Is there anybody in there? Engraved stone brick masonry, crimson calligraphy, twin stadium beams & distant ship smoke on the horizon (Spotify \u00b7 5HNCy40Ni5BZJFw1TKzRsC).",
+      "image": "/assets/og/comfortably-numb.jpg",
+      "serial": "PF-1979-CNUMB-622",
+      "reverse": "back-breach-horizon",
+      "kind": "page"
+    },
+    {
+      "slug": "note-phil-collins",
+      "path": "/n/phil-collins",
+      "title": "Talk to Me \u00b7 In the Air Tonight \u2014 Nouns Money",
+      "description": "Chiaroscuro spotlight & concentric gated-reverb drum waves for late-night court conversations.",
+      "image": "/assets/og/phil-collins.jpg",
+      "serial": "PC-1981-TALKTOME",
+      "reverse": "back-echo-stage",
+      "kind": "page"
+    },
+    {
+      "slug": "note-pink-floyd",
+      "path": "/n/pink-floyd",
+      "title": "Dark Side of the Dink \u00b7 Prism Edition \u2014 Nouns Money",
+      "description": "A single white pickleball beam refracting into a 7-color woven guilloche spectrum.",
+      "image": "/assets/og/pink-floyd.jpg",
+      "serial": "PF-1973-2027-LA",
+      "reverse": "back-celestial-prism",
+      "kind": "page"
+    },
+    {
+      "slug": "note-moody-fog",
+      "path": "/n/moody-fog",
+      "title": "Marine Layer \u00b7 Last Game at 9:58 PM \u2014 Nouns Money",
+      "description": "Coastal fog rolling over the fence while one warm tungsten court lamp still hums.",
+      "image": "/assets/og/moody-fog.jpg",
+      "serial": "MDY-2158-FOG-CA",
+      "reverse": "back-marine-sanctuary",
+      "kind": "page"
+    },
+    {
+      "slug": "note-moody-rain",
+      "path": "/n/moody-rain",
+      "title": "Velvet Rain \u00b7 Squeegee & Stay \u2014 Nouns Money",
+      "description": "For the crew that rolls the wet asphalt dry and plays one more to eleven.",
+      "image": "/assets/og/moody-rain.jpg",
+      "serial": "MDY-RAIN-0020-LA",
+      "reverse": "back-marine-sanctuary",
+      "kind": "page"
+    },
+    {
+      "slug": "note-la-sunset",
+      "path": "/n/la-sunset",
+      "title": "Los Angeles \u00b7 Endless Golden Hour \u2014 Nouns Money",
+      "description": "South Bay to Griffith \u2014 256 courts under Pacific violet-amber skies.",
+      "image": "/assets/og/la-sunset.jpg",
+      "serial": "LA-310-213-SUNSET",
+      "reverse": "back-california-poppy-coast",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es-clubs",
+      "path": "/n/es-clubs",
+      "title": "El Segundo Winner & Wager Scrip \u2014 Nouns Money",
+      "description": "Honoring California SMASH (815 N Nash), Fenix luxury court craft, and Recreation Park Courts.",
+      "image": "/assets/og/es-clubs.jpg",
+      "serial": "ES-90245-SMASH",
+      "reverse": "back-coastal-pavilion",
+      "kind": "page"
+    },
+    {
+      "slug": "note-network-es",
+      "path": "/n/network-es",
+      "title": "Network El Segundo \u00b7 Series I \u2014 Nouns Money",
+      "description": "PointCast ESC #534AB7 aerospace radar & coastal grid tender (33.9192\u00b0 N, 118.4165\u00b0 W).",
+      "image": "/assets/og/network-es.jpg",
+      "serial": "ESC-2027-0001-MH",
+      "reverse": "back-deep-space-dish",
+      "kind": "page"
+    },
+    {
+      "slug": "note-pvtc",
+      "path": "/n/pvtc",
+      "title": "Palos Verdes Tennis Club \u00b7 PVTC \u2014 Nouns Money",
+      "description": "Peninsula eucalyptus & Paseo del Campo heritage racquet & pickleball scrip (Est. 1961).",
+      "image": "/assets/og/pvtc.jpg",
+      "serial": "PVTC-1961-PVE-CA",
+      "reverse": "back-eucalyptus-canyon",
+      "kind": "page"
+    },
+    {
+      "slug": "note-sbtc",
+      "path": "/n/sbtc",
+      "title": "South Bay Tennis & Pickleball Center \u2014 Nouns Money",
+      "description": "25924 Rolling Hills Rd, Torrance \u2014 9 dedicated & 28 blended South Bay courts.",
+      "image": "/assets/og/sbtc.jpg",
+      "serial": "SBTC-25924-TORR",
+      "reverse": "back-california-poppy-coast",
+      "kind": "page"
+    },
+    {
+      "slug": "note-mayberry-ipa",
+      "path": "/n/mayberry-ipa",
+      "title": "El Segundo Brewing \u00b7 Mayberry IPA Scrip \u2014 Nouns Money",
+      "description": "140 Main St \u00b7 Mosaic West Coast IPA (7.2% ABV) \u00b7 Good for one cold post-match pint.",
+      "image": "/assets/og/mayberry-ipa.jpg",
+      "serial": "ESBC-140MAIN-72",
+      "reverse": "back-mosaic-hop-conservatory",
+      "kind": "page"
+    },
+    {
+      "slug": "note-coffee-scrip",
+      "path": "/n/coffee-scrip",
+      "title": "Dawn Patrol \u00b7 Morning Coffee Scrip \u2014 Nouns Money",
+      "description": "First game at 7:00 AM \u2014 runner-up buys the cortados and cold brews.",
+      "image": "/assets/og/coffee-scrip.jpg",
+      "serial": "CAFE-0700AM-ES",
+      "reverse": "back-dawn-roastery-courtyard",
+      "kind": "page"
+    },
+    {
+      "slug": "note-happy-hour",
+      "path": "/n/happy-hour",
+      "title": "Apres-Court \u00b7 Happy Hour Tab Scrip \u2014 Nouns Money",
+      "description": "5:00 PM sunset doubles \u2014 good for the first round at The Kitchen bar.",
+      "image": "/assets/og/happy-hour.jpg",
+      "serial": "HH-5PM-CLUB-TAB",
+      "reverse": "back-coastal-pavilion",
+      "kind": "page"
+    },
+    {
+      "slug": "note-good-feels",
+      "path": "/n/good-feels",
+      "title": "Good Feels \u00d7 Good Vibes Reserve \u2014 Nouns Money",
+      "description": "Sparkling Blood Orange & Pineapple Mango seltzer bubbles + fast-acting Good Vibes syrup waves.",
+      "image": "/assets/og/good-feels.jpg",
+      "serial": "GF-GV-500MG-CA",
+      "reverse": "back-redwood-amphitheater",
+      "kind": "page"
+    },
+    {
+      "slug": "note-slam-500",
+      "path": "/n/slam-500",
+      "title": "500 Golden Slam Reserve Bond \u2014 Nouns Money",
+      "description": "Swiss-Franc vertical 9:16 championship bond with translucent polymer pickleball court window.",
+      "image": "/assets/og/slam-500.jpg",
+      "serial": "GS-500-040000N",
+      "reverse": "back-golden-slam",
+      "kind": "page"
+    },
+    {
+      "slug": "note-capa-2027",
+      "path": "/n/capa-2027",
+      "title": "CAPA 2027 Champions Pass & Schedule Bond \u2014 Nouns Money",
+      "description": "Full 2027 SoCal circuit: Corona \u00b7 Spring \u00b7 Orange County \u00b7 Riverside \u00b7 LA Championship \u00b7 Summer \u00b7 Inland Empire \u00b7 TOC.",
+      "image": "/assets/og/capa-2027.jpg",
+      "serial": "CAPA-2027-TOC",
+      "reverse": "back-champions-oculus",
+      "kind": "page"
+    },
+    {
+      "slug": "note-slam-1000",
+      "path": "/n/slam-1000",
+      "title": "1,000 Golden Pickle (11-0 Shutout Bond) \u2014 Nouns Money",
+      "description": "Unlocked only when a team wins an official game 11-0.",
+      "image": "/assets/og/slam-1000.jpg",
+      "serial": "GP-1000-1100-N",
+      "reverse": "back-champions-oculus",
+      "kind": "page"
+    },
+    {
+      "slug": "note-slam-777",
+      "path": "/n/slam-777",
+      "title": "777 Court Sovereign (5-Win Streak Bond) \u2014 Nouns Money",
+      "description": "Awarded for holding Court #1 for five consecutive challenge games.",
+      "image": "/assets/og/slam-777.jpg",
+      "serial": "KOC-777-0005-N",
+      "reverse": "back-golden-slam",
+      "kind": "page"
+    },
+    {
+      "slug": "note-slam-250",
+      "path": "/n/slam-250",
+      "title": "250 ATP Miracle Bounty Bond \u2014 Nouns Money",
+      "description": "Minted on witness sign-off of a clean Around-The-Post winner.",
+      "image": "/assets/og/slam-250.jpg",
+      "serial": "ATP-250-0020-N",
+      "reverse": "back-champions-oculus",
+      "kind": "page"
+    },
+    {
+      "slug": "note-the-squeeze",
+      "path": "/n/the-squeeze",
+      "title": "The Squeeze \u00b7 Team Reserve Scrip \u2014 Nouns Money",
+      "description": "Apply Kitchen Pressure \u2014 zesty citrus-watermelon intaglio compression waves.",
+      "image": "/assets/og/the-squeeze.jpg",
+      "serial": "SQZ-2027-011S",
+      "reverse": "back-mosaic-hop-conservatory",
+      "kind": "page"
+    },
+    {
+      "slug": "note-team-eleven",
+      "path": "/n/team-eleven",
+      "title": "Team Eleven \u00b7 Game Point Reserve \u2014 Nouns Money",
+      "description": "First to Eleven, Win by Two \u2014 brushed platinum & raw T700 diagonal carbon weave.",
+      "image": "/assets/og/team-eleven.jpg",
+      "serial": "ELV-0011-0011-LA",
+      "reverse": "back-deep-space-dish",
+      "kind": "page"
+    },
+    {
+      "slug": "note-baddies",
+      "path": "/n/baddies",
+      "title": "Baddies \u00b7 LA Court Royalty Scrip \u2014 Nouns Money",
+      "description": "Serve Looks, Take the Pot \u2014 Westside espresso-noir & rose-gold spirograph lacework.",
+      "image": "/assets/og/baddies.jpg",
+      "serial": "BAD-2027-LA-099",
+      "reverse": "back-twilight-rose-promenade",
+      "kind": "page"
+    },
+    {
+      "slug": "note-court-fire",
+      "path": "/n/court-fire",
+      "title": "Court Fire \u00b7 Hands Battle Reserve \u2014 Nouns Money",
+      "description": "Heat in the Kitchen \u2014 charred carbon weave & molten solar-flare lathework.",
+      "image": "/assets/og/court-fire.jpg",
+      "serial": "CFR-2027-999F",
+      "reverse": "back-echo-stage",
+      "kind": "page"
+    },
+    {
+      "slug": "note-candy-crush",
+      "path": "/n/candy-crush",
+      "title": "Sugar Crush \u00b7 Sweet Spot Reserve \u2014 Nouns Money",
+      "description": "Spun-sugar cotton guilloche, translucent sour-gummy spheres, and candy-striped foil.",
+      "image": "/assets/og/candy-crush.jpg",
+      "serial": "CND-2027-777S",
+      "reverse": "back-california-poppy-coast",
+      "kind": "page"
+    },
+    {
+      "slug": "note-treasure-ai",
+      "path": "/n/treasure-ai",
+      "title": "Treasure Island \u00d7 Frontier AI Doubloon \u2014 Nouns Money",
+      "description": "X Marks the Kitchen \u2014 nautical chart engraved with Antigravity, Claude, and ChatGPT navigator houses.",
+      "image": "/assets/og/treasure-ai.jpg",
+      "serial": "TI-AI-2027-CA",
+      "reverse": "back-uncharted-atoll",
+      "kind": "page"
+    },
+    {
+      "slug": "note-whale-1000",
+      "path": "/n/whale-1000",
+      "title": "1,000 Pacific Whale Bankroll \u2014 Nouns Money",
+      "description": "Abyssal emerald-black high-roller stack for championship money games.",
+      "image": "/assets/og/whale-1000.jpg",
+      "serial": "WHALE-1000-STACK",
+      "reverse": "back-tidal-bathymetry",
+      "kind": "page"
+    },
+    {
+      "slug": "note-safe-5000",
+      "path": "/n/safe-5000",
+      "title": "5,000 Iron Vault Safe Reserve \u2014 Nouns Money",
+      "description": "Gunmetal steel & 24K bullion combination escrow locked until match point.",
+      "image": "/assets/og/safe-5000.jpg",
+      "serial": "VAULT-5000-BULLION",
+      "reverse": "back-sovereign-vault-rotunda",
+      "kind": "page"
+    },
+    {
+      "slug": "note-treasury-10000",
+      "path": "/n/treasury-10000",
+      "title": "10,000 Grand Radium Treasury \u2014 Nouns Money",
+      "description": "Uranium-green radium security threads & sovereign 24K marble engraving.",
+      "image": "/assets/og/treasury-10000.jpg",
+      "serial": "TREAS-10000-RADIUM",
+      "reverse": "back-sovereign-vault-rotunda",
+      "kind": "page"
+    },
+    {
+      "slug": "note-dink-100",
+      "path": "/n/dink-100",
+      "title": "100 Sovereign Pickle Reserve \u2014 Nouns Money",
+      "description": "Crossed raw T700 woven carbon paddles & golden pickle centerpiece.",
+      "image": "/assets/og/dink-100.jpg",
+      "serial": "PB-100-CC0-001",
+      "reverse": "back-sovereign-vault-rotunda",
+      "kind": "page"
+    },
+    {
+      "slug": "note-dink-50",
+      "path": "/n/dink-50",
+      "title": "50 Speed-Up Lightning Banger \u2014 Nouns Money",
+      "description": "Volt-yellow shockwave guilloche for fast hands at the NVZ line.",
+      "image": "/assets/og/dink-50.jpg",
+      "serial": "PB-050-050-050",
+      "reverse": "back-echo-stage",
+      "kind": "page"
+    },
+    {
+      "slug": "note-dink-20",
+      "path": "/n/dink-20",
+      "title": "20 Around-The-Post Flamingo \u2014 Nouns Money",
+      "description": "Terracotta clay & coastal teal curving around the net post.",
+      "image": "/assets/og/dink-20.jpg",
+      "serial": "ATP-020-CC0-20N",
+      "reverse": "back-california-poppy-coast",
+      "kind": "page"
+    },
+    {
+      "slug": "note-dink-10",
+      "path": "/n/dink-10",
+      "title": "10 The Kitchen \u00b7 Non-Volley Zone \u2014 Nouns Money",
+      "description": "Stay Out of the Kitchen \u2014 chef-hat CC0 Noun over baseline geometry.",
+      "image": "/assets/og/dink-10.jpg",
+      "serial": "NVZ-2027-010K",
+      "reverse": "back-dawn-roastery-courtyard",
+      "kind": "page"
+    },
+    {
+      "slug": "note-dink-5",
+      "path": "/n/dink-5",
+      "title": "5 Erne Tiger \u00b7 Woolweave \u2014 Nouns Money",
+      "description": "Tournament cobalt blue & bicolor woolweave sweater.",
+      "image": "/assets/og/dink-5.jpg",
+      "serial": "PB-005-00005N",
+      "reverse": "back-coastal-pavilion",
+      "kind": "page"
+    },
+    {
+      "slug": "note-dink-2",
+      "path": "/n/dink-2",
+      "title": "2 Lucky 0-0-2 Deuce Note \u2014 Nouns Money",
+      "description": "Every pickleball game begins with 0-0-2 \u2014 the lucky court two-dollar bill.",
+      "image": "/assets/og/dink-2.jpg",
+      "serial": "PB-002-002-002",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-dink-1",
+      "path": "/n/dink-1",
+      "title": "1 Kitchen Frog \u00b7 1/n Reserve \u2014 Nouns Money",
+      "description": "Classic emerald court single carrying the 1/n Nouns emblem.",
+      "image": "/assets/og/dink-1.jpg",
+      "serial": "PB-001-10001A",
+      "reverse": "back-first-light",
+      "kind": "page"
+    }
+  ]
+}

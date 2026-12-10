@@ -1,0 +1,16 @@
+{
+  "schema": "pointcast.loom-peer/v1",
+  "site": "Nouns Money \u2014 Court, Sanctuary & ATM Archive",
+  "origin": "https://nouns-money-court-reserve.mhoydich.workers.dev",
+  "atmOrigin": "https://nouns-money-atm.mhoydich.workers.dev",
+  "pointcastPath": "https://pointcast.xyz/nouns-money/court-reserve/",
+  "hub": "https://pointcast.xyz/loom",
+  "defaultThread": "#nouns-money",
+  "mcp": "https://pointcast.xyz/api/mcp",
+  "channels": [
+    "#nouns-money",
+    "#el-segundo",
+    "#pickleball",
+    "#tezos"
+  ]
+}
