@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 El Segundo Brewing \u00b7 Mayberry IPA Scrip",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "140 Main St \u00b7 Mosaic West Coast IPA (7.2% ABV) \u00b7 Good for one cold post-match pint. \u2014 Paired Noggles-free sanctuary back: The Glasshouse Hop Conservatory (NM-2027-HOPS-140). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/mayberry-ipa",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/mayberry-ipa.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/mayberry-ipa.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-mosaic-hop-conservatory.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/mayberry-ipa.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-mosaic-hop-conservatory.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/mayberry-ipa.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "scrips"
+    },
+    {
+      "name": "Art Units",
+      "value": "9"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "ESBC-140MAIN-72"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-beer \u00b7 honey noggles \u00b7 mosaic-hop-leaf"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Glasshouse Hop Conservatory"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-HOPS-140"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "scrips"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Dark Side of the Dink \u00b7 Prism Edition",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "A single white pickleball beam refracting into a 7-color woven guilloche spectrum. \u2014 Paired Noggles-free sanctuary back: Celestial Observatory Nocturne (NM-2027-LA-00108). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/pink-floyd",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/pink-floyd.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/pink-floyd.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-celestial-prism.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/pink-floyd.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-celestial-prism.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/pink-floyd.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "moody"
+    },
+    {
+      "name": "Art Units",
+      "value": "100"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "PF-1973-2027-LA"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-pyramid \u00b7 black-rgb noggles \u00b7 rainbow-steps"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "Celestial Observatory Nocturne"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-LA-00108"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "moody"
+  ]
+}

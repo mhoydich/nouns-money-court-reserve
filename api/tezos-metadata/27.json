@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 5,000 Iron Vault Safe Reserve",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Gunmetal steel & 24K bullion combination escrow locked until match point. \u2014 Paired Noggles-free sanctuary back: Pacific Channel Hydrographic Chart (NM-2027-DEEP-1000). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/safe-5000",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/safe-5000.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/safe-5000.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-tidal-bathymetry.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/safe-5000.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-tidal-bathymetry.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/safe-5000.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "bankroll"
+    },
+    {
+      "name": "Art Units",
+      "value": "5000"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "VAULT-5000-BULLION"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-wallsafe \u00b7 honey noggles \u00b7 gold-ingot"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "Pacific Channel Hydrographic Chart"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-DEEP-1000"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "bankroll"
+  ]
+}

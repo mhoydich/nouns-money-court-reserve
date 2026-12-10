@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Marine Layer \u00b7 Last Game at 9:58 PM",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Coastal fog rolling over the fence while one warm tungsten court lamp still hums. \u2014 Paired Noggles-free sanctuary back: The Marine Layer Sanctuary \u00b7 10:14 PM (NM-2027-SANCTUARY-014). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/moody-fog",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/moody-fog.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/moody-fog.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-marine-sanctuary.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/moody-fog.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-marine-sanctuary.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/moody-fog.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "moody"
+    },
+    {
+      "name": "Art Units",
+      "value": "50"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "MDY-2158-FOG-CA"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-moon \u00b7 deep-teal noggles \u00b7 dusk-gradient"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Marine Layer Sanctuary \u00b7 10:14 PM"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-SANCTUARY-014"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "moody"
+  ]
+}

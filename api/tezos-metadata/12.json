@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Dawn Patrol \u00b7 Morning Coffee Scrip",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "First game at 7:00 AM \u2014 runner-up buys the cortados and cold brews. \u2014 Paired Noggles-free sanctuary back: The Seven O'Clock Pergola Courtyard (NM-2027-CAFE-700). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/coffee-scrip",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/coffee-scrip.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/coffee-scrip.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-dawn-roastery-courtyard.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/coffee-scrip.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-dawn-roastery-courtyard.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/coffee-scrip.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "scrips"
+    },
+    {
+      "name": "Art Units",
+      "value": "7"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "CAFE-0700AM-ES"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-mug \u00b7 smoke noggles"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Seven O'Clock Pergola Courtyard"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-CAFE-700"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "scrips"
+  ]
+}

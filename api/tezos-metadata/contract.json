@@ -1,0 +1,25 @@
+{
+  "name": "Nouns Money \u2014 Court, Sanctuary & Main St. ATM Reserve",
+  "description": "39 CC0 @nouns/assets obverse notes paired with 24 strictly Noggles-free steel-plate intaglio sanctuary reverses. Not legal tender. Just tender.",
+  "version": "2027.4",
+  "license": {
+    "name": "CC0-1.0"
+  },
+  "authors": [
+    "Mike Hoydich (@mhoydich)",
+    "Nouns Money (@nounsmoneyxyz)"
+  ],
+  "homepage": "https://pointcast.xyz/nouns-money/",
+  "source": {
+    "tools": [
+      "SmartPy 0.24.1"
+    ],
+    "location": "https://nouns-money-court-reserve.mhoydich.workers.dev/contracts/nouns_money_fa2.py"
+  },
+  "interfaces": [
+    "TZIP-012",
+    "TZIP-016",
+    "TZIP-021"
+  ],
+  "imageUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/og-archive.jpg"
+}

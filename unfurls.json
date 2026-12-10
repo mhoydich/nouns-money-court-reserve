@@ -1,6 +1,6 @@
 {
   "schema": "pointcast.unfurl-shrines/v2",
-  "count": 38,
+  "count": 41,
   "shrines": [
     {
       "slug": "nouns-money-court-reserve",
@@ -75,17 +75,37 @@
       "description": "For the crew that rolls the wet asphalt dry and plays one more to eleven.",
       "image": "/assets/og/moody-rain.jpg",
       "serial": "MDY-RAIN-0020-LA",
-      "reverse": "back-marine-sanctuary",
+      "reverse": "back-vinyl-listening-alcove",
       "kind": "page"
     },
     {
       "slug": "note-la-sunset",
       "path": "/n/la-sunset",
       "title": "Los Angeles \u00b7 Endless Golden Hour \u2014 Nouns Money",
-      "description": "South Bay to Griffith \u2014 256 courts under Pacific violet-amber skies.",
+      "description": "South Bay to Griffith & Mojave \u2014 256 courts under California twilight skies.",
       "image": "/assets/og/la-sunset.jpg",
       "serial": "LA-310-213-SUNSET",
-      "reverse": "back-california-poppy-coast",
+      "reverse": "back-joshua-tree-starvault",
+      "kind": "page"
+    },
+    {
+      "slug": "note-atm-main-street",
+      "path": "/n/atm-main-street",
+      "title": "Main Street ATM Dispenser \u00b7 Series I \u2014 Nouns Money",
+      "description": "Celebrating the first physical Nouns Money Puloon LCDM dispenser \u2014 156\u00d766.3mm 32lb cotton notes & 80mm thermal receipts.",
+      "image": "/assets/og/atm-main-street.jpg",
+      "serial": "ATM-275MAIN-2027",
+      "reverse": "back-elsegundo-watertower-dusk",
+      "kind": "page"
+    },
+    {
+      "slug": "note-pointcast-shortwave",
+      "path": "/n/pointcast-shortwave",
+      "title": "PointCast Shortwave & Loom Scrip \u2014 Nouns Money",
+      "description": "Human + AI broadcast note linking PointCast Listening Room (0339), Shortwave, and Loom #nouns-money.",
+      "image": "/assets/og/pointcast-shortwave.jpg",
+      "serial": "PC-LOOM-0339-ESC",
+      "reverse": "back-pointcast-shortwave-tower",
       "kind": "page"
     },
     {
@@ -155,7 +175,7 @@
       "description": "5:00 PM sunset doubles \u2014 good for the first round at The Kitchen bar.",
       "image": "/assets/og/happy-hour.jpg",
       "serial": "HH-5PM-CLUB-TAB",
-      "reverse": "back-coastal-pavilion",
+      "reverse": "back-vinyl-listening-alcove",
       "kind": "page"
     },
     {
@@ -216,6 +236,16 @@
       "image": "/assets/og/slam-250.jpg",
       "serial": "ATP-250-0020-N",
       "reverse": "back-champions-oculus",
+      "kind": "page"
+    },
+    {
+      "slug": "note-tezos-passport",
+      "path": "/n/tezos-passport",
+      "title": "Tezos Passport \u00b7 Kukai & FA2 Reserve \u2014 Nouns Money",
+      "description": "The wallet is a passport \u2014 Kukai DirectAuth tz2 social login, SmartPy v0.24.1 dedicated FA2, tez-rally & Tez402.",
+      "image": "/assets/og/tezos-passport.jpg",
+      "serial": "XTZ-FA2-TEZ402",
+      "reverse": "back-venice-drum-sunset",
       "kind": "page"
     },
     {
@@ -282,10 +312,10 @@
       "slug": "note-whale-1000",
       "path": "/n/whale-1000",
       "title": "1,000 Pacific Whale Bankroll \u2014 Nouns Money",
-      "description": "Abyssal emerald-black high-roller stack for championship money games.",
+      "description": "Abyssal emerald-black high-roller stack backed by Catalina Kelp Forest Sunbeams.",
       "image": "/assets/og/whale-1000.jpg",
       "serial": "WHALE-1000-STACK",
-      "reverse": "back-tidal-bathymetry",
+      "reverse": "back-kelp-forest-cathedral",
       "kind": "page"
     },
     {
@@ -295,7 +325,7 @@
       "description": "Gunmetal steel & 24K bullion combination escrow locked until match point.",
       "image": "/assets/og/safe-5000.jpg",
       "serial": "VAULT-5000-BULLION",
-      "reverse": "back-sovereign-vault-rotunda",
+      "reverse": "back-tidal-bathymetry",
       "kind": "page"
     },
     {

@@ -166,6 +166,54 @@
       "orientation": "vertical",
       "mood": "Zenith celestial astrolabe oculus pouring light onto a colonnaded center court (9:16 vertical).",
       "image": "/assets/back-champions-oculus.webp"
+    },
+    {
+      "id": "back-elsegundo-watertower-dusk",
+      "title": "Coastal Water Tower & Evening Dunes",
+      "serial": "NM-2027-ES-TOWER",
+      "orientation": "horizontal",
+      "mood": "Riveted steel coastal water tower rising over sea-grass dunes and twilight Pacific clouds.",
+      "image": "/assets/back-elsegundo-watertower-dusk.webp"
+    },
+    {
+      "id": "back-pointcast-shortwave-tower",
+      "title": "The Shortwave Broadcast Lattice \u00b7 Dusk",
+      "serial": "NM-2027-CAST-0697",
+      "orientation": "horizontal",
+      "mood": "Guyed shortwave mast radiating concentric skywave ionospheric arcs across the Pacific.",
+      "image": "/assets/back-pointcast-shortwave-tower.webp"
+    },
+    {
+      "id": "back-joshua-tree-starvault",
+      "title": "High-Desert Yucca & Milky Way Vault",
+      "serial": "NM-2027-MOJAVE-760",
+      "orientation": "horizontal",
+      "mood": "Sculpted desert Joshua tree silhouette and boulders beneath a sweeping Milky Way river of stars.",
+      "image": "/assets/back-joshua-tree-starvault.webp"
+    },
+    {
+      "id": "back-kelp-forest-cathedral",
+      "title": "Catalina Kelp Forest Sunbeams",
+      "serial": "NM-2027-KELP-033",
+      "orientation": "horizontal",
+      "mood": "Giant Pacific kelp columns ascending toward refracted morning ocean caustics.",
+      "image": "/assets/back-kelp-forest-cathedral.webp"
+    },
+    {
+      "id": "back-vinyl-listening-alcove",
+      "title": "The Midnight Hi-Fi Listening Alcove",
+      "serial": "NM-2027-HIFI-339",
+      "orientation": "horizontal",
+      "mood": "Warm walnut acoustic slats, dual multicell horn flares, and harmonic standing waves.",
+      "image": "/assets/back-vinyl-listening-alcove.webp"
+    },
+    {
+      "id": "back-venice-drum-sunset",
+      "title": "Low-Tide Mirror Sand & Rhythm Circle",
+      "serial": "NM-2027-DRUM-310",
+      "orientation": "horizontal",
+      "mood": "Wet low-tide beach reflecting glowing sunset clouds and concentric acoustic cadence rings.",
+      "image": "/assets/back-venice-drum-sunset.webp"
     }
   ],
   "notes": [
@@ -249,7 +297,7 @@
       "denom": "20",
       "serial": "MDY-RAIN-0020-LA",
       "trait": "head-cloud \u00b7 smoke noggles \u00b7 rain-drops",
-      "reverse": "back-marine-sanctuary",
+      "reverse": "back-vinyl-listening-alcove",
       "story": "For the crew that rolls the wet asphalt dry and plays one more to eleven.",
       "image": "/assets/moody-rain.webp"
     },
@@ -263,9 +311,37 @@
       "denom": "100",
       "serial": "LA-310-213-SUNSET",
       "trait": "head-sunset \u00b7 sunset-noggles",
-      "reverse": "back-california-poppy-coast",
-      "story": "South Bay to Griffith \u2014 256 courts under Pacific violet-amber skies.",
+      "reverse": "back-joshua-tree-starvault",
+      "story": "South Bay to Griffith & Mojave \u2014 256 courts under California twilight skies.",
       "image": "/assets/la-sunset.webp"
+    },
+    {
+      "id": "atm-main-street",
+      "token_id": 36,
+      "tez_price": 0,
+      "cap": 0,
+      "title": "Main Street ATM Dispenser \u00b7 Series I",
+      "category": "clubs",
+      "denom": "275",
+      "serial": "ATM-275MAIN-2027",
+      "trait": "head-vending-machine (#240) \u00b7 black noggles \u00b7 rainbow-walk",
+      "reverse": "back-elsegundo-watertower-dusk",
+      "story": "Celebrating the first physical Nouns Money Puloon LCDM dispenser \u2014 156\u00d766.3mm 32lb cotton notes & 80mm thermal receipts.",
+      "image": "/assets/atm-main-street.webp"
+    },
+    {
+      "id": "pointcast-shortwave",
+      "token_id": 37,
+      "tez_price": 0,
+      "cap": 0,
+      "title": "PointCast Shortwave & Loom Scrip",
+      "category": "clubs",
+      "denom": "339",
+      "serial": "PC-LOOM-0339-ESC",
+      "trait": "head-boombox (#20) \u00b7 blue noggles \u00b7 vinyl-lp",
+      "reverse": "back-pointcast-shortwave-tower",
+      "story": "Human + AI broadcast note linking PointCast Listening Room (0339), Shortwave, and Loom #nouns-money.",
+      "image": "/assets/pointcast-shortwave.webp"
     },
     {
       "id": "es-clubs",
@@ -361,7 +437,7 @@
       "denom": "25",
       "serial": "HH-5PM-CLUB-TAB",
       "trait": "head-wine \u00b7 hip-rose noggles \u00b7 sunset",
-      "reverse": "back-coastal-pavilion",
+      "reverse": "back-vinyl-listening-alcove",
       "story": "5:00 PM sunset doubles \u2014 good for the first round at The Kitchen bar.",
       "image": "/assets/happy-hour.webp"
     },
@@ -453,6 +529,20 @@
       "vertical": true,
       "story": "Minted on witness sign-off of a clean Around-The-Post winner.",
       "image": "/assets/slam-250.webp"
+    },
+    {
+      "id": "tezos-passport",
+      "token_id": 38,
+      "tez_price": 0,
+      "cap": 0,
+      "title": "Tezos Passport \u00b7 Kukai & FA2 Reserve",
+      "category": "worlds",
+      "denom": "402",
+      "serial": "XTZ-FA2-TEZ402",
+      "trait": "head-wallet (#220) \u00b7 teal noggles \u00b7 blue-checkers",
+      "reverse": "back-venice-drum-sunset",
+      "story": "The wallet is a passport \u2014 Kukai DirectAuth tz2 social login, SmartPy v0.24.1 dedicated FA2, tez-rally & Tez402.",
+      "image": "/assets/tezos-passport.webp"
     },
     {
       "id": "the-squeeze",
@@ -548,8 +638,8 @@
       "denom": "1000",
       "serial": "WHALE-1000-STACK",
       "trait": "head-whale-alive \u00b7 fullblack noggles \u00b7 $-bling",
-      "reverse": "back-tidal-bathymetry",
-      "story": "Abyssal emerald-black high-roller stack for championship money games.",
+      "reverse": "back-kelp-forest-cathedral",
+      "story": "Abyssal emerald-black high-roller stack backed by Catalina Kelp Forest Sunbeams.",
       "image": "/assets/whale-1000.webp"
     },
     {
@@ -562,7 +652,7 @@
       "denom": "5000",
       "serial": "VAULT-5000-BULLION",
       "trait": "head-wallsafe \u00b7 honey noggles \u00b7 gold-ingot",
-      "reverse": "back-sovereign-vault-rotunda",
+      "reverse": "back-tidal-bathymetry",
       "story": "Gunmetal steel & 24K bullion combination escrow locked until match point.",
       "image": "/assets/safe-5000.webp"
     },

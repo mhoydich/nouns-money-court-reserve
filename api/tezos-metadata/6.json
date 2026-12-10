@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Los Angeles \u00b7 Endless Golden Hour",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "South Bay to Griffith & Mojave \u2014 256 courts under California twilight skies. \u2014 Paired Noggles-free sanctuary back: High-Desert Yucca & Milky Way Vault (NM-2027-MOJAVE-760). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/la-sunset",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/la-sunset.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/la-sunset.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-joshua-tree-starvault.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/la-sunset.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-joshua-tree-starvault.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/la-sunset.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "moody"
+    },
+    {
+      "name": "Art Units",
+      "value": "100"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "LA-310-213-SUNSET"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-sunset \u00b7 sunset-noggles"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "High-Desert Yucca & Milky Way Vault"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-MOJAVE-760"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "moody"
+  ]
+}

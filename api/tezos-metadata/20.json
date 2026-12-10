@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 The Squeeze \u00b7 Team Reserve Scrip",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Apply Kitchen Pressure \u2014 zesty citrus-watermelon intaglio compression waves. \u2014 Paired Noggles-free sanctuary back: The Glasshouse Hop Conservatory (NM-2027-HOPS-140). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/the-squeeze",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/the-squeeze.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/the-squeeze.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-mosaic-hop-conservatory.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/the-squeeze.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-mosaic-hop-conservatory.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/the-squeeze.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "worlds"
+    },
+    {
+      "name": "Art Units",
+      "value": "50"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "SQZ-2027-011S"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-watermelon \u00b7 yellow noggles \u00b7 checkers"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Glasshouse Hop Conservatory"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-HOPS-140"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "worlds"
+  ]
+}

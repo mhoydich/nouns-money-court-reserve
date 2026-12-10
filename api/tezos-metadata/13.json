@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Apres-Court \u00b7 Happy Hour Tab Scrip",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "5:00 PM sunset doubles \u2014 good for the first round at The Kitchen bar. \u2014 Paired Noggles-free sanctuary back: The Midnight Hi-Fi Listening Alcove (NM-2027-HIFI-339). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/happy-hour",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/happy-hour.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/happy-hour.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-vinyl-listening-alcove.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/happy-hour.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-vinyl-listening-alcove.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/happy-hour.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "scrips"
+    },
+    {
+      "name": "Art Units",
+      "value": "25"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "HH-5PM-CLUB-TAB"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-wine \u00b7 hip-rose noggles \u00b7 sunset"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Midnight Hi-Fi Listening Alcove"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-HIFI-339"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "scrips"
+  ]
+}

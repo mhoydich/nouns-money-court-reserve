@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Nouns Money on Tezos — Kukai Login, FA2 Origination, Loom &amp; AI MCP Studio</title>
+  <meta name="description" content="Originate and mint Nouns Money FA2 (SmartPy 0.24.1 · 9,604 bytes · Protocol 025 Ushuaia verified) with Kukai DirectAuth, federated OAuth 2.1 / SIWT auth, PointCast Loom, and live Claude/ChatGPT MCP." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nouns Money on Tezos — Kukai, FA2 Origination & Claude/ChatGPT MCP" />
+  <meta property="og:description" content="39 CC0 Noun notes + 24 Noggles-free steel-engraved backs · SmartPy 0.24.1 dedicated FA2 · Kukai tz2 login · Live Streamable HTTP MCP server." />
+  <meta property="og:image" content="https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/og-tezos.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@nounsmoneyxyz" />
+  <style>
+    :root {
+      --bg: #080b12;
+      --card: #121826;
+      --card-2: #192133;
+      --line: rgba(165, 180, 252, 0.22);
+      --gold: #e6be6a;
+      --indigo: #818cf8;
+      --mint: #4ade80;
+      --ink: #f8fafc;
+      --muted: #94a3b8;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: radial-gradient(circle at 50% 0%, #1a1a3a 0%, var(--bg) 65%);
+      color: var(--ink); font: 15px/1.55 var(--sans);
+    }
+    a { color: inherit; }
+    button, input, select { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px 72px; }
+    header.top {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+      padding: 16px 0; border-bottom: 1px solid var(--line); margin-bottom: 28px;
+    }
+    .nav-group { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 7px; padding: 8px 14px; border-radius: 999px;
+      border: 1px solid var(--line); background: var(--card); text-decoration: none;
+      font: 600 12px/1 var(--mono);
+    }
+    .pill.primary { background: var(--gold); color: #151005; border-color: var(--gold); font-weight: 700; }
+    .pill.tezos { background: #312e81; border-color: var(--indigo); color: #e0e7ff; }
+    .kicker { font: 700 11px/1 var(--mono); letter-spacing: 0.13em; text-transform: uppercase; color: var(--gold); }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 500; margin: 0; }
+    h1 { font-size: clamp(32px, 4.8vw, 56px); line-height: 1.04; margin: 10px 0 12px; }
+    h2 { font-size: 26px; margin: 6px 0 10px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 22px; }
+    @media (max-width: 880px) { .grid-2 { grid-template-columns: 1fr; } }
+    .panel {
+      background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px;
+      display: flex; flex-direction: column; gap: 12px;
+    }
+    .field label {
+      display: block; font: 700 11px/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--muted); margin-bottom: 5px;
+    }
+    .field input, .field select {
+      width: 100%; padding: 9px 12px; border-radius: 10px;
+      background: #090d16; border: 1px solid var(--line); color: var(--ink); font: 600 13px/1.2 var(--mono);
+    }
+    .btn-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      padding: 10px 15px; border-radius: 10px; border: 1px solid var(--line); background: var(--card-2);
+      font: 700 12px/1.1 var(--mono); text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn.gold { background: var(--gold); color: #161005; border-color: var(--gold); }
+    .btn.indigo { background: #3730a3; color: #eef2ff; border-color: #818cf8; }
+    pre.console {
+      margin: 0; padding: 13px; border-radius: 12px; background: #070a11; border: 1px solid rgba(148,163,184,0.2);
+      font: 500 11.5px/1.45 var(--mono); color: #a5b4fc; overflow-x: auto; max-height: 290px;
+    }
+    .stat-strip {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 12px; margin-top: 18px;
+    }
+    .stat {
+      background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px;
+    }
+    .stat strong { display: block; font: 700 20px/1.2 var(--mono); color: var(--mint); }
+    .stat span { font: 600 11px/1.3 var(--mono); color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div class="nav-group">
+        <a class="pill" href="https://pointcast.xyz/nouns-money/">← Nouns Money</a>
+        <a class="pill" href="/">39-Note &amp; 24-Back Archive</a>
+        <a class="pill" href="/atm">🏧 Online ATM</a>
+      </div>
+      <div class="nav-group">
+        <button id="btn-kukai-top" class="pill tezos" type="button">● Sign in with Kukai (SIWT)</button>
+        <a class="pill" href="https://pointcast.xyz/loom?to=%23nouns-money" target="_blank">PointCast Loom #nouns-money ↗</a>
+      </div>
+    </header>
+
+    <section>
+      <div class="kicker">TEZOS FA2 · KUKAI DIRECTAUTH · FEDERATED OAUTH 2.1 · CLAUDE &amp; CHATGPT MCP</div>
+      <h1>The wallet is a passport.<br/><em style="color:var(--gold);">Every dedicated note, verifiable.</em></h1>
+      <p style="color:var(--muted);max-width:68ch;font-size:17px;margin:0;">
+        Compiled with <strong>SmartPy v0.24.1</strong> in PointCast <code>contracts/v2</code> house style and validated (`HTTP 200`, `9,604 bytes`) against live Octez <strong>Protocol 025 Ushuaia</strong>. Connect Kukai once to authenticate, originate <code>NounsMoneyFA2</code> to Mainnet or Shadownet, batch-register all 39 editions, or test the live Claude &amp; ChatGPT MCP server.
+      </p>
+
+      <div class="stat-strip">
+        <div class="stat"><strong>9,604 B</strong><span>FORGED MICHELSON (&lt;32 KB L1 MAX)</span></div>
+        <div class="stat"><strong>39 + 24</strong><span>TZIP-21 TOKENS &amp; SANCTUARY BACKS</span></div>
+        <div class="stat"><strong>025 USHUAIA</strong><span>TAQUITO 25.2 · OCTEZ TYPECHECKED</span></div>
+        <div class="stat"><strong>MCP + OAUTH</strong><span>LIVE AT /api/mcp FOR CLAUDE &amp; GPT</span></div>
+      </div>
+    </section>
+
+    <div class="grid-2">
+      <!-- PANEL 1: KUKAI SIGN-IN & FEDERATED SESSION -->
+      <section class="panel">
+        <div class="kicker">01 · KUKAI DIRECTAUTH &amp; FEDERATED SIWT</div>
+        <h2>Signing-First Kukai Login</h2>
+        <p style="margin:0;color:var(--muted);font-size:14px;">
+          Requests minimal Beacon signing permission (avoiding <code>operation_request</code> double-popups), signs a structured <code>Micheline 0501</code> challenge (`tz2` Google/Apple/X DirectAuth or `tz1`), and verifies via <code>/api/auth/tezos/verify</code> + reconciles PointCast <code>pc:wallet</code>.
+        </p>
+        <div class="field">
+          <label for="sel-network">Target Tezos Network</label>
+          <select id="sel-network">
+            <option value="mainnet">Tezos Mainnet (Kukai Web DirectAuth + Temple)</option>
+            <option value="shadownet">Tezos Shadownet (rpc.shadownet.teztnets.com · Temple Dev)</option>
+          </select>
+        </div>
+        <div class="btn-row">
+          <button id="btn-siwt" class="btn indigo" type="button">1. Sign In with Kukai / Beacon</button>
+          <a class="btn" href="/.well-known/oauth-authorization-server" target="_blank">OAuth 2.1 Discovery JSON ↗</a>
+          <a class="btn" href="/api/auth/session" target="_blank">Check /api/auth/session ↗</a>
+        </div>
+        <pre id="out-auth" class="console">Waiting for Kukai / PointCast session…</pre>
+      </section>
+
+      <!-- PANEL 2: 1-CLICK BROWSER FA2 ORIGINATION & BATCH CONFIGURE -->
+      <section class="panel">
+        <div class="kicker">02 · NOUNSMONEYFA2 ORIGINATION &amp; MINT DESK</div>
+        <h2>Originate or Mint Dedicated Note</h2>
+        <p style="margin:0;color:var(--muted);font-size:14px;">
+          Originates <a href="/contracts/nouns_money_fa2.py" target="_blank"><code>nouns_money_fa2.py</code></a> (`paused = True`, 100% proceeds → treasury) directly from your browser wallet, configures all 39 TZIP-21 metadata pointers, and calls <code>mint_dedicated</code>.
+        </p>
+        <div class="field">
+          <label for="inp-admin">Administrator &amp; Treasury Address</label>
+          <input id="inp-admin" type="text" value="tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw" />
+        </div>
+        <div class="field">
+          <label for="inp-kt1">Active Contract KT1 (auto-fills on origination)</label>
+          <input id="inp-kt1" type="text" placeholder="KT1… (click Originate below or paste existing KT1)" />
+        </div>
+        <div class="btn-row">
+          <button id="btn-originate" class="btn gold" type="button">Originate NounsMoneyFA2 via Wallet ꜩ</button>
+          <button id="btn-seed-39" class="btn" type="button">Batch Configure 39 Notes + Unpause</button>
+        </div>
+        <div class="field" style="margin-top:4px;">
+          <label for="sel-mint-token">Test Dedicated On-Chain Mint (`mint_dedicated`)</label>
+          <div style="display:flex;gap:8px;">
+            <select id="sel-mint-token" style="flex:1;"></select>
+            <input id="inp-mint-for" type="text" value="For Morgan · 20+ Years" style="flex:1;" />
+            <button id="btn-mint-live" class="btn indigo" type="button">Mint</button>
+          </div>
+        </div>
+        <pre id="out-contract" class="console">Compiled artifact ready: /contracts/nouns_money_fa2_compiled.json (9,604 bytes)</pre>
+      </section>
+
+      <!-- PANEL 3: CLAUDE & CHATGPT LIVE MCP SERVER -->
+      <section class="panel">
+        <div class="kicker">03 · LIVE CLAUDE &amp; CHATGPT STREAMABLE HTTP MCP</div>
+        <h2>Connect Claude or ChatGPT in 10 Seconds</h2>
+        <p style="margin:0;color:var(--muted);font-size:14px;">
+          A live JSON-RPC 2.0 Model Context Protocol endpoint is running on this edge Worker at <code>/api/mcp</code>, exposing <code>nouns_money_list_catalog</code>, <code>nouns_money_dispense_note</code>, <code>nouns_money_prepare_tezos_mint</code>, and <code>nouns_money_physical_atm_spec</code>.
+        </p>
+        <pre class="console">claude mcp add --transport http nouns-money https://nouns-money-atm.mhoydich.workers.dev/api/mcp</pre>
+        <div class="btn-row">
+          <button id="btn-test-mcp-list" class="btn" type="button">Test MCP tools/list</button>
+          <button id="btn-test-mcp-dispense" class="btn gold" type="button">Test MCP Dispense ("For Morgan")</button>
+        </div>
+        <pre id="out-mcp" class="console">Click a button above to invoke the live edge MCP server…</pre>
+      </section>
+
+      <!-- PANEL 4: PHYSICAL ATM HARDWARE CAD & TZIP-21 INSPECTOR -->
+      <section class="panel">
+        <div class="kicker">04 · PHYSICAL ATM CAD &amp; TZIP-21 METADATA ENDPOINTS</div>
+        <h2>Hardware &amp; On-Chain Artifacts</h2>
+        <p style="margin:0;color:var(--muted);font-size:14px;">
+          Every token's TZIP-21 JSON serves both the CC0 Noun <code>displayUri</code> and Noggles-free <code>reverseUri</code> alongside our 1:1 millimeter SendCutSend stainless-steel ATM fascia CAD and Pi 5 Puloon RS-232 daemon.
+        </p>
+        <div class="btn-row">
+          <a class="btn gold" href="/hardware/sendcutsend_fascia_14ga.svg" target="_blank">SendCutSend 14ga Stainless Fascia SVG ↗</a>
+          <a class="btn" href="/hardware/puloon_atm_daemon.py" target="_blank">Pi 5 Puloon RS-232 Daemon (.py) ↗</a>
+          <a class="btn" href="/api/tezos-metadata/contract.json" target="_blank">TZIP-16 contract.json ↗</a>
+          <a class="btn" href="/api/tezos-metadata/1.json" target="_blank">TZIP-21 Token #1 (Comfortably Numb) ↗</a>
+          <a class="btn" href="/dist/Nouns_Money_ATM_Cassette_156x66mm_300DPI.pdf" target="_blank">12-Page ATM Cassette 300-DPI PDF ↓</a>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="https://pointcast.xyz/loom/embed.js" async></script>
+  <script>
+    let CATALOG = null;
+    let COMPILED = null;
+    let beaconClient = null;
+    let activeAddress = null;
+
+    async function ensureBeacon() {
+      if (!window.beacon) {
+        await new Promise((resolve, reject) => {
+          const s = document.createElement("script");
+          s.src = "https://unpkg.com/@airgap/beacon-sdk@4.6.2/dist/walletbeacon.min.js";
+          s.onload = resolve;
+          s.onerror = reject;
+          document.head.appendChild(s);
+        });
+      }
+      const netSel = document.getElementById("sel-network").value;
+      const isShadow = netSel === "shadownet";
+      if (!beaconClient || beaconClient._nmNet !== netSel) {
+        beaconClient = new window.beacon.DAppClient({
+          name: "Nouns Money · PointCast Tezos Studio",
+          preferredNetwork: isShadow ? window.beacon.NetworkType.CUSTOM : window.beacon.NetworkType.MAINNET
+        });
+        beaconClient._nmNet = netSel;
+      }
+      return {
+        client: beaconClient,
+        network: isShadow
+          ? { type: window.beacon.NetworkType.CUSTOM, name: "Shadownet", rpcUrl: "https://rpc.shadownet.teztnets.com" }
+          : { type: window.beacon.NetworkType.MAINNET }
+      };
+    }
+
+    function strToHex(str) {
+      return Array.from(new TextEncoder().encode(str)).map(b => b.toString(16).padStart(2, "0")).join("");
+    }
+
+    async function signInWithKukai() {
+      const out = document.getElementById("out-auth");
+      out.textContent = "Requesting Kukai / Beacon signing-only permission…";
+      try {
+        const { client, network } = await ensureBeacon();
+        const perm = await client.requestPermissions({ network });
+        activeAddress = perm.address;
+        document.getElementById("inp-admin").value = activeAddress;
+        document.getElementById("btn-kukai-top").textContent = `● ${activeAddress.slice(0, 6)}…${activeAddress.slice(-4)}`;
+
+        const chRes = await fetch("/api/auth/tezos/challenge?address=" + encodeURIComponent(activeAddress)).then(r => r.json());
+        const hexMsg = strToHex(chRes.message);
+        const micheline = "0501" + (hexMsg.length / 2).toString(16).padStart(8, "0") + hexMsg;
+        const sig = await client.requestSignPayload({
+          signingType: window.beacon.SigningType.MICHELINE,
+          payload: micheline
+        });
+
+        const verRes = await fetch("/api/auth/tezos/verify", {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({
+            address: activeAddress,
+            publicKey: perm.publicKey,
+            signature: sig.signature,
+            message: chRes.message
+          })
+        }).then(r => r.json());
+
+        localStorage.setItem("pc:wallet", JSON.stringify({ chain: "tezos", address: activeAddress, provider: "kukai" }));
+        out.textContent = JSON.stringify(verRes, null, 2);
+      } catch (e) {
+        out.textContent = "Wallet Notice: " + (e?.message || e);
+      }
+    }
+
+    async function originateContract() {
+      const out = document.getElementById("out-contract");
+      out.textContent = "Loading compiled SmartPy 0.24.1 Michelson (9,604 bytes)…";
+      try {
+        if (!COMPILED) COMPILED = await fetch("/contracts/nouns_money_fa2_compiled.json").then(r => r.json());
+        const { client, network } = await ensureBeacon();
+        const acct = await client.getActiveAccount() || (await client.requestPermissions({ network })).accountInfo;
+        const adminAddr = document.getElementById("inp-admin").value.trim() || acct.address;
+
+        // Replace default admin/treasury address inside initial storage JSON cleanly
+        const storageStr = JSON.stringify(COMPILED.defaultStorage).replaceAll("tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw", adminAddr);
+        const storage = JSON.parse(storageStr);
+
+        out.textContent = `Submitting ORIGINATION via Beacon on ${network.name || "Mainnet"} (admin = ${adminAddr})…`;
+        const op = await client.requestOperation({
+          operationDetails: [{
+            kind: window.beacon.TezosOperationType.ORIGINATION,
+            balance: "0",
+            script: { code: COMPILED.code, storage }
+          }]
+        });
+        const explorer = network.name === "Shadownet" ? "https://shadownet.tzkt.io/" : "https://tzkt.io/";
+        out.textContent = `ORIGINATION BROADCAST!\nOp Hash: ${op.transactionHash}\nExplorer: ${explorer}${op.transactionHash}\nPaste the resulting KT1 address above to batch-configure all 39 notes!`;
+      } catch (e) {
+        out.textContent = "Origination Notice: " + (e?.message || e);
+      }
+    }
+
+    async function batchConfigure39() {
+      const out = document.getElementById("out-contract");
+      const kt1 = document.getElementById("inp-kt1").value.trim();
+      if (!kt1.startsWith("KT1")) {
+        out.textContent = "Enter your originated KT1 address in 'Active Contract KT1' first.";
+        return;
+      }
+      try {
+        const { client, network } = await ensureBeacon();
+        if (!(await client.getActiveAccount())) await client.requestPermissions({ network });
+        const sorted = [...CATALOG.notes].sort((a, b) => a.token_id - b.token_id);
+        // Batch first 20 or all 39 configure_note calls + set_paused(False)!
+        const ops = sorted.map(n => {
+          const uriHex = strToHex(`${window.location.origin}/api/tezos-metadata/${n.token_id}.json`);
+          const mutez = String((n.tez_price || 0) * 1000000);
+          return {
+            kind: window.beacon.TezosOperationType.TRANSACTION,
+            destination: kt1,
+            amount: "0",
+            parameters: {
+              entrypoint: "configure_note",
+              value: {
+                prim: "Pair",
+                args: [
+                  { int: String(n.cap || 0) },
+                  {
+                    prim: "Pair",
+                    args: [
+                      { prim: "True" },
+                      {
+                        prim: "Pair",
+                        args: [
+                          { int: mutez },
+                          {
+                            prim: "Pair",
+                            args: [
+                              { string: n.id },
+                              {
+                                prim: "Pair",
+                                args: [
+                                  { int: String(n.token_id) },
+                                  [{ prim: "Elt", args: [{ string: "" }, { bytes: uriHex }] }]
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          };
+        });
+        ops.push({
+          kind: window.beacon.TezosOperationType.TRANSACTION,
+          destination: kt1,
+          amount: "0",
+          parameters: { entrypoint: "set_paused", value: { prim: "False" } }
+        });
+        out.textContent = `Sending batch of ${ops.length} operations (39 configure_note + unpause) to ${kt1}…`;
+        const res = await client.requestOperation({ operationDetails: ops });
+        out.textContent = `BATCH CONFIGURED & UNPAUSED!\nOp Hash: ${res.transactionHash}`;
+      } catch (e) {
+        out.textContent = "Batch Notice: " + (e?.message || e);
+      }
+    }
+
+    async function mintLiveNote() {
+      const out = document.getElementById("out-contract");
+      const kt1 = document.getElementById("inp-kt1").value.trim();
+      const tid = Number(document.getElementById("sel-mint-token").value);
+      const note = CATALOG.notes.find(n => n.token_id === tid) || CATALOG.notes[0];
+      const who = document.getElementById("inp-mint-for").value.trim() || "For Morgan";
+      if (!kt1.startsWith("KT1")) {
+        // Show exact verified Micheline call parameter ready for origination!
+        const preview = await fetch("/api/mcp", {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({
+            jsonrpc: "2.0", id: 1, method: "tools/call",
+            params: { name: "nouns_money_prepare_tezos_mint", arguments: { note_id: note.id, recipient_for: who, venue_tag: "TEZOS-STUDIO" } }
+          })
+        }).then(r => r.json());
+        out.textContent = "No KT1 pasted yet — showing exact verified TZIP-12 mint_dedicated payload:\n" + JSON.stringify(preview.result, null, 2);
+        return;
+      }
+      try {
+        const { client, network } = await ensureBeacon();
+        const acct = await client.getActiveAccount() || (await client.requestPermissions({ network })).accountInfo;
+        const mutez = String((note.tez_price || 0) * 1000000);
+        const res = await client.requestOperation({
+          operationDetails: [{
+            kind: window.beacon.TezosOperationType.TRANSACTION,
+            destination: kt1,
+            amount: mutez,
+            parameters: {
+              entrypoint: "mint_dedicated",
+              value: {
+                prim: "Pair",
+                args: [
+                  { int: "1" },
+                  {
+                    prim: "Pair",
+                    args: [
+                      { string: who },
+                      {
+                        prim: "Pair",
+                        args: [
+                          { string: acct.address },
+                          { prim: "Pair", args: [{ int: String(tid) }, { string: "NOUNS-MONEY-STUDIO" }] }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }]
+        });
+        out.textContent = `MINTED DEDICATED NOTE #${tid} (${note.title}) FOR "${who}"!\nOp Hash: ${res.transactionHash}`;
+      } catch (e) {
+        out.textContent = "Mint Notice: " + (e?.message || e);
+      }
+    }
+
+    document.getElementById("btn-kukai-top").addEventListener("click", signInWithKukai);
+    document.getElementById("btn-siwt").addEventListener("click", signInWithKukai);
+    document.getElementById("btn-originate").addEventListener("click", originateContract);
+    document.getElementById("btn-seed-39").addEventListener("click", batchConfigure39);
+    document.getElementById("btn-mint-live").addEventListener("click", mintLiveNote);
+
+    document.getElementById("btn-test-mcp-list").addEventListener("click", async () => {
+      const r = await fetch("/api/mcp", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ jsonrpc: "2.0", id: 10, method: "tools/list", params: {} })
+      }).then(x => x.json());
+      document.getElementById("out-mcp").textContent = JSON.stringify(r, null, 2);
+    });
+
+    document.getElementById("btn-test-mcp-dispense").addEventListener("click", async () => {
+      const r = await fetch("/api/mcp", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          jsonrpc: "2.0", id: 11, method: "tools/call",
+          params: {
+            name: "nouns_money_dispense_note",
+            arguments: { note_id: "for-morgan", recipient_for: "Morgan · 20+ Years", venue_memo: "El Segundo Sunset Promenade" }
+          }
+        })
+      }).then(x => x.json());
+      document.getElementById("out-mcp").textContent = JSON.stringify(r, null, 2);
+    });
+
+    fetch("/catalog.json").then(r => r.json()).then(data => {
+      CATALOG = data;
+      document.getElementById("sel-mint-token").innerHTML = data.notes
+        .map(n => `<option value="${n.token_id}">#${n.token_id} · ${n.title} (${n.tez_price || 0} XTZ)</option>`).join("");
+    });
+    fetch("/api/auth/session").then(r => r.json()).then(s => {
+      if (s?.authenticated) {
+        document.getElementById("out-auth").textContent = JSON.stringify(s, null, 2);
+        document.getElementById("btn-kukai-top").textContent = `● ${s.user.address.slice(0, 6)}…${s.user.address.slice(-4)}`;
+      }
+    }).catch(() => {});
+  </script>
+</body>
+</html>

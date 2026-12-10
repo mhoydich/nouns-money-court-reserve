@@ -78,6 +78,8 @@ def note_token_info(catalog, idx, note):
 
 @sp.module
 def m():
+    import main
+
     class NounsMoneyFA2(
         main.Admin,
         main.Fungible,
@@ -214,3 +216,98 @@ def m():
                 ),
                 tag="nouns_money_dispense",
             )
+
+
+# =============================================================================
+# SMARTPY v0.24.1 UNIT TESTS & MICHELSON COMPILATION ARTIFACTS
+# =============================================================================
+@sp.add_test()
+def test_and_compile_nouns_money_fa2():
+    scenario = sp.test_scenario("nouns_money_build", [fa2.t, fa2.main, m])
+    admin = sp.address("tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw")
+    alice = sp.test_account("Alice")
+    bob = sp.test_account("Bob")
+
+    contract_meta = sp.scenario_utils.metadata_of_url(
+        "https://nouns-money-court-reserve.mhoydich.workers.dev/api/tezos-metadata/contract.json"
+    )
+    c = m.NounsMoneyFA2(
+        admin_address=admin,
+        treasury_address=admin,
+        contract_metadata=contract_meta,
+        ledger={},
+        token_metadata=[],
+    )
+    scenario += c
+    scenario.verify(c.data.paused)
+
+    # Configure token #0 (For Morgan, 0 mutez gas-only, cap 200) & token #1 (Golden Slam, 2 tez, cap 500)
+    c.configure_note(
+        token_id=0,
+        price=sp.mutez(0),
+        cap=200,
+        is_open=True,
+        slug="for-morgan",
+        token_info=sp.map(
+            l={
+                "": sp.scenario_utils.bytes_of_string(
+                    "https://nouns-money-court-reserve.mhoydich.workers.dev/api/tezos-metadata/0.json"
+                )
+            }
+        ),
+        _sender=admin,
+    )
+    c.configure_note(
+        token_id=1,
+        price=sp.mutez(2_000_000),
+        cap=2,
+        is_open=True,
+        slug="slam-500",
+        token_info=sp.map(
+            l={
+                "": sp.scenario_utils.bytes_of_string(
+                    "https://nouns-money-court-reserve.mhoydich.workers.dev/api/tezos-metadata/1.json"
+                )
+            }
+        ),
+        _sender=admin,
+    )
+
+    # Reject mint while paused
+    c.mint_dedicated(
+        to_=alice.address, token_id=0, quantity=1,
+        recipient_label="For Morgan", venue_tag="El Segundo",
+        _sender=alice, _valid=False, _exception="NOUNS_MONEY_PAUSED",
+    )
+
+    # Unpause & mint free court/dedication scrip + paid bond forwarding 100% to treasury
+    c.set_paused(False, _sender=admin)
+    c.mint_dedicated(
+        to_=alice.address, token_id=0, quantity=2,
+        recipient_label="For Morgan - 20+ Years", venue_tag="ATM-MAIN-ST",
+        _sender=alice,
+    )
+    scenario.verify(c.data.ledger[(alice.address, 0)] == 2)
+
+    c.mint_dedicated(
+        to_=bob.address, token_id=1, quantity=2,
+        recipient_label="Court #1 Champions", venue_tag="SMASH-815-NASH",
+        _sender=bob, _amount=sp.mutez(4_000_000),
+    )
+    scenario.verify(c.data.ledger[(bob.address, 1)] == 2)
+    scenario.verify(c.balance == sp.mutez(0))
+
+    # Enforce cap
+    c.mint_dedicated(
+        to_=alice.address, token_id=1, quantity=1,
+        recipient_label="Overflow", venue_tag="TEST",
+        _sender=alice, _amount=sp.mutez(2_000_000),
+        _valid=False, _exception="EDITION_CAP_REACHED",
+    )
+
+    # Standard FA2 TZIP-12 transfer works
+    c.transfer(
+        [sp.record(from_=alice.address, txs=[sp.record(to_=bob.address, token_id=0, amount=1)])],
+        _sender=alice,
+    )
+    scenario.verify(c.data.ledger[(bob.address, 0)] == 1)

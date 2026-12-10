@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Baddies \u00b7 LA Court Royalty Scrip",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Serve Looks, Take the Pot \u2014 Westside espresso-noir & rose-gold spirograph lacework. \u2014 Paired Noggles-free sanctuary back: The Twenty-Year Promenade \u00b7 Twilight (MM-20YRS-FOREVER). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/baddies",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/baddies.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/baddies.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-twilight-rose-promenade.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/baddies.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-twilight-rose-promenade.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/baddies.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "worlds"
+    },
+    {
+      "name": "Art Units",
+      "value": "100"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "BAD-2027-LA-099"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-cherry \u00b7 hip-rose noggles \u00b7 heart-bling"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Twenty-Year Promenade \u00b7 Twilight"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "MM-20YRS-FOREVER"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "worlds"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 500 Golden Slam Reserve Bond",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Swiss-Franc vertical 9:16 championship bond with translucent polymer pickleball court window. \u2014 Paired Noggles-free sanctuary back: Golden Slam Astrolabe Colonnade (GS-2027-CA-00500). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/slam-500",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/slam-500.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/slam-500.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-golden-slam.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/slam-500.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "720x1280",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-golden-slam.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "720x1280",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/slam-500.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "bonds"
+    },
+    {
+      "name": "Art Units",
+      "value": "500"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "GS-500-040000N"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-crown \u00b7 honey noggles \u00b7 gold-ingot"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "Golden Slam Astrolabe Colonnade"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "GS-2027-CA-00500"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "bonds"
+  ]
+}

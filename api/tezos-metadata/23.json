@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Court Fire \u00b7 Hands Battle Reserve",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Heat in the Kitchen \u2014 charred carbon weave & molten solar-flare lathework. \u2014 Paired Noggles-free sanctuary back: The Midnight Soundstage \u00b7 Encore (NM-2027-STAGE-081). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/court-fire",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/court-fire.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/court-fire.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-echo-stage.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/court-fire.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-echo-stage.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/court-fire.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "worlds"
+    },
+    {
+      "name": "Art Units",
+      "value": "50"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "CFR-2027-999F"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-volcano \u00b7 yellow-orange noggles"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Midnight Soundstage \u00b7 Encore"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-STAGE-081"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "worlds"
+  ]
+}

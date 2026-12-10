@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Comfortably Numb \u00b7 1979 Wall Tribute",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Hello? Is there anybody in there? Engraved stone brick masonry, crimson calligraphy, twin stadium beams & distant ship smoke on the horizon (Spotify \u00b7 5HNCy40Ni5BZJFw1TKzRsC). \u2014 Paired Noggles-free sanctuary back: The Breach in the Wall \u00b7 Horizon (1979) (NM-1979-CNUMB-622). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/comfortably-numb",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/comfortably-numb.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/comfortably-numb.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-breach-horizon.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/comfortably-numb.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-breach-horizon.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/comfortably-numb.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "moody"
+    },
+    {
+      "name": "Art Units",
+      "value": "79"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "PF-1979-CNUMB-622"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-wall (#219) \u00b7 red noggles \u00b7 vinyl-lp"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Breach in the Wall \u00b7 Horizon (1979)"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-1979-CNUMB-622"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "moody"
+  ]
+}

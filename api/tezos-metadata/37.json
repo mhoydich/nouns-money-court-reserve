@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 PointCast Shortwave & Loom Scrip",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Human + AI broadcast note linking PointCast Listening Room (0339), Shortwave, and Loom #nouns-money. \u2014 Paired Noggles-free sanctuary back: The Shortwave Broadcast Lattice \u00b7 Dusk (NM-2027-CAST-0697). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/pointcast-shortwave",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/pointcast-shortwave.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/pointcast-shortwave.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-pointcast-shortwave-tower.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/pointcast-shortwave.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-pointcast-shortwave-tower.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/pointcast-shortwave.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "clubs"
+    },
+    {
+      "name": "Art Units",
+      "value": "339"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "PC-LOOM-0339-ESC"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-boombox (#20) \u00b7 blue noggles \u00b7 vinyl-lp"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Shortwave Broadcast Lattice \u00b7 Dusk"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-CAST-0697"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "clubs"
+  ]
+}

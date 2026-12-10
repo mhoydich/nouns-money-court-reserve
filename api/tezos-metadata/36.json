@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Main Street ATM Dispenser \u00b7 Series I",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Celebrating the first physical Nouns Money Puloon LCDM dispenser \u2014 156\u00d766.3mm 32lb cotton notes & 80mm thermal receipts. \u2014 Paired Noggles-free sanctuary back: Coastal Water Tower & Evening Dunes (NM-2027-ES-TOWER). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/atm-main-street",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/atm-main-street.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/atm-main-street.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-elsegundo-watertower-dusk.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/atm-main-street.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-elsegundo-watertower-dusk.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/atm-main-street.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "clubs"
+    },
+    {
+      "name": "Art Units",
+      "value": "275"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "ATM-275MAIN-2027"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-vending-machine (#240) \u00b7 black noggles \u00b7 rainbow-walk"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "Coastal Water Tower & Evening Dunes"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-ES-TOWER"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "clubs"
+  ]
+}

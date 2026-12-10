@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Tezos Passport \u00b7 Kukai & FA2 Reserve",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "The wallet is a passport \u2014 Kukai DirectAuth tz2 social login, SmartPy v0.24.1 dedicated FA2, tez-rally & Tez402. \u2014 Paired Noggles-free sanctuary back: Low-Tide Mirror Sand & Rhythm Circle (NM-2027-DRUM-310). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/tezos-passport",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/tezos-passport.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/tezos-passport.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-venice-drum-sunset.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/tezos-passport.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-venice-drum-sunset.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/tezos-passport.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "worlds"
+    },
+    {
+      "name": "Art Units",
+      "value": "402"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "XTZ-FA2-TEZ402"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-wallet (#220) \u00b7 teal noggles \u00b7 blue-checkers"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "Low-Tide Mirror Sand & Rhythm Circle"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-DRUM-310"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "worlds"
+  ]
+}

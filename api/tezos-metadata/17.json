@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 1,000 Golden Pickle (11-0 Shutout Bond)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Unlocked only when a team wins an official game 11-0. \u2014 Paired Noggles-free sanctuary back: Champions Oculus \u00b7 Vertical Tour Sanctuary (CAPA-2027-OCULUS). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/slam-1000",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/slam-1000.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/slam-1000.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-champions-oculus.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/slam-1000.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "720x1280",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-champions-oculus.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "720x1280",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/slam-1000.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "bonds"
+    },
+    {
+      "name": "Art Units",
+      "value": "1000"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "GP-1000-1100-N"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-pickle \u00b7 red noggles \u00b7 $-bling"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "Champions Oculus \u00b7 Vertical Tour Sanctuary"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "CAPA-2027-OCULUS"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "bonds"
+  ]
+}

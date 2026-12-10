@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 1,000 Pacific Whale Bankroll",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Abyssal emerald-black high-roller stack backed by Catalina Kelp Forest Sunbeams. \u2014 Paired Noggles-free sanctuary back: Catalina Kelp Forest Sunbeams (NM-2027-KELP-033). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/whale-1000",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/whale-1000.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/whale-1000.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-kelp-forest-cathedral.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/whale-1000.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-kelp-forest-cathedral.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/whale-1000.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "bankroll"
+    },
+    {
+      "name": "Art Units",
+      "value": "1000"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "WHALE-1000-STACK"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-whale-alive \u00b7 fullblack noggles \u00b7 $-bling"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "Catalina Kelp Forest Sunbeams"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-KELP-033"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "bankroll"
+  ]
+}

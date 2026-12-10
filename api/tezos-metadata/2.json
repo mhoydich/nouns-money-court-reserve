@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Talk to Me \u00b7 In the Air Tonight",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Chiaroscuro spotlight & concentric gated-reverb drum waves for late-night court conversations. \u2014 Paired Noggles-free sanctuary back: The Midnight Soundstage \u00b7 Encore (NM-2027-STAGE-081). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/phil-collins",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/phil-collins.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/phil-collins.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-echo-stage.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/phil-collins.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-echo-stage.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/phil-collins.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "moody"
+    },
+    {
+      "name": "Art Units",
+      "value": "81"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "PC-1981-TALKTOME"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-cordlessphone \u00b7 smoke noggles \u00b7 vinyl-lp"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Midnight Soundstage \u00b7 Encore"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-STAGE-081"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "moody"
+  ]
+}

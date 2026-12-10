@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Nouns Money Main St. ATM — 1:1 Millimeter Laser-Cut Fascia CAD Master
+  Ready for direct upload to SendCutSend.com!
+  Recommended Material: 304 Stainless Steel (#4 Brushed Finish), 0.075" (14 gauge / 1.9 mm)
+  Outer Dimensions: 340.0 mm Wide x 460.0 mm High (units = exact millimeters)
+  Cutouts:
+    1. Waveshare 10.1" Capacitive Touch Active Bezel Window: 223.0 x 135.0 mm (R4 corners)
+    2. Puloon LCDM-1000 / LCDM-2000 Banknote Exit Throat (for 156.0 x 66.3 mm bills): 172.0 x 18.0 mm (R9 stadium slot)
+    3. Epson TM-T20III 80mm Auto-Cut Thermal Receipt Slot: 86.0 x 12.0 mm (R6 stadium slot)
+    4. NFC / Apple Pay / Tez402 Reader Window (ACR1252U polycarbonate backplate): 54.0 x 54.0 mm (R8)
+    5. 6x Outer M5 Countersunk Cabinet Mounting Holes (5.3 mm dia, 15.0 mm inset)
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="340mm" height="460mm" viewBox="0 0 340 460">
+  <g id="CUT_LINES" fill="none" stroke="#000000" stroke-width="0.25">
+    <!-- Outer Perimeter: 340 x 460 mm with R12 rounded corners -->
+    <rect x="0" y="0" width="340" height="460" rx="12" ry="12" />
+
+    <!-- 6x M5 Perimeter Mounting Holes (5.3 mm clearance) -->
+    <circle cx="16" cy="16" r="2.65" />
+    <circle cx="324" cy="16" r="2.65" />
+    <circle cx="16" cy="230" r="2.65" />
+    <circle cx="324" cy="230" r="2.65" />
+    <circle cx="16" cy="444" r="2.65" />
+    <circle cx="324" cy="444" r="2.65" />
+
+    <!-- 1. 10.1" Capacitive Touchscreen Viewport (223.0 x 135.0 mm centered at X=170, Y=146.5) -->
+    <rect x="58.5" y="79.0" width="223.0" height="135.0" rx="4" ry="4" />
+    <!-- 4x M3 Screen Bracket Stud/Clearance Holes -->
+    <circle cx="48.5" cy="89.0" r="1.65" />
+    <circle cx="291.5" cy="89.0" r="1.65" />
+    <circle cx="48.5" cy="204.0" r="1.65" />
+    <circle cx="291.5" cy="204.0" r="1.65" />
+
+    <!-- 2. Puloon LCDM-1000 / LCDM-2000 Bill Exit Throat (172.0 x 18.0 mm for 156 mm wide notes + 8 mm clearance each side) -->
+    <rect x="84.0" y="274.0" width="172.0" height="18.0" rx="9" ry="9" />
+    <!-- Status LED indicator hole (5.0 mm LED bezel) -->
+    <circle cx="268.0" cy="283.0" r="2.55" />
+
+    <!-- 3. Epson TM-T20III 80mm Thermal Receipt Exit Slot (86.0 x 12.0 mm, lower-left) -->
+    <rect x="58.5" y="356.0" width="86.0" height="12.0" rx="6" ry="6" />
+
+    <!-- 4. ACR1252U NFC / QR Reader Back-Mount Window (54.0 x 54.0 mm, lower-right) -->
+    <rect x="227.5" y="335.0" width="54.0" height="54.0" rx="8" ry="8" />
+  </g>
+
+  <!-- NON-CUT REFERENCE ETCH / LASER ENGRAVING LAYER (Blue #0055FF = SendCutSend Laser Marking!) -->
+  <g id="LASER_ETCH" fill="none" stroke="#0055ff" stroke-width="0.2" font-family="monospace" font-size="5">
+    <text x="170" y="42" text-anchor="middle" font-size="8.5" fill="#0055ff">NOUNS MONEY  *  MAIN ST. ATM</text>
+    <text x="170" y="54" text-anchor="middle" font-size="4.2" fill="#0055ff">NOT LEGAL TENDER. JUST TENDER.  *  EL SEGUNDO 90245</text>
+    <text x="170" y="266" text-anchor="middle" font-size="4.0" fill="#0055ff">TAKE DEDICATED NOTE (156 x 66.3 MM)</text>
+    <text x="101.5" y="349" text-anchor="middle" font-size="3.6" fill="#0055ff">THERMAL RECEIPT</text>
+    <text x="254.5" y="328" text-anchor="middle" font-size="3.6" fill="#0055ff">TAP KUKAI / NFC</text>
+  </g>
+</svg>

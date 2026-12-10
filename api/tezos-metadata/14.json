@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Good Feels \u00d7 Good Vibes Reserve",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Sparkling Blood Orange & Pineapple Mango seltzer bubbles + fast-acting Good Vibes syrup waves. \u2014 Paired Noggles-free sanctuary back: The Old-Growth Sequoia Clearing (NM-2027-GROVE-500). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/good-feels",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/good-feels.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/good-feels.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-redwood-amphitheater.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/good-feels.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-redwood-amphitheater.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/good-feels.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "scrips"
+    },
+    {
+      "name": "Art Units",
+      "value": "25"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "GF-GV-500MG-CA"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-pineapple \u00b7 watermelon noggles"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Old-Growth Sequoia Clearing"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-GROVE-500"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "scrips"
+  ]
+}

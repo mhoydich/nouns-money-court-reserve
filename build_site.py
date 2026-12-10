@@ -68,7 +68,13 @@ CATALOG = {
         {"id": "back-coastal-pavilion", "title": "Pacific Twilight Pavilion", "serial": "NM-2027-ES-90245", "orientation": "horizontal", "mood": "Golden-hour coastal court pavilion, palm silhouettes & water tower horizon.", "image": "/assets/back-coastal-pavilion.webp"},
         {"id": "back-celestial-prism", "title": "Celestial Observatory Nocturne", "serial": "NM-2027-LA-00108", "orientation": "horizontal", "mood": "Seven-band harmonic wave field around a quiet night observatory.", "image": "/assets/back-celestial-prism.webp"},
         {"id": "back-golden-slam", "title": "Golden Slam Astrolabe Colonnade", "serial": "GS-2027-CA-00500", "orientation": "vertical", "mood": "Sacred-geometry rose window over an aspirational palm stadium (9:16 vertical).", "image": "/assets/back-golden-slam.webp"},
-        {"id": "back-champions-oculus", "title": "Champions Oculus · Vertical Tour Sanctuary", "serial": "CAPA-2027-OCULUS", "orientation": "vertical", "mood": "Zenith celestial astrolabe oculus pouring light onto a colonnaded center court (9:16 vertical).", "image": "/assets/back-champions-oculus.webp"}
+        {"id": "back-champions-oculus", "title": "Champions Oculus · Vertical Tour Sanctuary", "serial": "CAPA-2027-OCULUS", "orientation": "vertical", "mood": "Zenith celestial astrolabe oculus pouring light onto a colonnaded center court (9:16 vertical).", "image": "/assets/back-champions-oculus.webp"},
+        {"id": "back-elsegundo-watertower-dusk", "title": "Coastal Water Tower & Evening Dunes", "serial": "NM-2027-ES-TOWER", "orientation": "horizontal", "mood": "Riveted steel coastal water tower rising over sea-grass dunes and twilight Pacific clouds.", "image": "/assets/back-elsegundo-watertower-dusk.webp"},
+        {"id": "back-pointcast-shortwave-tower", "title": "The Shortwave Broadcast Lattice · Dusk", "serial": "NM-2027-CAST-0697", "orientation": "horizontal", "mood": "Guyed shortwave mast radiating concentric skywave ionospheric arcs across the Pacific.", "image": "/assets/back-pointcast-shortwave-tower.webp"},
+        {"id": "back-joshua-tree-starvault", "title": "High-Desert Yucca & Milky Way Vault", "serial": "NM-2027-MOJAVE-760", "orientation": "horizontal", "mood": "Sculpted desert Joshua tree silhouette and boulders beneath a sweeping Milky Way river of stars.", "image": "/assets/back-joshua-tree-starvault.webp"},
+        {"id": "back-kelp-forest-cathedral", "title": "Catalina Kelp Forest Sunbeams", "serial": "NM-2027-KELP-033", "orientation": "horizontal", "mood": "Giant Pacific kelp columns ascending toward refracted morning ocean caustics.", "image": "/assets/back-kelp-forest-cathedral.webp"},
+        {"id": "back-vinyl-listening-alcove", "title": "The Midnight Hi-Fi Listening Alcove", "serial": "NM-2027-HIFI-339", "orientation": "horizontal", "mood": "Warm walnut acoustic slats, dual multicell horn flares, and harmonic standing waves.", "image": "/assets/back-vinyl-listening-alcove.webp"},
+        {"id": "back-venice-drum-sunset", "title": "Low-Tide Mirror Sand & Rhythm Circle", "serial": "NM-2027-DRUM-310", "orientation": "horizontal", "mood": "Wet low-tide beach reflecting glowing sunset clouds and concentric acoustic cadence rings.", "image": "/assets/back-venice-drum-sunset.webp"}
     ],
     "notes": [
         # Dedication & Music Tributes
@@ -77,9 +83,11 @@ CATALOG = {
         {"id": "phil-collins", "token_id": 2, "tez_price": 0, "cap": 500, "title": "Talk to Me · In the Air Tonight", "category": "moody", "denom": "81", "serial": "PC-1981-TALKTOME", "trait": "head-cordlessphone · smoke noggles · vinyl-lp", "reverse": "back-echo-stage", "story": "Chiaroscuro spotlight & concentric gated-reverb drum waves for late-night court conversations.", "image": "/assets/phil-collins.webp"},
         {"id": "pink-floyd", "token_id": 3, "tez_price": 0, "cap": 500, "title": "Dark Side of the Dink · Prism Edition", "category": "moody", "denom": "100", "serial": "PF-1973-2027-LA", "trait": "head-pyramid · black-rgb noggles · rainbow-steps", "reverse": "back-celestial-prism", "story": "A single white pickleball beam refracting into a 7-color woven guilloche spectrum.", "image": "/assets/pink-floyd.webp"},
         {"id": "moody-fog", "token_id": 4, "tez_price": 0, "cap": 500, "title": "Marine Layer · Last Game at 9:58 PM", "category": "moody", "denom": "50", "serial": "MDY-2158-FOG-CA", "trait": "head-moon · deep-teal noggles · dusk-gradient", "reverse": "back-marine-sanctuary", "story": "Coastal fog rolling over the fence while one warm tungsten court lamp still hums.", "image": "/assets/moody-fog.webp"},
-        {"id": "moody-rain", "token_id": 5, "tez_price": 0, "cap": 500, "title": "Velvet Rain · Squeegee & Stay", "category": "moody", "denom": "20", "serial": "MDY-RAIN-0020-LA", "trait": "head-cloud · smoke noggles · rain-drops", "reverse": "back-marine-sanctuary", "story": "For the crew that rolls the wet asphalt dry and plays one more to eleven.", "image": "/assets/moody-rain.webp"},
-        {"id": "la-sunset", "token_id": 6, "tez_price": 0, "cap": 1000, "title": "Los Angeles · Endless Golden Hour", "category": "moody", "denom": "100", "serial": "LA-310-213-SUNSET", "trait": "head-sunset · sunset-noggles", "reverse": "back-california-poppy-coast", "story": "South Bay to Griffith — 256 courts under Pacific violet-amber skies.", "image": "/assets/la-sunset.webp"},
-        # El Segundo & South Bay Clubs
+        {"id": "moody-rain", "token_id": 5, "tez_price": 0, "cap": 500, "title": "Velvet Rain · Squeegee & Stay", "category": "moody", "denom": "20", "serial": "MDY-RAIN-0020-LA", "trait": "head-cloud · smoke noggles · rain-drops", "reverse": "back-vinyl-listening-alcove", "story": "For the crew that rolls the wet asphalt dry and plays one more to eleven.", "image": "/assets/moody-rain.webp"},
+        {"id": "la-sunset", "token_id": 6, "tez_price": 0, "cap": 1000, "title": "Los Angeles · Endless Golden Hour", "category": "moody", "denom": "100", "serial": "LA-310-213-SUNSET", "trait": "head-sunset · sunset-noggles", "reverse": "back-joshua-tree-starvault", "story": "South Bay to Griffith & Mojave — 256 courts under California twilight skies.", "image": "/assets/la-sunset.webp"},
+        # El Segundo, Main St. ATM & South Bay Clubs
+        {"id": "atm-main-street", "token_id": 36, "tez_price": 0, "cap": 0, "title": "Main Street ATM Dispenser · Series I", "category": "clubs", "denom": "275", "serial": "ATM-275MAIN-2027", "trait": "head-vending-machine (#240) · black noggles · rainbow-walk", "reverse": "back-elsegundo-watertower-dusk", "story": "Celebrating the first physical Nouns Money Puloon LCDM dispenser — 156×66.3mm 32lb cotton notes & 80mm thermal receipts.", "image": "/assets/atm-main-street.webp"},
+        {"id": "pointcast-shortwave", "token_id": 37, "tez_price": 0, "cap": 0, "title": "PointCast Shortwave & Loom Scrip", "category": "clubs", "denom": "339", "serial": "PC-LOOM-0339-ESC", "trait": "head-boombox (#20) · blue noggles · vinyl-lp", "reverse": "back-pointcast-shortwave-tower", "story": "Human + AI broadcast note linking PointCast Listening Room (0339), Shortwave, and Loom #nouns-money.", "image": "/assets/pointcast-shortwave.webp"},
         {"id": "es-clubs", "token_id": 7, "tez_price": 0, "cap": 0, "title": "El Segundo Winner & Wager Scrip", "category": "clubs", "denom": "20", "serial": "ES-90245-SMASH", "trait": "head-bear · court-green noggles · gold-ingot", "reverse": "back-coastal-pavilion", "story": "Honoring California SMASH (815 N Nash), Fenix luxury court craft, and Recreation Park Courts.", "image": "/assets/es-clubs.webp"},
         {"id": "network-es", "token_id": 8, "tez_price": 1, "cap": 534, "title": "Network El Segundo · Series I", "category": "clubs", "denom": "100", "serial": "ESC-2027-0001-MH", "trait": "head-satellite · blue noggles · 3x3-matrix", "reverse": "back-deep-space-dish", "story": "PointCast ESC #534AB7 aerospace radar & coastal grid tender (33.9192° N, 118.4165° W).", "image": "/assets/network-es.webp"},
         {"id": "pvtc", "token_id": 9, "tez_price": 0, "cap": 500, "title": "Palos Verdes Tennis Club · PVTC", "category": "clubs", "denom": "100", "serial": "PVTC-1961-PVE-CA", "trait": "head-fir · grass noggles · club-insignia", "reverse": "back-eucalyptus-canyon", "story": "Peninsula eucalyptus & Paseo del Campo heritage racquet & pickleball scrip (Est. 1961).", "image": "/assets/pvtc.webp"},
@@ -87,7 +95,7 @@ CATALOG = {
         # Hospitality Scrips
         {"id": "mayberry-ipa", "token_id": 11, "tez_price": 0, "cap": 0, "title": "El Segundo Brewing · Mayberry IPA Scrip", "category": "scrips", "denom": "9", "serial": "ESBC-140MAIN-72", "trait": "head-beer · honey noggles · mosaic-hop-leaf", "reverse": "back-mosaic-hop-conservatory", "story": "140 Main St · Mosaic West Coast IPA (7.2% ABV) · Good for one cold post-match pint.", "image": "/assets/mayberry-ipa.webp"},
         {"id": "coffee-scrip", "token_id": 12, "tez_price": 0, "cap": 0, "title": "Dawn Patrol · Morning Coffee Scrip", "category": "scrips", "denom": "7", "serial": "CAFE-0700AM-ES", "trait": "head-mug · smoke noggles", "reverse": "back-dawn-roastery-courtyard", "story": "First game at 7:00 AM — runner-up buys the cortados and cold brews.", "image": "/assets/coffee-scrip.webp"},
-        {"id": "happy-hour", "token_id": 13, "tez_price": 0, "cap": 0, "title": "Apres-Court · Happy Hour Tab Scrip", "category": "scrips", "denom": "25", "serial": "HH-5PM-CLUB-TAB", "trait": "head-wine · hip-rose noggles · sunset", "reverse": "back-coastal-pavilion", "story": "5:00 PM sunset doubles — good for the first round at The Kitchen bar.", "image": "/assets/happy-hour.webp"},
+        {"id": "happy-hour", "token_id": 13, "tez_price": 0, "cap": 0, "title": "Apres-Court · Happy Hour Tab Scrip", "category": "scrips", "denom": "25", "serial": "HH-5PM-CLUB-TAB", "trait": "head-wine · hip-rose noggles · sunset", "reverse": "back-vinyl-listening-alcove", "story": "5:00 PM sunset doubles — good for the first round at The Kitchen bar.", "image": "/assets/happy-hour.webp"},
         {"id": "good-feels", "token_id": 14, "tez_price": 0, "cap": 500, "title": "Good Feels × Good Vibes Reserve", "category": "scrips", "denom": "25", "serial": "GF-GV-500MG-CA", "trait": "head-pineapple · watermelon noggles", "reverse": "back-redwood-amphitheater", "story": "Sparkling Blood Orange & Pineapple Mango seltzer bubbles + fast-acting Good Vibes syrup waves.", "image": "/assets/good-feels.webp"},
         # Vertical 9:16 Golden Slam & CAPA 2027 Tour Bonds
         {"id": "slam-500", "token_id": 15, "tez_price": 2, "cap": 500, "title": "500 Golden Slam Reserve Bond", "category": "bonds", "denom": "500", "serial": "GS-500-040000N", "trait": "head-crown · honey noggles · gold-ingot", "reverse": "back-golden-slam", "vertical": True, "story": "Swiss-Franc vertical 9:16 championship bond with translucent polymer pickleball court window.", "image": "/assets/slam-500.webp"},
@@ -95,7 +103,8 @@ CATALOG = {
         {"id": "slam-1000", "token_id": 17, "tez_price": 3, "cap": 110, "title": "1,000 Golden Pickle (11-0 Shutout Bond)", "category": "bonds", "denom": "1000", "serial": "GP-1000-1100-N", "trait": "head-pickle · red noggles · $-bling", "reverse": "back-champions-oculus", "vertical": True, "story": "Unlocked only when a team wins an official game 11-0.", "image": "/assets/slam-1000.webp"},
         {"id": "slam-777", "token_id": 18, "tez_price": 2, "cap": 777, "title": "777 Court Sovereign (5-Win Streak Bond)", "category": "bonds", "denom": "777", "serial": "KOC-777-0005-N", "trait": "head-goldcoin · honey noggles", "reverse": "back-golden-slam", "vertical": True, "story": "Awarded for holding Court #1 for five consecutive challenge games.", "image": "/assets/slam-777.webp"},
         {"id": "slam-250", "token_id": 19, "tez_price": 1, "cap": 250, "title": "250 ATP Miracle Bounty Bond", "category": "bonds", "denom": "250", "serial": "ATP-250-0020-N", "trait": "head-flamingo · frog-green noggles", "reverse": "back-champions-oculus", "vertical": True, "story": "Minted on witness sign-off of a clean Around-The-Post winner.", "image": "/assets/slam-250.webp"},
-        # Teams & Collector Worlds
+        # Teams, Tezos Passport & Collector Worlds
+        {"id": "tezos-passport", "token_id": 38, "tez_price": 0, "cap": 0, "title": "Tezos Passport · Kukai & FA2 Reserve", "category": "worlds", "denom": "402", "serial": "XTZ-FA2-TEZ402", "trait": "head-wallet (#220) · teal noggles · blue-checkers", "reverse": "back-venice-drum-sunset", "story": "The wallet is a passport — Kukai DirectAuth tz2 social login, SmartPy v0.24.1 dedicated FA2, tez-rally & Tez402.", "image": "/assets/tezos-passport.webp"},
         {"id": "the-squeeze", "token_id": 20, "tez_price": 0, "cap": 500, "title": "The Squeeze · Team Reserve Scrip", "category": "worlds", "denom": "50", "serial": "SQZ-2027-011S", "trait": "head-watermelon · yellow noggles · checkers", "reverse": "back-mosaic-hop-conservatory", "story": "Apply Kitchen Pressure — zesty citrus-watermelon intaglio compression waves.", "image": "/assets/the-squeeze.webp"},
         {"id": "team-eleven", "token_id": 21, "tez_price": 0, "cap": 1111, "title": "Team Eleven · Game Point Reserve", "category": "worlds", "denom": "11", "serial": "ELV-0011-0011-LA", "trait": "head-diamond-blue · light-grey noggles", "reverse": "back-deep-space-dish", "story": "First to Eleven, Win by Two — brushed platinum & raw T700 diagonal carbon weave.", "image": "/assets/team-eleven.webp"},
         {"id": "baddies", "token_id": 22, "tez_price": 0, "cap": 500, "title": "Baddies · LA Court Royalty Scrip", "category": "worlds", "denom": "100", "serial": "BAD-2027-LA-099", "trait": "head-cherry · hip-rose noggles · heart-bling", "reverse": "back-twilight-rose-promenade", "story": "Serve Looks, Take the Pot — Westside espresso-noir & rose-gold spirograph lacework.", "image": "/assets/baddies.webp"},
@@ -103,8 +112,8 @@ CATALOG = {
         {"id": "candy-crush", "token_id": 24, "tez_price": 0, "cap": 500, "title": "Sugar Crush · Sweet Spot Reserve", "category": "worlds", "denom": "25", "serial": "CND-2027-777S", "trait": "head-cotton-candy · pink-magenta noggles", "reverse": "back-california-poppy-coast", "story": "Spun-sugar cotton guilloche, translucent sour-gummy spheres, and candy-striped foil.", "image": "/assets/candy-crush.webp"},
         {"id": "treasure-ai", "token_id": 25, "tez_price": 1, "cap": 500, "title": "Treasure Island × Frontier AI Doubloon", "category": "worlds", "denom": "500", "serial": "TI-AI-2027-CA", "trait": "head-pirateship · honey noggles · gold-anchor", "reverse": "back-uncharted-atoll", "story": "X Marks the Kitchen — nautical chart engraved with Antigravity, Claude, and ChatGPT navigator houses.", "image": "/assets/treasure-ai.webp"},
         # Heavy Money Bankrolls
-        {"id": "whale-1000", "token_id": 26, "tez_price": 2, "cap": 250, "title": "1,000 Pacific Whale Bankroll", "category": "bankroll", "denom": "1000", "serial": "WHALE-1000-STACK", "trait": "head-whale-alive · fullblack noggles · $-bling", "reverse": "back-tidal-bathymetry", "story": "Abyssal emerald-black high-roller stack for championship money games.", "image": "/assets/whale-1000.webp"},
-        {"id": "safe-5000", "token_id": 27, "tez_price": 3, "cap": 100, "title": "5,000 Iron Vault Safe Reserve", "category": "bankroll", "denom": "5000", "serial": "VAULT-5000-BULLION", "trait": "head-wallsafe · honey noggles · gold-ingot", "reverse": "back-sovereign-vault-rotunda", "story": "Gunmetal steel & 24K bullion combination escrow locked until match point.", "image": "/assets/safe-5000.webp"},
+        {"id": "whale-1000", "token_id": 26, "tez_price": 2, "cap": 250, "title": "1,000 Pacific Whale Bankroll", "category": "bankroll", "denom": "1000", "serial": "WHALE-1000-STACK", "trait": "head-whale-alive · fullblack noggles · $-bling", "reverse": "back-kelp-forest-cathedral", "story": "Abyssal emerald-black high-roller stack backed by Catalina Kelp Forest Sunbeams.", "image": "/assets/whale-1000.webp"},
+        {"id": "safe-5000", "token_id": 27, "tez_price": 3, "cap": 100, "title": "5,000 Iron Vault Safe Reserve", "category": "bankroll", "denom": "5000", "serial": "VAULT-5000-BULLION", "trait": "head-wallsafe · honey noggles · gold-ingot", "reverse": "back-tidal-bathymetry", "story": "Gunmetal steel & 24K bullion combination escrow locked until match point.", "image": "/assets/safe-5000.webp"},
         {"id": "treasury-10000", "token_id": 28, "tez_price": 5, "cap": 50, "title": "10,000 Grand Radium Treasury", "category": "bankroll", "denom": "10000", "serial": "TREAS-10000-RADIUM", "trait": "head-bank · red noggles · chain-logo", "reverse": "back-sovereign-vault-rotunda", "story": "Uranium-green radium security threads & sovereign 24K marble engraving.", "image": "/assets/treasury-10000.webp"},
         # Core 1-100 Court Denominations
         {"id": "dink-100", "token_id": 29, "tez_price": 1, "cap": 0, "title": "100 Sovereign Pickle Reserve", "category": "core", "denom": "100", "serial": "PB-100-CC0-001", "trait": "head-pickle · red noggles · $-bling", "reverse": "back-sovereign-vault-rotunda", "story": "Crossed raw T700 woven carbon paddles & golden pickle centerpiece.", "image": "/assets/dink-100.webp"},
@@ -398,30 +407,134 @@ collector_pages[0].save(pdf_collector, "PDF", resolution=300.0, save_all=True, a
 collector_pages[0].save(os.path.join(ARTIFACT_DIR, "Nouns_Money_2027_Duplex_Kinkos_300DPI.pdf"), "PDF", resolution=300.0, save_all=True, append_images=collector_pages[1:])
 print("Saved Collector 8-Page 300-DPI Duplex Master PDF:", pdf_collector)
 
-# (B) Physical ATM Cassette Master PDF: 156.0 x 66.3 mm = 6.142" x 2.610" = 1843 x 783 px @ 300 DPI (3-up per sheet!)
+# (B) Physical ATM Cassette Master PDF: 156.0 x 66.3 mm = 6.142" x 2.610" = 1843 x 783 px @ 300 DPI (6 Sheets = 12 Pages = 18 Duplex Notes!)
 atm_pages = [
+    # ATM Sheet 1: Main St ATM + Mayberry IPA + Dawn Patrol Coffee
     duplex_page([
+        A("edition_main_street_atm_dispenser_2027.jpg"),
         A("edition_elsegundo_brewing_mayberry_ipa.jpg"),
-        A("edition_pink_floyd_comfortably_numb_1979.jpg"),
-        A("edition_elsegundo_clubs_scrip_1796913893745.jpg"),
+        A("edition_dawn_patrol_coffee_scrip.jpg"),
     ], "ATM CASSETTE SPEC (156.0 x 66.3 mm · PULOON LCDM / HYOSUNG CDU) · SHEET 1 FRONT", bw=1843, bh=783, gap=140, y_start=190),
     duplex_page([
+        A("reverse_sanctuary_watertower_dusk_2027.jpg"),
         A("reverse_sanctuary_hop_conservatory_2027.jpg"),
-        A("reverse_sanctuary_breach_horizon_1979.jpg"),
-        A("reverse_sanctuary_poppy_headlands_2027.jpg"),
+        A("reverse_sanctuary_dawn_courtyard_2027.jpg"),
     ], "ATM CASSETTE SPEC (156.0 x 66.3 mm · 32LB COTTON OR 95GSM YUPO) · SHEET 1 BACK", bw=1843, bh=783, gap=140, y_start=190),
+    # ATM Sheet 2: For Morgan + Comfortably Numb '79 + Phil Collins Talk to Me
     duplex_page([
         A("edition_for_morgan_20_years.jpg"),
-        A("cc0_noun_dink_100_1796770166819.jpg"),
-        A("cc0_noun_dink_20_clean_1796770194426.jpg"),
+        A("edition_pink_floyd_comfortably_numb_1979.jpg"),
+        A("edition_phil_collins_talk_to_me.jpg"),
     ], "ATM CASSETTE SPEC (156.0 x 66.3 mm · PULOON LCDM / HYOSUNG CDU) · SHEET 2 FRONT", bw=1843, bh=783, gap=140, y_start=190),
     duplex_page([
         A("reverse_sanctuary_twenty_year_promenade.jpg"),
-        A("reverse_sanctuary_rotunda_oculus_2027.jpg"),
-        A("reverse_sanctuary_first_light_2027.jpg"),
+        A("reverse_sanctuary_breach_horizon_1979.jpg"),
+        A("reverse_sanctuary_echo_soundstage_2027.jpg"),
     ], "ATM CASSETTE SPEC (156.0 x 66.3 mm · 32LB COTTON OR 95GSM YUPO) · SHEET 2 BACK", bw=1843, bh=783, gap=140, y_start=190),
+    # ATM Sheet 3: El Segundo Clubs + Network El Segundo + PointCast Shortwave/Loom
+    duplex_page([
+        A("edition_elsegundo_clubs_scrip_1796913893745.jpg"),
+        A("edition_network_elsegundo_1796913997343.jpg"),
+        A("edition_pointcast_shortwave_loom_2027.jpg"),
+    ], "ATM CASSETTE SPEC (156.0 x 66.3 mm · PULOON LCDM / HYOSUNG CDU) · SHEET 3 FRONT", bw=1843, bh=783, gap=140, y_start=190),
+    duplex_page([
+        A("reverse_back_la_elsegundo_2027_1796913998033.jpg"),
+        A("reverse_sanctuary_telemetry_array_2027.jpg"),
+        A("reverse_sanctuary_shortwave_lattice_2027.jpg"),
+    ], "ATM CASSETTE SPEC (156.0 x 66.3 mm · 32LB COTTON OR 95GSM YUPO) · SHEET 3 BACK", bw=1843, bh=783, gap=140, y_start=190),
+    # ATM Sheet 4: PVTC + SBTC + Good Feels x Good Vibes
+    duplex_page([
+        A("edition_pvtc_palos_verdes.jpg"),
+        A("edition_south_bay_tennis_center.jpg"),
+        A("edition_good_feels_good_vibes_1796913881286.jpg"),
+    ], "ATM CASSETTE SPEC (156.0 x 66.3 mm · PULOON LCDM / HYOSUNG CDU) · SHEET 4 FRONT", bw=1843, bh=783, gap=140, y_start=190),
+    duplex_page([
+        A("reverse_sanctuary_eucalyptus_grove_2027.jpg"),
+        A("reverse_sanctuary_poppy_headlands_2027.jpg"),
+        A("reverse_sanctuary_redwood_clearing_2027.jpg"),
+    ], "ATM CASSETTE SPEC (156.0 x 66.3 mm · 32LB COTTON OR 95GSM YUPO) · SHEET 4 BACK", bw=1843, bh=783, gap=140, y_start=190),
+    # ATM Sheet 5: Tezos Passport + Treasure Island AI + LA Sunset
+    duplex_page([
+        A("edition_tezos_kukai_passport_402.jpg"),
+        A("edition_treasure_island_ai_2027.jpg"),
+        A("edition_los_angeles_sunset.jpg"),
+    ], "ATM CASSETTE SPEC (156.0 x 66.3 mm · PULOON LCDM / HYOSUNG CDU) · SHEET 5 FRONT", bw=1843, bh=783, gap=140, y_start=190),
+    duplex_page([
+        A("reverse_sanctuary_shoreline_rhythm_2027.jpg"),
+        A("reverse_sanctuary_navigators_atoll_2027.jpg"),
+        A("reverse_sanctuary_joshua_starvault_2027.jpg"),
+    ], "ATM CASSETTE SPEC (156.0 x 66.3 mm · 32LB COTTON OR 95GSM YUPO) · SHEET 5 BACK", bw=1843, bh=783, gap=140, y_start=190),
+    # ATM Sheet 6: 100 Pickle + 20 Flamingo + 2 Deuce (0-0-2)
+    duplex_page([
+        A("cc0_noun_dink_100_1796770166819.jpg"),
+        A("cc0_noun_dink_20_clean_1796770194426.jpg"),
+        A("cc0_noun_dink_2_1796770470234.jpg"),
+    ], "ATM CASSETTE SPEC (156.0 x 66.3 mm · PULOON LCDM / HYOSUNG CDU) · SHEET 6 FRONT", bw=1843, bh=783, gap=140, y_start=190),
+    duplex_page([
+        A("reverse_sanctuary_rotunda_oculus_2027.jpg"),
+        A("reverse_sanctuary_kelp_cathedral_2027.jpg"),
+        A("reverse_sanctuary_first_light_2027.jpg"),
+    ], "ATM CASSETTE SPEC (156.0 x 66.3 mm · 32LB COTTON OR 95GSM YUPO) · SHEET 6 BACK", bw=1843, bh=783, gap=140, y_start=190),
 ]
 pdf_atm = os.path.join(DIST_DIR, "Nouns_Money_ATM_Cassette_156x66mm_300DPI.pdf")
 atm_pages[0].save(pdf_atm, "PDF", resolution=300.0, save_all=True, append_images=atm_pages[1:])
 atm_pages[0].save(os.path.join(ARTIFACT_DIR, "Nouns_Money_ATM_Cassette_156x66mm_300DPI.pdf"), "PDF", resolution=300.0, save_all=True, append_images=atm_pages[1:])
-print("Saved ATM Cassette 156x66.3mm 300-DPI Duplex PDF:", pdf_atm)
+print("Saved 12-Page ATM Cassette 156x66.3mm 300-DPI Duplex PDF:", pdf_atm)
+
+# =============================================================================
+# 5. TZIP-16 CONTRACT METADATA & 39 TZIP-21 TOKEN METADATA ENDPOINTS
+# =============================================================================
+TZ_META_DIR = os.path.join(SITE_DIR, "api", "tezos-metadata")
+os.makedirs(TZ_META_DIR, exist_ok=True)
+PUBLIC_ORIGIN = "https://nouns-money-court-reserve.mhoydich.workers.dev"
+
+with open(os.path.join(TZ_META_DIR, "contract.json"), "w") as f:
+    json.dump({
+        "name": "Nouns Money — Court, Sanctuary & Main St. ATM Reserve",
+        "description": "39 CC0 @nouns/assets obverse notes paired with 24 strictly Noggles-free steel-plate intaglio sanctuary reverses. Not legal tender. Just tender.",
+        "version": "2027.4",
+        "license": {"name": "CC0-1.0"},
+        "authors": ["Mike Hoydich (@mhoydich)", "Nouns Money (@nounsmoneyxyz)"],
+        "homepage": "https://pointcast.xyz/nouns-money/",
+        "source": {"tools": ["SmartPy 0.24.1"], "location": f"{PUBLIC_ORIGIN}/contracts/nouns_money_fa2.py"},
+        "interfaces": ["TZIP-012", "TZIP-016", "TZIP-021"],
+        "imageUri": f"{PUBLIC_ORIGIN}/assets/og/og-archive.jpg"
+    }, f, indent=2)
+
+for n in CATALOG["notes"]:
+    rev = rev_map.get(n["reverse"], CATALOG["reverses"][0])
+    tid = n["token_id"]
+    tzip21 = {
+        "name": f"Nouns Money · {n['title']}",
+        "symbol": "NMONEY",
+        "decimals": 0,
+        "isBooleanAmount": False,
+        "shouldPreferSymbol": False,
+        "description": f"{n['story']} — Paired Noggles-free sanctuary back: {rev['title']} ({rev['serial']}). {CATALOG['motto']}",
+        "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+        "creators": ["@nounsmoneyxyz", "mhoydich"],
+        "rights": "CC0-1.0 (Public Domain)",
+        "artifactUri": f"{PUBLIC_ORIGIN}/n/{n['id']}",
+        "displayUri": f"{PUBLIC_ORIGIN}{n['image']}",
+        "thumbnailUri": f"{PUBLIC_ORIGIN}/assets/og/{n['id']}.jpg",
+        "reverseUri": f"{PUBLIC_ORIGIN}{rev['image']}",
+        "formats": [
+            {"uri": f"{PUBLIC_ORIGIN}{n['image']}", "mimeType": "image/webp", "dimensions": {"value": "720x1280" if n.get("vertical") else "1280x720", "unit": "px"}},
+            {"uri": f"{PUBLIC_ORIGIN}{rev['image']}", "mimeType": "image/webp", "dimensions": {"value": "720x1280" if rev.get("orientation") == "vertical" else "1280x720", "unit": "px"}},
+            {"uri": f"{PUBLIC_ORIGIN}/assets/og/{n['id']}.jpg", "mimeType": "image/jpeg", "dimensions": {"value": "1200x630", "unit": "px"}}
+        ],
+        "attributes": [
+            {"name": "Category", "value": n["category"]},
+            {"name": "Art Units", "value": str(n["denom"])},
+            {"name": "Serial Prefix", "value": n["serial"]},
+            {"name": "CC0 Noun Traits", "value": n["trait"]},
+            {"name": "Sanctuary Reverse", "value": rev["title"]},
+            {"name": "Reverse Serial", "value": rev["serial"]},
+            {"name": "ATM Cassette Spec", "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"}
+        ],
+        "tags": ["nouns-money", "cc0", "pickleball", "el-segundo", "pointcast", n["category"]]
+    }
+    with open(os.path.join(TZ_META_DIR, f"{tid}.json"), "w") as f:
+        json.dump(tzip21, f, indent=2)
+print(f"Generated TZIP-16 contract.json + {len(CATALOG['notes'])} TZIP-21 token JSON files in api/tezos-metadata/!")
+

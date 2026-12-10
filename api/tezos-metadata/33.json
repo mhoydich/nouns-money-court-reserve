@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 5 Erne Tiger \u00b7 Woolweave",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Tournament cobalt blue & bicolor woolweave sweater. \u2014 Paired Noggles-free sanctuary back: Pacific Twilight Pavilion (NM-2027-ES-90245). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/dink-5",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/dink-5.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/dink-5.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-coastal-pavilion.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/dink-5.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-coastal-pavilion.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/dink-5.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "core"
+    },
+    {
+      "name": "Art Units",
+      "value": "5"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "PB-005-00005N"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-tiger \u00b7 blue noggles \u00b7 woolweave"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "Pacific Twilight Pavilion"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-ES-90245"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "core"
+  ]
+}
