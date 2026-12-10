@@ -1,0 +1,497 @@
+{
+  "project": "Nouns Money \u2014 Court, Sanctuary & Local Scrip Archive",
+  "handle": "@nounsmoneyxyz",
+  "motto": "not legal tender. just tender.",
+  "finishing_rule": "A note is finished when someone names who it's for.",
+  "license": "CC0-1.0",
+  "series": "SERIES 2027 \u00b7 EL SEGUNDO & LOS ANGELES",
+  "style_laws": {
+    "obverse_main": "Authentic 32x32 @nouns/assets CC0 RLE pixel character + square Noggles preserved at exact integer pixel scale inside mathematical spirograph guilloche, cotton/carbon weave, corner denomination rosettes, and holographic foil strip.",
+    "reverse_back": "Strictly ZERO Noggles, ZERO characters, ZERO form boxes. Pure fine-art intaglio engraving of original, aspirational, emotionally moving court sanctuaries with baroque jewel-framed QR seal, unique serial identifier, polymer constellation window, and series stamp.",
+    "duplex_geometry": "Centered 1x3 column of 6.00x3.37 inch notes on 8.5x11 US Letter Portrait (symmetric 1.25 inch left/right margins) for zero-offset Long-Edge duplexing at FedEx Office (Kinko's)."
+  },
+  "reverses": [
+    {
+      "id": "back-marine-sanctuary",
+      "title": "The Marine Layer Sanctuary \u00b7 10:14 PM",
+      "serial": "NM-2027-SANCTUARY-014",
+      "orientation": "horizontal",
+      "mood": "One floodlight left on above the Pacific fog.",
+      "image": "/assets/back-marine-sanctuary.webp"
+    },
+    {
+      "id": "back-first-light",
+      "title": "The Cathedral of First Light \u00b7 6:15 AM",
+      "serial": "NM-2027-DAWN-001",
+      "orientation": "horizontal",
+      "mood": "Before the first serve \u00b7 dew on the baseline.",
+      "image": "/assets/back-first-light.webp"
+    },
+    {
+      "id": "back-celestial-prism",
+      "title": "Celestial Observatory Nocturne",
+      "serial": "NM-2027-LA-00108",
+      "orientation": "horizontal",
+      "mood": "Seven-band harmonic wave field around a quiet night court.",
+      "image": "/assets/back-celestial-prism.webp"
+    },
+    {
+      "id": "back-coastal-pavilion",
+      "title": "Pacific Twilight Pavilion",
+      "serial": "NM-2027-ES-90245",
+      "orientation": "horizontal",
+      "mood": "Golden-hour coastal horizon & palm silhouettes.",
+      "image": "/assets/back-coastal-pavilion.webp"
+    },
+    {
+      "id": "back-golden-slam",
+      "title": "Golden Slam Astrolabe Colonnade",
+      "serial": "GS-2027-CA-00500",
+      "orientation": "vertical",
+      "mood": "Sacred-geometry rose window over an aspirational palm stadium.",
+      "image": "/assets/back-golden-slam.webp"
+    }
+  ],
+  "notes": [
+    {
+      "id": "for-morgan",
+      "title": "Twenty Years & Counting \u00b7 For Morgan",
+      "category": "dedication",
+      "denom": "20+",
+      "serial": "MM-20YRS-FOREVER",
+      "trait": "head-cherry \u00b7 hip-rose noggles \u00b7 heart-bling",
+      "reverse": "back-first-light",
+      "story": "Minted for Morgan \u2014 best mixed-doubles partner in life for over 20 years.",
+      "image": "/assets/for-morgan.webp"
+    },
+    {
+      "id": "phil-collins",
+      "title": "Talk to Me \u00b7 In the Air Tonight",
+      "category": "moody",
+      "denom": "81",
+      "serial": "PC-1981-TALKTOME",
+      "trait": "head-cordlessphone \u00b7 smoke noggles \u00b7 vinyl-lp",
+      "reverse": "back-marine-sanctuary",
+      "story": "Chiaroscuro spotlight & concentric gated-reverb drum waves for late-night court conversations.",
+      "image": "/assets/phil-collins.webp"
+    },
+    {
+      "id": "pink-floyd",
+      "title": "Dark Side of the Dink \u00b7 Prism Edition",
+      "category": "moody",
+      "denom": "100",
+      "serial": "PF-1973-2027-LA",
+      "trait": "head-pyramid \u00b7 black-rgb noggles \u00b7 rainbow-steps",
+      "reverse": "back-celestial-prism",
+      "story": "A single white pickleball beam refracting into a 7-color woven guilloche spectrum.",
+      "image": "/assets/pink-floyd.webp"
+    },
+    {
+      "id": "moody-fog",
+      "title": "Marine Layer \u00b7 Last Game at 9:58 PM",
+      "category": "moody",
+      "denom": "50",
+      "serial": "MDY-2158-FOG-CA",
+      "trait": "head-moon \u00b7 deep-teal noggles \u00b7 dusk-gradient",
+      "reverse": "back-marine-sanctuary",
+      "story": "Coastal fog rolling over the fence while one warm tungsten court lamp still hums.",
+      "image": "/assets/moody-fog.webp"
+    },
+    {
+      "id": "moody-rain",
+      "title": "Velvet Rain \u00b7 Squeegee & Stay",
+      "category": "moody",
+      "denom": "20",
+      "serial": "MDY-RAIN-0020-LA",
+      "trait": "head-cloud \u00b7 smoke noggles \u00b7 rain-drops",
+      "reverse": "back-marine-sanctuary",
+      "story": "For the crew that rolls the wet asphalt dry and plays one more to eleven.",
+      "image": "/assets/moody-rain.webp"
+    },
+    {
+      "id": "la-sunset",
+      "title": "Los Angeles \u00b7 Endless Golden Hour",
+      "category": "moody",
+      "denom": "100",
+      "serial": "LA-310-213-SUNSET",
+      "trait": "head-sunset \u00b7 sunset-noggles",
+      "reverse": "back-celestial-prism",
+      "story": "South Bay to Griffith \u2014 256 courts under Pacific violet-amber skies.",
+      "image": "/assets/la-sunset.webp"
+    },
+    {
+      "id": "es-clubs",
+      "title": "El Segundo Winner & Wager Scrip",
+      "category": "clubs",
+      "denom": "20",
+      "serial": "ES-90245-SMASH",
+      "trait": "head-bear \u00b7 court-green noggles \u00b7 gold-ingot",
+      "reverse": "back-coastal-pavilion",
+      "story": "Honoring California SMASH (815 N Nash), Fenix luxury court craft, and Recreation Park Courts.",
+      "image": "/assets/es-clubs.webp"
+    },
+    {
+      "id": "network-es",
+      "title": "Network El Segundo \u00b7 Series I",
+      "category": "clubs",
+      "denom": "100",
+      "serial": "ESC-2027-0001-MH",
+      "trait": "head-satellite \u00b7 blue noggles \u00b7 3x3-matrix",
+      "reverse": "back-celestial-prism",
+      "story": "PointCast ESC #534AB7 aerospace radar & coastal grid tender (33.9192\u00b0 N, 118.4165\u00b0 W).",
+      "image": "/assets/network-es.webp"
+    },
+    {
+      "id": "pvtc",
+      "title": "Palos Verdes Tennis Club \u00b7 PVTC",
+      "category": "clubs",
+      "denom": "100",
+      "serial": "PVTC-1961-PVE-CA",
+      "trait": "head-fir \u00b7 grass noggles \u00b7 club-insignia",
+      "reverse": "back-first-light",
+      "story": "Peninsula eucalyptus & Paseo del Campo heritage racquet & pickleball scrip (Est. 1961).",
+      "image": "/assets/pvtc.webp"
+    },
+    {
+      "id": "sbtc",
+      "title": "South Bay Tennis & Pickleball Center",
+      "category": "clubs",
+      "denom": "50",
+      "serial": "SBTC-25924-TORR",
+      "trait": "head-gameball \u00b7 blue noggles \u00b7 league-stripes",
+      "reverse": "back-first-light",
+      "story": "25924 Rolling Hills Rd, Torrance \u2014 9 dedicated & 28 blended South Bay courts.",
+      "image": "/assets/sbtc.webp"
+    },
+    {
+      "id": "mayberry-ipa",
+      "title": "El Segundo Brewing \u00b7 Mayberry IPA Scrip",
+      "category": "scrips",
+      "denom": "9",
+      "serial": "ESBC-140MAIN-72",
+      "trait": "head-beer \u00b7 honey noggles \u00b7 mosaic-hop-leaf",
+      "reverse": "back-first-light",
+      "story": "140 Main St \u00b7 Mosaic West Coast IPA (7.2% ABV) \u00b7 Good for one cold post-match pint.",
+      "image": "/assets/mayberry-ipa.webp"
+    },
+    {
+      "id": "coffee-scrip",
+      "title": "Dawn Patrol \u00b7 Morning Coffee Scrip",
+      "category": "scrips",
+      "denom": "7",
+      "serial": "CAFE-0700AM-ES",
+      "trait": "head-mug \u00b7 smoke noggles",
+      "reverse": "back-first-light",
+      "story": "First game at 7:00 AM \u2014 runner-up buys the cortados and cold brews.",
+      "image": "/assets/coffee-scrip.webp"
+    },
+    {
+      "id": "happy-hour",
+      "title": "Apres-Court \u00b7 Happy Hour Tab Scrip",
+      "category": "scrips",
+      "denom": "25",
+      "serial": "HH-5PM-CLUB-TAB",
+      "trait": "head-wine \u00b7 hip-rose noggles \u00b7 sunset",
+      "reverse": "back-coastal-pavilion",
+      "story": "5:00 PM sunset doubles \u2014 good for the first round at The Kitchen bar.",
+      "image": "/assets/happy-hour.webp"
+    },
+    {
+      "id": "good-feels",
+      "title": "Good Feels \u00d7 Good Vibes Reserve",
+      "category": "scrips",
+      "denom": "25",
+      "serial": "GF-GV-500MG-CA",
+      "trait": "head-pineapple \u00b7 watermelon noggles",
+      "reverse": "back-first-light",
+      "story": "Sparkling Blood Orange & Pineapple Mango seltzer bubbles + fast-acting Good Vibes syrup waves.",
+      "image": "/assets/good-feels.webp"
+    },
+    {
+      "id": "slam-500",
+      "title": "500 Golden Slam Reserve Bond",
+      "category": "bonds",
+      "denom": "500",
+      "serial": "GS-500-040000N",
+      "trait": "head-crown \u00b7 honey noggles \u00b7 gold-ingot",
+      "reverse": "back-golden-slam",
+      "vertical": true,
+      "story": "Swiss-Franc vertical 9:16 championship bond with translucent polymer pickleball court window.",
+      "image": "/assets/slam-500.webp"
+    },
+    {
+      "id": "capa-2027",
+      "title": "CAPA 2027 Champions Pass & Schedule Bond",
+      "category": "bonds",
+      "denom": "2027",
+      "serial": "CAPA-2027-TOC",
+      "trait": "head-goldcoin \u00b7 honey noggles \u00b7 insignia",
+      "reverse": "back-golden-slam",
+      "vertical": true,
+      "story": "Full 2027 SoCal circuit: Corona \u00b7 Spring \u00b7 Orange County \u00b7 Riverside \u00b7 LA Championship \u00b7 Summer \u00b7 Inland Empire \u00b7 TOC.",
+      "image": "/assets/capa-2027.webp"
+    },
+    {
+      "id": "slam-1000",
+      "title": "1,000 Golden Pickle (11-0 Shutout Bond)",
+      "category": "bonds",
+      "denom": "1000",
+      "serial": "GP-1000-1100-N",
+      "trait": "head-pickle \u00b7 red noggles \u00b7 $-bling",
+      "reverse": "back-golden-slam",
+      "vertical": true,
+      "story": "Unlocked only when a team wins an official game 11-0.",
+      "image": "/assets/slam-1000.webp"
+    },
+    {
+      "id": "slam-777",
+      "title": "777 Court Sovereign (5-Win Streak Bond)",
+      "category": "bonds",
+      "denom": "777",
+      "serial": "KOC-777-0005-N",
+      "trait": "head-goldcoin \u00b7 honey noggles",
+      "reverse": "back-golden-slam",
+      "vertical": true,
+      "story": "Awarded for holding Court #1 for five consecutive challenge games.",
+      "image": "/assets/slam-777.webp"
+    },
+    {
+      "id": "slam-250",
+      "title": "250 ATP Miracle Bounty Bond",
+      "category": "bonds",
+      "denom": "250",
+      "serial": "ATP-250-0020-N",
+      "trait": "head-flamingo \u00b7 frog-green noggles",
+      "reverse": "back-golden-slam",
+      "vertical": true,
+      "story": "Minted on witness sign-off of a clean Around-The-Post winner.",
+      "image": "/assets/slam-250.webp"
+    },
+    {
+      "id": "the-squeeze",
+      "title": "The Squeeze \u00b7 Team Reserve Scrip",
+      "category": "worlds",
+      "denom": "50",
+      "serial": "SQZ-2027-011S",
+      "trait": "head-watermelon \u00b7 yellow noggles \u00b7 checkers",
+      "reverse": "back-first-light",
+      "story": "Apply Kitchen Pressure \u2014 zesty citrus-watermelon intaglio compression waves.",
+      "image": "/assets/the-squeeze.webp"
+    },
+    {
+      "id": "team-eleven",
+      "title": "Team Eleven \u00b7 Game Point Reserve",
+      "category": "worlds",
+      "denom": "11",
+      "serial": "ELV-0011-0011-LA",
+      "trait": "head-diamond-blue \u00b7 light-grey noggles",
+      "reverse": "back-celestial-prism",
+      "story": "First to Eleven, Win by Two \u2014 brushed platinum & raw T700 diagonal carbon weave.",
+      "image": "/assets/team-eleven.webp"
+    },
+    {
+      "id": "baddies",
+      "title": "Baddies \u00b7 LA Court Royalty Scrip",
+      "category": "worlds",
+      "denom": "100",
+      "serial": "BAD-2027-LA-099",
+      "trait": "head-cherry \u00b7 hip-rose noggles \u00b7 heart-bling",
+      "reverse": "back-celestial-prism",
+      "story": "Serve Looks, Take the Pot \u2014 Westside espresso-noir & rose-gold spirograph lacework.",
+      "image": "/assets/baddies.webp"
+    },
+    {
+      "id": "court-fire",
+      "title": "Court Fire \u00b7 Hands Battle Reserve",
+      "category": "worlds",
+      "denom": "50",
+      "serial": "CFR-2027-999F",
+      "trait": "head-volcano \u00b7 yellow-orange noggles",
+      "reverse": "back-celestial-prism",
+      "story": "Heat in the Kitchen \u2014 charred carbon weave & molten solar-flare lathework.",
+      "image": "/assets/court-fire.webp"
+    },
+    {
+      "id": "candy-crush",
+      "title": "Sugar Crush \u00b7 Sweet Spot Reserve",
+      "category": "worlds",
+      "denom": "25",
+      "serial": "CND-2027-777S",
+      "trait": "head-cotton-candy \u00b7 pink-magenta noggles",
+      "reverse": "back-first-light",
+      "story": "Spun-sugar cotton guilloche, translucent sour-gummy spheres, and candy-striped foil.",
+      "image": "/assets/candy-crush.webp"
+    },
+    {
+      "id": "treasure-ai",
+      "title": "Treasure Island \u00d7 Frontier AI Doubloon",
+      "category": "worlds",
+      "denom": "500",
+      "serial": "TI-AI-2027-CA",
+      "trait": "head-pirateship \u00b7 honey noggles \u00b7 gold-anchor",
+      "reverse": "back-first-light",
+      "story": "X Marks the Kitchen \u2014 nautical chart engraved with Antigravity, Claude, and ChatGPT navigator houses.",
+      "image": "/assets/treasure-ai.webp"
+    },
+    {
+      "id": "whale-1000",
+      "title": "1,000 Pacific Whale Bankroll",
+      "category": "bankroll",
+      "denom": "1000",
+      "serial": "WHALE-1000-STACK",
+      "trait": "head-whale-alive \u00b7 fullblack noggles \u00b7 $-bling",
+      "reverse": "back-marine-sanctuary",
+      "story": "Abyssal emerald-black high-roller stack for championship money games.",
+      "image": "/assets/whale-1000.webp"
+    },
+    {
+      "id": "safe-5000",
+      "title": "5,000 Iron Vault Safe Reserve",
+      "category": "bankroll",
+      "denom": "5000",
+      "serial": "VAULT-5000-BULLION",
+      "trait": "head-wallsafe \u00b7 honey noggles \u00b7 gold-ingot",
+      "reverse": "back-celestial-prism",
+      "story": "Gunmetal steel & 24K bullion combination escrow locked until match point.",
+      "image": "/assets/safe-5000.webp"
+    },
+    {
+      "id": "treasury-10000",
+      "title": "10,000 Grand Radium Treasury",
+      "category": "bankroll",
+      "denom": "10000",
+      "serial": "TREAS-10000-RADIUM",
+      "trait": "head-bank \u00b7 red noggles \u00b7 chain-logo",
+      "reverse": "back-celestial-prism",
+      "story": "Uranium-green radium security threads & sovereign 24K marble engraving.",
+      "image": "/assets/treasury-10000.webp"
+    },
+    {
+      "id": "dink-100",
+      "title": "100 Sovereign Pickle Reserve",
+      "category": "core",
+      "denom": "100",
+      "serial": "PB-100-CC0-001",
+      "trait": "head-pickle \u00b7 red noggles \u00b7 $-bling",
+      "reverse": "back-celestial-prism",
+      "story": "Crossed raw T700 woven carbon paddles & golden pickle centerpiece.",
+      "image": "/assets/dink-100.webp"
+    },
+    {
+      "id": "dink-50",
+      "title": "50 Speed-Up Lightning Banger",
+      "category": "core",
+      "denom": "50",
+      "serial": "PB-050-050-050",
+      "trait": "head-lightning-bolt \u00b7 black-rgb noggles",
+      "reverse": "back-first-light",
+      "story": "Volt-yellow shockwave guilloche for fast hands at the NVZ line.",
+      "image": "/assets/dink-50.webp"
+    },
+    {
+      "id": "dink-20",
+      "title": "20 Around-The-Post Flamingo",
+      "category": "core",
+      "denom": "20",
+      "serial": "ATP-020-CC0-20N",
+      "trait": "head-flamingo \u00b7 green noggles \u00b7 sun-tee",
+      "reverse": "back-coastal-pavilion",
+      "story": "Terracotta clay & coastal teal curving around the net post.",
+      "image": "/assets/dink-20.webp"
+    },
+    {
+      "id": "dink-10",
+      "title": "10 The Kitchen \u00b7 Non-Volley Zone",
+      "category": "core",
+      "denom": "10",
+      "serial": "NVZ-2027-010K",
+      "trait": "head-chefhat \u00b7 orange noggles \u00b7 checks",
+      "reverse": "back-first-light",
+      "story": "Stay Out of the Kitchen \u2014 chef-hat CC0 Noun over baseline geometry.",
+      "image": "/assets/dink-10.webp"
+    },
+    {
+      "id": "dink-5",
+      "title": "5 Erne Tiger \u00b7 Woolweave",
+      "category": "core",
+      "denom": "5",
+      "serial": "PB-005-00005N",
+      "trait": "head-tiger \u00b7 blue noggles \u00b7 woolweave",
+      "reverse": "back-coastal-pavilion",
+      "story": "Tournament cobalt blue & bicolor woolweave sweater.",
+      "image": "/assets/dink-5.webp"
+    },
+    {
+      "id": "dink-2",
+      "title": "2 Lucky 0-0-2 Deuce Note",
+      "category": "core",
+      "denom": "2",
+      "serial": "PB-002-002-002",
+      "trait": "head-capybara \u00b7 watermelon noggles",
+      "reverse": "back-first-light",
+      "story": "Every pickleball game begins with 0-0-2 \u2014 the lucky court two-dollar bill.",
+      "image": "/assets/dink-2.webp"
+    },
+    {
+      "id": "dink-1",
+      "title": "1 Kitchen Frog \u00b7 1/n Reserve",
+      "category": "core",
+      "denom": "1",
+      "serial": "PB-001-10001A",
+      "trait": "head-frog \u00b7 red noggles \u00b7 1/n",
+      "reverse": "back-first-light",
+      "story": "Classic emerald court single carrying the 1/n Nouns emblem.",
+      "image": "/assets/dink-1.webp"
+    }
+  ],
+  "stickers": [
+    {
+      "file": "/assets/stickers/01_pickled_11_0.png",
+      "label": "PICKLED 11-0"
+    },
+    {
+      "file": "/assets/stickers/02_002_run_it.png",
+      "label": "0-0-2 RUN IT"
+    },
+    {
+      "file": "/assets/stickers/03_out_the_kitchen.png",
+      "label": "KITCHEN FAULT!"
+    },
+    {
+      "file": "/assets/stickers/04_pay_up_dink.png",
+      "label": "PAY UP \u00b7 MESH ME"
+    },
+    {
+      "file": "/assets/stickers/05_ok_banger.png",
+      "label": "OK BANGER"
+    },
+    {
+      "file": "/assets/stickers/06_nasty_erne.png",
+      "label": "NASTY ERNE!"
+    },
+    {
+      "file": "/assets/stickers/07_atp_god.png",
+      "label": "AROUND THE POST"
+    },
+    {
+      "file": "/assets/stickers/08_king_of_court.png",
+      "label": "KING OF COURT"
+    },
+    {
+      "file": "/assets/stickers/09_lob_crime.png",
+      "label": "LOB CRIME"
+    },
+    {
+      "file": "/assets/stickers/10_net_shark.png",
+      "label": "POACH SHARK"
+    },
+    {
+      "file": "/assets/stickers/11_court_ruled.png",
+      "label": "OVERRULED!"
+    },
+    {
+      "file": "/assets/stickers/12_dink_vibes.png",
+      "label": "COURT VIBES"
+    }
+  ]
+}

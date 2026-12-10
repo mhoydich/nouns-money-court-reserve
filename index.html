@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="en" data-theme="nocturne">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Nouns Money — 2027 Court, Sanctuary &amp; Local Scrip Archive</title>
+  <meta name="description" content="35 CC0 Nouns woven intaglio notes, vertical Golden Slam & CAPA 2027 bonds, moody nocturnes, El Segundo & South Bay scrips, and 5 Noggles-free aspirational sanctuary reverses. Not legal tender. Just tender." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nouns Money — 2027 Court, Sanctuary & Local Scrip Archive" />
+  <meta property="og:description" content="For Morgan & El Segundo — 35 CC0 Nouns woven intaglio notes, vertical Golden Slam bonds, moody nocturnes, Mayberry IPA & coffee scrips, and Noggles-free sanctuary backs." />
+  <meta property="og:image" content="/assets/for-morgan.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@nounsmoneyxyz" />
+  <style>
+    :root {
+      --paper: #F3F0E7;
+      --paper-2: #E8E2D2;
+      --card: #FBF9F3;
+      --ink: #1C1A16;
+      --muted: #676053;
+      --line: rgba(28, 26, 22, 0.16);
+      --accent: #B45309;
+      --accent-2: #8A2432;
+      --pill-fg: #FBF9F3;
+      --shadow: 0 22px 48px -16px rgba(20, 17, 12, 0.28);
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    html[data-theme="nocturne"] {
+      --paper: #0B0E14;
+      --paper-2: #121722;
+      --card: #151B28;
+      --ink: #F5EFE2;
+      --muted: #9BA5B7;
+      --line: rgba(230, 190, 106, 0.2);
+      --accent: #E6BE6A;
+      --accent-2: #7DD3FC;
+      --pill-fg: #110E08;
+      --shadow: 0 28px 60px -16px rgba(0, 0, 0, 0.78);
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.55 var(--sans);
+      -webkit-font-smoothing: antialiased;
+      transition: background 0.35s ease, color 0.35s ease;
+    }
+    a { color: inherit; }
+    button { font: inherit; color: inherit; cursor: pointer; }
+
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+    /* Editorial Top Bar */
+    header.top {
+      position: sticky; top: 0; z-index: 40;
+      background: color-mix(in srgb, var(--paper) 88%, transparent);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .top-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; min-height: 62px; flex-wrap: wrap; padding: 8px 0;
+    }
+    .brand-row { display: flex; align-items: center; gap: 12px; }
+    .back-hub {
+      text-decoration: none; font: 600 12px/1 var(--mono);
+      letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);
+    }
+    .back-hub:hover { color: var(--ink); }
+    .series-badge {
+      padding: 5px 10px; border-radius: 999px;
+      border: 1px solid var(--line); background: var(--card);
+      font: 700 11px/1 var(--mono); letter-spacing: 0.09em; color: var(--accent);
+    }
+    .top-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 7px;
+      border-radius: 999px; padding: 9px 16px;
+      font: 600 13px/1 var(--sans); text-decoration: none;
+      border: 1px solid var(--accent);
+      background: var(--accent); color: var(--pill-fg);
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+    .btn:hover { opacity: 0.92; }
+    .btn:active { transform: scale(0.97); }
+    .btn.ghost {
+      background: var(--card); color: var(--ink); border-color: var(--line);
+    }
+
+    /* Hero + Interactive 3D Stage */
+    .hero { padding: 40px 0 36px; border-bottom: 1px solid var(--line); }
+    .kicker {
+      font: 700 12px/1 var(--mono); letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--accent);
+    }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 500; margin: 0; letter-spacing: -0.015em; }
+    h1 { font-size: clamp(34px, 5.2vw, 64px); line-height: 1.02; margin: 12px 0 14px; }
+    h1 em { font-style: italic; color: var(--accent); }
+    .lead { font-size: clamp(16px, 1.8vw, 19px); color: var(--muted); max-width: 58ch; margin: 0 0 20px; }
+
+    .stage-grid {
+      display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 28px; align-items: center;
+      margin-top: 22px;
+    }
+    @media (max-width: 920px) { .stage-grid { grid-template-columns: 1fr; } }
+
+    .stage-box {
+      position: relative;
+      background: var(--paper-2);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: clamp(16px, 3vw, 32px);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      min-height: 360px;
+      perspective: 1300px;
+    }
+    .plate-tilt {
+      position: relative;
+      width: 100%;
+      display: flex; justify-content: center;
+      transform-style: preserve-3d;
+      transition: transform 0.22s ease-out;
+      cursor: pointer;
+    }
+    .plate-tilt img {
+      display: block;
+      max-width: 100%;
+      max-height: 440px;
+      width: auto; height: auto;
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+    }
+    .plate-tilt.is-vertical img {
+      max-height: 510px;
+    }
+    .glare {
+      pointer-events: none; position: absolute; inset: 0; border-radius: 10px;
+      background: radial-gradient(circle at var(--gx, 50%) var(--gy, 50%), rgba(255,255,255,0.24), transparent 56%);
+      mix-blend-mode: screen;
+    }
+    .for-ribbon {
+      margin-top: 14px; padding: 7px 16px; border-radius: 999px;
+      border: 1px dashed var(--accent); background: var(--card);
+      font: 600 12px/1.2 var(--mono); letter-spacing: 0.06em;
+      display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center;
+    }
+
+    .inspector {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 18px; padding: 22px;
+      display: flex; flex-direction: column; gap: 14px;
+    }
+    .meta-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      font: 600 12px/1 var(--mono); color: var(--muted);
+    }
+    .inspector h2 { font-size: clamp(24px, 3vw, 32px); line-height: 1.1; }
+    .story-text { margin: 0; color: var(--muted); font-size: 15px; }
+    .trait-pill {
+      padding: 8px 12px; border-radius: 10px;
+      background: var(--paper-2); border: 1px solid var(--line);
+      font: 600 12px/1.35 var(--mono);
+    }
+    .dedicate-box {
+      display: flex; flex-direction: column; gap: 6px;
+      padding-top: 8px; border-top: 1px solid var(--line);
+    }
+    .dedicate-box label {
+      font: 700 11px/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+    }
+    .dedicate-input-row { display: flex; gap: 8px; }
+    .dedicate-input-row input, .rev-select {
+      flex: 1; padding: 9px 12px; border-radius: 9px;
+      border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+      font: 500 14px/1.2 var(--sans);
+    }
+
+    /* Filter Chips & Edition Catalog Grid */
+    section.block { padding: 48px 0; border-bottom: 1px solid var(--line); }
+    .sec-head {
+      display: flex; align-items: flex-end; justify-content: space-between;
+      gap: 16px; flex-wrap: wrap; margin-bottom: 22px;
+    }
+    .sec-head h2 { font-size: clamp(28px, 3.6vw, 42px); }
+    .chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 24px; }
+    .chip {
+      padding: 8px 14px; border-radius: 999px;
+      border: 1px solid var(--line); background: var(--card);
+      font: 600 13px/1 var(--sans);
+      transition: background 0.15s, color 0.15s;
+    }
+    .chip.active {
+      background: var(--ink); color: var(--paper); border-color: var(--ink);
+    }
+
+    .notes-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 20px;
+    }
+    .note-card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 16px; padding: 14px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+      transition: transform 0.16s ease, border-color 0.16s ease;
+      cursor: pointer;
+    }
+    .note-card:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .note-thumb {
+      width: 100%; aspect-ratio: 16 / 9;
+      border-radius: 10px; overflow: hidden;
+      background: var(--paper-2);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .note-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .note-card.vertical-card .note-thumb { aspect-ratio: 16 / 10; }
+    .note-card.vertical-card .note-thumb img { object-fit: contain; padding: 4px; }
+    .card-title { font-family: var(--serif); font-size: 20px; line-height: 1.15; }
+    .card-sub { font: 600 11px/1.3 var(--mono); color: var(--muted); }
+
+    /* Sanctuary Reverses Strip */
+    .rev-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 20px;
+    }
+
+    /* Stickers Grid */
+    .stickers-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 16px;
+    }
+    .sticker-tile {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 16px; padding: 14px; text-align: center;
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+    }
+    .sticker-tile img { width: 132px; height: 132px; object-fit: contain; transition: transform 0.18s ease; }
+    .sticker-tile:hover img { transform: scale(1.07) rotate(-3deg); }
+
+    /* Kinko's Print & Style Law Table */
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    @media (max-width: 860px) { .two-col { grid-template-columns: 1fr; } }
+    .panel {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 16px; padding: 22px;
+    }
+    table.spec-table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 12px; }
+    table.spec-table th, table.spec-table td {
+      text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line);
+    }
+    table.spec-table th { font: 700 11px/1 var(--mono); text-transform: uppercase; color: var(--muted); }
+
+    /* Full-Screen Presentation Overlay for Morgan */
+    .pres-modal {
+      position: fixed; inset: 0; z-index: 100;
+      background: rgba(8, 10, 15, 0.96);
+      color: #F6EFE0;
+      display: none; flex-direction: column; justify-content: space-between;
+      padding: clamp(14px, 2.5vw, 28px);
+      backdrop-filter: blur(16px);
+    }
+    .pres-modal.open { display: flex; }
+    .pres-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .pres-body {
+      max-width: 1120px; width: 100%; margin: auto;
+      display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 28px; align-items: center;
+    }
+    @media (max-width: 880px) { .pres-body { grid-template-columns: 1fr; text-align: center; } }
+    .pres-art {
+      display: flex; align-items: center; justify-content: center;
+      min-height: 320px;
+    }
+    .pres-art img {
+      max-width: 100%; max-height: 62vh; border-radius: 14px;
+      box-shadow: 0 30px 70px rgba(0,0,0,0.85);
+    }
+    .pres-foot {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+
+    footer.foot {
+      padding: 40px 0 64px; color: var(--muted); font-size: 14px;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+
+    @media print {
+      header.top, .chips, .top-actions, .pres-modal, #stickers-sec, #style-sec, footer.foot { display: none !important; }
+      body { background: #fff !important; color: #111 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <div class="brand-row">
+        <a class="back-hub" href="https://pointcast.xyz/nouns-money/">← Nouns Money</a>
+        <span class="series-badge">SERIES 2027 · 35 OBVERSES · 5 SANCTUARY BACKS</span>
+      </div>
+      <div class="top-actions">
+        <button id="btn-open-pres" class="btn" type="button">✦ Present to Morgan (8-Slide Tour)</button>
+        <a class="btn ghost" href="/dist/Nouns_Money_2027_Duplex_Kinkos_300DPI.pdf" target="_blank">300-DPI Kinko's Duplex PDF</a>
+        <button id="btn-theme" class="btn ghost" type="button">Warm Paper / Nocturne</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO & 3D HOLOGRAPHIC INSPECTOR -->
+    <section class="hero">
+      <div class="kicker">NOUNS MONEY · EL SEGUNDO &amp; LOS ANGELES · @NOUNSMONEYXYZ</div>
+      <h1>Real-world court tender, <em>moody nocturnes</em> &amp; local scrips.</h1>
+      <p class="lead">
+        Official public-domain 32×32 CC0 Nouns woven into Swiss intaglio &amp; carbon-weave fronts, paired with Noggles-free aspirational court sanctuary backs. <em>Not legal tender. Just tender.</em>
+      </p>
+
+      <div class="stage-grid">
+        <div id="hero-stage" class="stage-box">
+          <div id="plate-tilt" class="plate-tilt" title="Click to flip between Obverse (CC0 Noun) and Noggles-Free Sanctuary Reverse">
+            <img id="stage-img" src="/assets/for-morgan.webp" alt="Selected Nouns Money Plate" />
+            <div class="glare"></div>
+          </div>
+          <div class="for-ribbon">
+            <span id="stage-side-pill">OBVERSE (MAIN · CC0 NOUN)</span>
+            <span>·</span>
+            <span id="for-readout">FOR: MORGAN (20+ YEARS FOREVER PARTNER)</span>
+          </div>
+        </div>
+
+        <div class="inspector">
+          <div class="meta-row">
+            <span id="insp-serial">MM-20YRS-FOREVER</span>
+            <span id="insp-denom">DENOM · 20+</span>
+          </div>
+          <h2 id="insp-title">Twenty Years &amp; Counting · For Morgan</h2>
+          <p id="insp-story" class="story-text">Minted for Morgan — best mixed-doubles partner in life for over 20 years.</p>
+          <div id="insp-trait" class="trait-pill">CC0 TRAITS: head-cherry · hip-rose noggles · heart-bling</div>
+
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button id="btn-flip-main" class="btn" type="button" style="flex:1;justify-content:center;">Flip to Sanctuary Back ↻</button>
+            <button id="btn-chime" class="btn ghost" type="button">Sonic Dink ♪</button>
+          </div>
+
+          <div class="dedicate-box">
+            <label for="sel-reverse">Paired Noggles-Free Aspirational Reverse</label>
+            <select id="sel-reverse" class="rev-select"></select>
+          </div>
+
+          <div class="dedicate-box">
+            <label for="inp-for">Finish This Note — Name Who It's For</label>
+            <div class="dedicate-input-row">
+              <input id="inp-for" type="text" value="Morgan" placeholder="e.g. Morgan, Court 1 Winner, Mayberry Crew..." />
+              <button id="btn-apply-for" class="btn ghost" type="button">Stamp</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPLETE 35-EDITION ARCHIVE -->
+    <section class="block" id="catalog-sec">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">COMPLETE EDITION CATALOG · 35 OBVERSE PLATES</div>
+          <h2>Every Series Across the Thread</h2>
+        </div>
+        <a class="btn ghost" href="/catalog.json" target="_blank">Machine-Readable catalog.json ↗</a>
+      </div>
+
+      <div id="filter-chips" class="chips">
+        <button class="chip active" data-cat="all">All 35 Editions</button>
+        <button class="chip" data-cat="dedication">✦ For Morgan</button>
+        <button class="chip" data-cat="moody">Music &amp; Moody Nocturnes (5)</button>
+        <button class="chip" data-cat="clubs">El Segundo, PVTC &amp; SBTC (4)</button>
+        <button class="chip" data-cat="scrips">Mayberry IPA, Coffee &amp; Good Feels (4)</button>
+        <button class="chip" data-cat="bonds">9:16 Golden Slam &amp; CAPA 2027 (5)</button>
+        <button class="chip" data-cat="worlds">Teams, Candy Crush &amp; Treasure AI (6)</button>
+        <button class="chip" data-cat="bankroll">Lots of Money: 1K–10K (3)</button>
+        <button class="chip" data-cat="core">Core 1–100 DINK (7)</button>
+      </div>
+
+      <div id="notes-grid" class="notes-grid"></div>
+    </section>
+
+    <!-- 5 NOGGLES-FREE ASPIRATIONAL SANCTUARY REVERSES -->
+    <section class="block" id="reverses-sec">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">REVERSE ARCHITECTURE · ZERO NOGGLES · PURE PASSABLE COLLECTIBILITY</div>
+          <h2>Five Aspirational Court Sanctuaries</h2>
+        </div>
+      </div>
+      <p class="lead">
+        No Noggles, no characters, no utilitarian form boxes, and no fabricated real-world claims—just moving, original sanctuaries with jewel-framed QR seals, unique identifiers, and <em>not legal tender. just tender.</em>
+      </p>
+      <div id="rev-grid" class="rev-grid"></div>
+    </section>
+
+    <!-- 12 TRANSPARENT DIE-CUT iMESSAGE STICKERS -->
+    <section class="block" id="stickers-sec">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">iMESSAGE COMMUNICATINGS · 512×512 TRANSPARENT DIE-CUT PNGS</div>
+          <h2>12 CC0 Nouns Court &amp; Wager Stickers</h2>
+        </div>
+      </div>
+      <p class="lead">Tap any sticker to open or save the transparent 512×512 die-cut vinyl PNG straight into iMessage or Photos.</p>
+      <div id="stickers-grid" class="stickers-grid"></div>
+    </section>
+
+    <!-- FEDEX OFFICE (KINKO'S) DUPLEX SPECS & CODIFIED STYLE SYSTEM -->
+    <section class="block" id="style-sec">
+      <div class="two-col">
+        <div class="panel">
+          <div class="kicker">PHYSICAL PRESS · FEDEX OFFICE (KINKO'S) &amp; CATPRINT FOIL</div>
+          <h3 style="font-size:26px;margin:8px 0 10px;">Print Instructions &amp; 2026 Costs</h3>
+          <p style="color:var(--muted);font-size:14px;margin:0 0 12px;">
+            Email <code>Nouns_Money_2027_Duplex_Kinkos_300DPI.pdf</code> to <strong>printandgo@fedex.com</strong> for an instant 8-digit kiosk code, or hand to the counter for <strong>32 lb. 100% Cotton Resume</strong> (true US banknote snap) or <strong>100 lb. White Linen Cover</strong>. Because all 3 notes per page are horizontally centered (<code>1.25"</code> left &amp; right margins), <strong>2-Sided · Flip on Long Edge · 100% Actual Size</strong> registers Fronts to Noggles-free Sanctuary Backs automatically.
+          </p>
+          <table class="spec-table">
+            <thead>
+              <tr><th>Press Option</th><th>36 Bills (12 Sheets)</th><th>Per Bill</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>FedEx Office Self-Serve Duplex Color</td><td>~$17.75</td><td>~$0.49</td></tr>
+              <tr><td>FedEx Counter · 32lb Cotton / 100lb Linen</td><td>~$25.80 (+$7 stack cut)</td><td>~$0.78</td></tr>
+              <tr><td>CatPrint Hot-Stamped Rainbow Holo Foil</td><td>~$58.00 (25-sheet run)</td><td>~$0.60</td></tr>
+            </tbody>
+          </table>
+          <div style="margin-top:16px;">
+            <a class="btn" href="/dist/Nouns_Money_2027_Duplex_Kinkos_300DPI.pdf" target="_blank">Download 6-Page 300-DPI Duplex Master PDF</a>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="kicker">CODIFIED STYLE BIBLE · SAVED AS NOUNS-MONEY-STYLE</div>
+          <h3 style="font-size:26px;margin:8px 0 10px;">Two-Sided Nouns Money Specification</h3>
+          <table class="spec-table">
+            <tbody>
+              <tr>
+                <th>Law 1 · Obverse</th>
+                <td>Authentic 32×32 <code>@nouns/assets</code> CC0 pixel portrait + Noggles at exact integer scale inside mathematical hypotrochoid guilloché, cotton/carbon twill, and prismatic foil strip.</td>
+              </tr>
+              <tr>
+                <th>Law 2 · Reverse</th>
+                <td><strong>Strictly Noggles-free.</strong> Original, aspirational, emotionally moving court sanctuaries + jewel-framed QR seal + unique serial + Series 2027 stamp.</td>
+              </tr>
+              <tr>
+                <th>Law 3 · Local Truth</th>
+                <td>Real coordinates &amp; culture: El Segundo (<code>ESC #534AB7</code>), California SMASH (815 N Nash), Fenix, Rec Park (401 Sheldon), Mayberry IPA (140 Main St, 7.2%), PVTC (1961), SBTC (Torrance), CAPA 2027, Good Feels × Good Vibes.</td>
+              </tr>
+              <tr>
+                <th>Law 4 · Tender</th>
+                <td><em>"not legal tender. just tender."</em> — finished when someone names who it's for.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <div>Nouns Money · Series 2027 · CC0 Public Domain · Built with Mike Hoydich for Morgan &amp; the Courts</div>
+      <div><a href="https://pointcast.xyz/nouns-money/">pointcast.xyz/nouns-money</a> · @nounsmoneyxyz</div>
+    </footer>
+  </main>
+
+  <!-- FULL-SCREEN GUIDED PRESENTATION TOUR FOR MORGAN -->
+  <div id="pres-modal" class="pres-modal" role="dialog" aria-modal="true">
+    <div class="pres-top">
+      <div class="series-badge" id="pres-step-badge">SLIDE 1 OF 8 · FOR MORGAN</div>
+      <div style="display:flex;gap:8px;">
+        <button id="pres-flip" class="btn ghost" type="button">Flip Front / Sanctuary Back ↻</button>
+        <button id="pres-close" class="btn ghost" type="button">Close ✕</button>
+      </div>
+    </div>
+    <div class="pres-body">
+      <div class="pres-art">
+        <img id="pres-img" src="/assets/for-morgan.webp" alt="Presentation Slide" />
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <div class="kicker" id="pres-kicker">CHAPTER 1 · DEDICATION</div>
+        <h2 id="pres-title" style="font-size:clamp(28px,3.8vw,46px);line-height:1.05;">Twenty Years &amp; Counting · For Morgan</h2>
+        <p id="pres-desc" style="color:#cbd5e1;font-size:17px;margin:0;"></p>
+        <div id="pres-meta" class="trait-pill" style="background:rgba(255,255,255,0.06);color:#fde68a;"></div>
+      </div>
+    </div>
+    <div class="pres-foot">
+      <button id="pres-prev" class="btn ghost" type="button">← Previous</button>
+      <div id="pres-dots" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
+      <button id="pres-next" class="btn" type="button">Next Chapter →</button>
+    </div>
+  </div>
+
+  <script>
+    let CATALOG = null;
+    let activeNote = null;
+    let showingBack = false;
+    let activeCategory = "all";
+
+    const PRES_SLIDES = [
+      {
+        noteId: "for-morgan",
+        kicker: "CHAPTER 1 · TWENTY YEARS & COUNTING",
+        heading: "For Morgan — Forever Mixed-Doubles Partner",
+        desc: "Every Nouns Money note is finished when someone names who it's for. Plate #001 of the 2027 Archive is dedicated to Morgan — over 20 years together, minted in rose-berry & 24K bullion guilloché, backed by The Cathedral of First Light (6:15 AM)."
+      },
+      {
+        noteId: "mayberry-ipa",
+        kicker: "CHAPTER 2 · MAIN STREET & MORNING RITUALS",
+        heading: "Mayberry IPA, Dawn Patrol Coffee & Happy Hour Scrips",
+        desc: "Real local hospitality tender you can toss across the net after a match: one cold 7.2% Mosaic Mayberry IPA at El Segundo Brewing (140 Main St), 7:00 AM Dawn Patrol Cortado scrip, Good Feels × Good Vibes sunshine scrip, and Clubhouse Happy Hour tabs."
+      },
+      {
+        noteId: "es-clubs",
+        kicker: "CHAPTER 3 · EL SEGUNDO & SOUTH BAY COURTS",
+        heading: "California SMASH, Fenix, PVTC & South Bay Tennis Center",
+        desc: "Local club winner & wager scrips celebrating California SMASH (815 N Nash), Fenix luxury court craft, Recreation Park Courts, Network El Segundo (ESC #534AB7), Palos Verdes Tennis Club (Est. 1961), and South Bay Tennis & Pickleball Center."
+      },
+      {
+        noteId: "phil-collins",
+        kicker: "CHAPTER 4 · MUSIC & MOODY NOCTURNES",
+        heading: "Phil Collins 'Talk to Me', Pink Floyd & Marine Layer Fog",
+        desc: "After-hours mood plates: 1981 gated-reverb spotlight sonar rings for Phil Collins 'Talk to Me', Pink Floyd's Dark Side prism refracting a white pickleball laser into 7 woven guilloché bands, and 9:58 PM coastal fog floodlights."
+      },
+      {
+        noteId: "moody-fog",
+        forceBack: true,
+        kicker: "CHAPTER 5 · SOPHISTICATED NOGGLES-FREE REVERSES",
+        heading: "Original, Aspirational, Moving Sanctuaries",
+        desc: "Zero Noggles and zero form boxes on the reverse — only moving dream-places like The Marine Layer Sanctuary at 10:14 PM ('one light left on above the Pacific fog'), jewel-framed QR provenance seals, unique serials, and 'not legal tender. just tender.'"
+      },
+      {
+        noteId: "slam-500",
+        kicker: "CHAPTER 6 · VERTICAL 9:16 GOLDEN SLAM & CAPA 2027",
+        heading: "Swiss-Franc Vertical Trophy Bonds & CAPA 2027 Tour Pass",
+        desc: "Full-screen 9:16 vertical championship bonds with translucent polymer court windows — including the 500 Golden Slam Bond, 1,000 Golden Pickle (11-0 shutout), and the complete 8-stop CAPA 2027 California Championship Schedule."
+      },
+      {
+        noteId: "treasure-ai",
+        kicker: "CHAPTER 7 · CREWS, CANDY CRUSH & TREASURE ISLAND AI",
+        heading: "The Squeeze, Eleven, Baddies, Court Fire, Candy Crush & AI Doubloon",
+        desc: "Custom worlds from glossy spun-sugar Candy Crush guilloché and Westside Baddies rose-noir to the 500 Frontier AI Doubloon charting Treasure Island with Antigravity, Claude, and ChatGPT navigator houses — plus 1,000 to 10,000 Heavy Money stacks."
+      },
+      {
+        noteId: "dink-100",
+        kicker: "CHAPTER 8 · PHONE MESH, iMESSAGE & KINKO'S COTTON PRESS",
+        heading: "Wagerable on Court · 12 iMessage Stickers · Ready for Cotton Print",
+        desc: "Backed by 12 die-cut transparent 512px iMessage stickers and a 6-page 300-DPI center-locked Duplex PDF ready to print on 32 lb. 100% Cotton or 100 lb. Linen Cover at FedEx Office (~$0.49–$0.78/bill)."
+      }
+    ];
+    let presIdx = 0;
+    let presBack = false;
+
+    function playChime() {
+      try {
+        const ctx = new (window.AudioContext || window.webkitAudioContext)();
+        const t0 = ctx.currentTime;
+        [523.25, 659.25, 783.99, 1046.5].forEach((freq, i) => {
+          const o = ctx.createOscillator(), g = ctx.createGain();
+          o.type = "triangle";
+          o.frequency.setValueAtTime(freq, t0 + i * 0.055);
+          g.gain.setValueAtTime(0.11, t0 + i * 0.055);
+          g.gain.exponentialRampToValueAtTime(0.001, t0 + i * 0.055 + 0.24);
+          o.connect(g).connect(ctx.destination);
+          o.start(t0 + i * 0.055);
+          o.stop(t0 + i * 0.055 + 0.25);
+        });
+      } catch (_) {}
+    }
+
+    function getReverse(id) {
+      return CATALOG.reverses.find(r => r.id === id) || CATALOG.reverses[0];
+    }
+
+    function updateHeroStage() {
+      if (!activeNote) return;
+      const rev = getReverse(document.getElementById("sel-reverse").value || activeNote.reverse);
+      const tilt = document.getElementById("plate-tilt");
+      const img = document.getElementById("stage-img");
+      const isVert = showingBack ? (rev.orientation === "vertical") : Boolean(activeNote.vertical);
+      tilt.classList.toggle("is-vertical", isVert);
+
+      img.src = showingBack ? rev.image : activeNote.image;
+      document.getElementById("stage-side-pill").textContent = showingBack
+        ? `REVERSE (NOGGLES-FREE · ${rev.title.toUpperCase()})`
+        : `OBVERSE (MAIN · ${activeNote.serial})`;
+      document.getElementById("insp-serial").textContent = showingBack ? rev.serial : activeNote.serial;
+      document.getElementById("insp-denom").textContent = `VALUE · ${activeNote.denom}`;
+      document.getElementById("insp-title").textContent = activeNote.title;
+      document.getElementById("insp-story").textContent = showingBack ? `${rev.mood} (Paired reverse for ${activeNote.title})` : activeNote.story;
+      document.getElementById("insp-trait").textContent = showingBack
+        ? `SANCTUARY REVERSE · ZERO NOGGLES · JEWEL QR SEAL · ${rev.serial}`
+        : `CC0 TRAITS · ${activeNote.trait}`;
+      document.getElementById("btn-flip-main").textContent = showingBack ? "Flip to CC0 Noun Front ↻" : "Flip to Sanctuary Back ↻";
+    }
+
+    function selectNote(noteId, scrollStage = false) {
+      const found = CATALOG.notes.find(n => n.id === noteId);
+      if (!found) return;
+      activeNote = found;
+      showingBack = false;
+      document.getElementById("sel-reverse").value = found.reverse;
+      updateHeroStage();
+      if (scrollStage) document.getElementById("hero-stage").scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById("notes-grid");
+      const list = activeCategory === "all" ? CATALOG.notes : CATALOG.notes.filter(n => n.category === activeCategory);
+      grid.innerHTML = list.map(n => `
+        <article class="note-card ${n.vertical ? "vertical-card" : ""}" data-id="${n.id}">
+          <div class="note-thumb">
+            <img src="${n.image}" alt="${n.title}" loading="lazy" />
+          </div>
+          <div>
+            <div class="card-sub">${n.serial} · DENOM ${n.denom}</div>
+            <h3 class="card-title">${n.title}</h3>
+          </div>
+          <div class="card-sub">${n.trait}</div>
+        </article>
+      `).join("");
+      grid.querySelectorAll(".note-card").forEach(el => {
+        el.addEventListener("click", () => selectNote(el.dataset.id, true));
+      });
+    }
+
+    function renderReversesAndStickers() {
+      document.getElementById("sel-reverse").innerHTML = CATALOG.reverses
+        .map(r => `<option value="${r.id}">${r.title} (${r.serial})</option>`).join("");
+      document.getElementById("sel-reverse").addEventListener("change", () => {
+        showingBack = true;
+        updateHeroStage();
+      });
+
+      document.getElementById("rev-grid").innerHTML = CATALOG.reverses.map(r => `
+        <article class="note-card ${r.orientation === "vertical" ? "vertical-card" : ""}" data-rev="${r.id}">
+          <div class="note-thumb"><img src="${r.image}" alt="${r.title}" loading="lazy" /></div>
+          <div>
+            <div class="card-sub">${r.serial} · ZERO NOGGLES</div>
+            <h3 class="card-title">${r.title}</h3>
+          </div>
+          <div class="card-sub">${r.mood}</div>
+        </article>
+      `).join("");
+      document.querySelectorAll("[data-rev]").forEach(el => {
+        el.addEventListener("click", () => {
+          document.getElementById("sel-reverse").value = el.dataset.rev;
+          showingBack = true;
+          updateHeroStage();
+          document.getElementById("hero-stage").scrollIntoView({ behavior: "smooth", block: "center" });
+        });
+      });
+
+      document.getElementById("stickers-grid").innerHTML = CATALOG.stickers.map(s => `
+        <a class="sticker-tile" href="${s.file}" download style="text-decoration:none;">
+          <img src="${s.file}" alt="${s.label}" loading="lazy" />
+          <div style="font:700 12px/1.2 var(--mono);">${s.label}</div>
+          <div style="font:500 11px/1 var(--mono);color:var(--accent);">Download PNG ↓</div>
+        </a>
+      `).join("");
+    }
+
+    // Presentation Tour Logic
+    function renderPresSlide() {
+      const sl = PRES_SLIDES[presIdx];
+      const n = CATALOG.notes.find(x => x.id === sl.noteId) || CATALOG.notes[0];
+      const rev = getReverse(n.reverse);
+      const showRev = presBack;
+      document.getElementById("pres-step-badge").textContent = `SLIDE ${presIdx + 1} OF ${PRES_SLIDES.length} · ${showRev ? "SANCTUARY REVERSE" : "OBVERSE"}`;
+      document.getElementById("pres-img").src = showRev ? rev.image : n.image;
+      document.getElementById("pres-kicker").textContent = sl.kicker;
+      document.getElementById("pres-title").textContent = sl.heading;
+      document.getElementById("pres-desc").textContent = sl.desc;
+      document.getElementById("pres-meta").textContent = showRev
+        ? `REVERSE: ${rev.title} · ${rev.serial} · ZERO NOGGLES`
+        : `PLATE: ${n.title} · ${n.serial} · ${n.trait}`;
+
+      document.getElementById("pres-dots").innerHTML = PRES_SLIDES.map((_, i) => `
+        <button type="button" data-p="${i}" style="width:28px;height:8px;border-radius:99px;border:0;background:${i === presIdx ? "#E6BE6A" : "rgba(255,255,255,0.22)"};"></button>
+      `).join("");
+      document.querySelectorAll("[data-p]").forEach(b => b.addEventListener("click", () => {
+        presIdx = Number(b.dataset.p);
+        presBack = Boolean(PRES_SLIDES[presIdx].forceBack);
+        renderPresSlide();
+      }));
+    }
+
+    function openPres() {
+      presIdx = 0;
+      presBack = false;
+      document.getElementById("pres-modal").classList.add("open");
+      renderPresSlide();
+      playChime();
+    }
+
+    // 3D Tilt interaction
+    const stageBox = document.getElementById("hero-stage");
+    const plateTilt = document.getElementById("plate-tilt");
+    stageBox.addEventListener("pointermove", (e) => {
+      const r = stageBox.getBoundingClientRect();
+      const nx = ((e.clientX - r.left) / r.width - 0.5) * 2;
+      const ny = ((e.clientY - r.top) / r.height - 0.5) * 2;
+      plateTilt.style.transform = `rotateX(${(-ny * 9).toFixed(2)}deg) rotateY(${(nx * 12).toFixed(2)}deg)`;
+      plateTilt.style.setProperty("--gx", `${50 + nx * 40}%`);
+      plateTilt.style.setProperty("--gy", `${50 + ny * 40}%`);
+    });
+    stageBox.addEventListener("pointerleave", () => { plateTilt.style.transform = "rotateX(0deg) rotateY(0deg)"; });
+
+    plateTilt.addEventListener("click", () => { showingBack = !showingBack; updateHeroStage(); });
+    document.getElementById("btn-flip-main").addEventListener("click", () => { showingBack = !showingBack; updateHeroStage(); });
+    document.getElementById("btn-chime").addEventListener("click", playChime);
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      const root = document.documentElement;
+      root.dataset.theme = root.dataset.theme === "nocturne" ? "paper" : "nocturne";
+    });
+    document.getElementById("btn-apply-for").addEventListener("click", () => {
+      const val = document.getElementById("inp-for").value.trim() || "______";
+      document.getElementById("for-readout").textContent = `FOR: ${val.toUpperCase()} · NOT LEGAL TENDER. JUST TENDER.`;
+      playChime();
+    });
+
+    document.querySelectorAll("#filter-chips .chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#filter-chips .chip").forEach(c => c.classList.remove("active"));
+        btn.classList.add("active");
+        activeCategory = btn.dataset.cat;
+        renderGrid();
+      });
+    });
+
+    document.getElementById("btn-open-pres").addEventListener("click", openPres);
+    document.getElementById("pres-close").addEventListener("click", () => document.getElementById("pres-modal").classList.remove("open"));
+    document.getElementById("pres-flip").addEventListener("click", () => { presBack = !presBack; renderPresSlide(); });
+    document.getElementById("pres-prev").addEventListener("click", () => {
+      presIdx = (presIdx - 1 + PRES_SLIDES.length) % PRES_SLIDES.length;
+      presBack = Boolean(PRES_SLIDES[presIdx].forceBack);
+      renderPresSlide();
+    });
+    document.getElementById("pres-next").addEventListener("click", () => {
+      presIdx = (presIdx + 1) % PRES_SLIDES.length;
+      presBack = Boolean(PRES_SLIDES[presIdx].forceBack);
+      renderPresSlide();
+    });
+    window.addEventListener("keydown", (e) => {
+      if (!document.getElementById("pres-modal").classList.contains("open")) return;
+      if (e.key === "ArrowRight") document.getElementById("pres-next").click();
+      if (e.key === "ArrowLeft") document.getElementById("pres-prev").click();
+      if (e.key === "Escape") document.getElementById("pres-close").click();
+      if (e.key === " ") { e.preventDefault(); document.getElementById("pres-flip").click(); }
+    });
+
+    fetch("/catalog.json")
+      .then(r => r.json())
+      .then(data => {
+        CATALOG = data;
+        renderReversesAndStickers();
+        selectNote("for-morgan");
+        renderGrid();
+        if (location.hash === "#present") openPres();
+      });
+  </script>
+</body>
+</html>
