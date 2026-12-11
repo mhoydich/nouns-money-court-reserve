@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 Blue Butterfly Coffee Co. \u00b7 351 Main St",
+  "description": "23+ year Main Street mainstay named for the native El Segundo Blue Butterfly \u2014 neighborhood coffee tender that circulates between courts and counter.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-blue-butterfly-coffee.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-blue-butterfly-coffee.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-blue-butterfly-coffee.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "el_segundo_biz"
+    },
+    {
+      "name": "Denomination",
+      "value": "5"
+    },
+    {
+      "name": "Serial",
+      "value": "ESB-351-MAIN-01"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+    },
+    {
+      "name": "Location",
+      "value": "351 MAIN STREET \u00b7 EL SEGUNDO, CA 90245"
+    }
+  ]
+}

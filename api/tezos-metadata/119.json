@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 Main Street Small Business Co-Op Share",
+  "description": "Crimson ABNCo preferred stock designed for small business coalitions: turns regulars into proud card-carrying local stakeholders while bypassing credit-card processing drag.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-main-st-coop.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/equity-main-st-coop.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-main-st-coop.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "Art Stock Certificate"
+    },
+    {
+      "name": "Shares",
+      "value": "ONE (1)"
+    },
+    {
+      "name": "Certificate No.",
+      "value": "ES-EQ-2027-004"
+    },
+    {
+      "name": "Company",
+      "value": "DOWNTOWN EL SEGUNDO MERCHANT CO-OP"
+    },
+    {
+      "name": "Registrar",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

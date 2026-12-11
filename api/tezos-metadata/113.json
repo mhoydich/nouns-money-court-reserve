@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 Sugar Monkey & Boardroom \u00b7 Smoky Hollow",
+  "description": "Community brewery & taproom scrip celebrating Smoky Hollow's playful social-club energy at Sugar Monkey & Boardroom.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-sugar-monkey-boardroom.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-sugar-monkey-boardroom.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-sugar-monkey-boardroom.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "el_segundo_biz"
+    },
+    {
+      "name": "Denomination",
+      "value": "10"
+    },
+    {
+      "name": "Serial",
+      "value": "ESB-339-IND-06"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+    },
+    {
+      "name": "Location",
+      "value": "339 INDIANA ST & SMOKY HOLLOW \u00b7 EL SEGUNDO, CA"
+    }
+  ]
+}

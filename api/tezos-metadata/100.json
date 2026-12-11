@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 Treasury Note \u00b7 $1 One Noun",
+  "description": "Authentic US Dollar Crane & Co. cotton-rag geometry: red & blue pulp fibers, spirograph rosettes, 12-ES District Seal, and steel-engraved CC0 Noun #25.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-1-one-noun.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-1-one-noun.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-1-one-noun.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "treasury_currency"
+    },
+    {
+      "name": "Denomination",
+      "value": "1"
+    },
+    {
+      "name": "Serial",
+      "value": "ES 001012027 A"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+    },
+    {
+      "name": "Location",
+      "value": "MAIN STREET & RICHMOND \u00b7 EL SEGUNDO, CA 90245"
+    }
+  ]
+}

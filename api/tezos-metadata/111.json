@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 El Segundo Brewing Co. \u00b7 140 Main St",
+  "description": "Award-winning Main Street craft taproom tender \u2014 pass a crisp hop-emerald note across the bar after Friday doubles.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-brewing-taproom.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-brewing-taproom.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-brewing-taproom.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "el_segundo_biz"
+    },
+    {
+      "name": "Denomination",
+      "value": "10"
+    },
+    {
+      "name": "Serial",
+      "value": "ESB-140-MAIN-04"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+    },
+    {
+      "name": "Location",
+      "value": "140 MAIN STREET \u00b7 EL SEGUNDO, CA 90245"
+    }
+  ]
+}

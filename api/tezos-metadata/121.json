@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 Perpetual Espresso & Roastery Dividend",
+  "description": "Antique-gold coffee roastery share certificate \u2014 how an independent cafe raises upfront equipment capital from regulars in exchange for framable, tradable bean dividends.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-perpetual-espresso.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/equity-perpetual-espresso.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-perpetual-espresso.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "Art Stock Certificate"
+    },
+    {
+      "name": "Shares",
+      "value": "ONE (1)"
+    },
+    {
+      "name": "Certificate No.",
+      "value": "ES-EQ-2027-006"
+    },
+    {
+      "name": "Company",
+      "value": "SMOKY HOLLOW ROASTING & ESPRESSO CO."
+    },
+    {
+      "name": "Registrar",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

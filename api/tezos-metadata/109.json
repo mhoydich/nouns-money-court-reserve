@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 Smoky Hollow Roasters \u00b7 118 Sierra St",
+  "description": "Industrial-courtyard craft roastery in Smoky Hollow \u2014 redeemable for small-batch whole beans, pour-overs, and work-session fuel.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-smoky-hollow-roasters.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-smoky-hollow-roasters.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-smoky-hollow-roasters.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "el_segundo_biz"
+    },
+    {
+      "name": "Denomination",
+      "value": "10"
+    },
+    {
+      "name": "Serial",
+      "value": "ESB-118-SIERRA-02"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+    },
+    {
+      "name": "Location",
+      "value": "118 SIERRA STREET UNIT C \u00b7 EL SEGUNDO, CA 90245"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 ESMoA & Jame Enoteca \u00b7 Main St Culture",
+  "description": "A Main Street evening in one banknote \u2014 gallery curiosity at El Segundo Museum of Art followed by Californian-Italian pasta at Jame Enoteca.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-esmoa-jame.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-esmoa-jame.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-esmoa-jame.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "el_segundo_biz"
+    },
+    {
+      "name": "Denomination",
+      "value": "50"
+    },
+    {
+      "name": "Serial",
+      "value": "ESB-208-MAIN-08"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+    },
+    {
+      "name": "Location",
+      "value": "208 & 241 MAIN STREET \u00b7 EL SEGUNDO, CA 90245"
+    }
+  ]
+}

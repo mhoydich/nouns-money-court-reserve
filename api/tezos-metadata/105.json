@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 Treasury Note \u00b7 $50 Fifty Nouns",
+  "description": "Crimson-plum fifty-noun reserve bill with multi-phase corner spirographs and dusk-rose cotton-rag paper.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-50-sunset-crimson.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-50-sunset-crimson.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-50-sunset-crimson.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "treasury_currency"
+    },
+    {
+      "name": "Denomination",
+      "value": "50"
+    },
+    {
+      "name": "Serial",
+      "value": "ES 001062027 E"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+    },
+    {
+      "name": "Location",
+      "value": "MAIN STREET & IMPERIAL \u00b7 EL SEGUNDO, CA"
+    }
+  ]
+}

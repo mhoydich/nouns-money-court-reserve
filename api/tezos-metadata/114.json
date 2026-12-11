@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 Studio Antiques \u00b7 337 Richmond St",
+  "description": "One block off Main on Richmond Street \u2014 sepia-burgundy collector scrip for vinyl crates, mid-century glass, and treasure hunting.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-studio-antiques.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-studio-antiques.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-studio-antiques.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "el_segundo_biz"
+    },
+    {
+      "name": "Denomination",
+      "value": "20"
+    },
+    {
+      "name": "Serial",
+      "value": "ESB-337-RICH-07"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+    },
+    {
+      "name": "Location",
+      "value": "337 RICHMOND STREET \u00b7 EL SEGUNDO, CA 90245"
+    }
+  ]
+}

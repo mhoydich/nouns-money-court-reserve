@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 Treasury Note \u00b7 $500 High Reserve",
+  "description": "Euro-500 & Swiss Franc inspired violet-silver vault banknote for tournament jackpots and collector framing.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-500-swiss-reserve.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-500-swiss-reserve.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-500-swiss-reserve.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "treasury_currency"
+    },
+    {
+      "name": "Denomination",
+      "value": "500"
+    },
+    {
+      "name": "Serial",
+      "value": "ES 001082027 H"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+    },
+    {
+      "name": "Location",
+      "value": "HOYDICH PRESS \u00b7 EL SEGUNDO & TEZOS FA2"
+    }
+  ]
+}

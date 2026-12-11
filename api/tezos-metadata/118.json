@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 El Segundo 5.5 Sq. Mi. Civic Mural Bond",
+  "description": "Forest-green municipal bond certificate showing how neighborhoods can crowdfund public joy with framable paper bonds and tangible seasonal perks.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-civic-55-bond.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/equity-civic-55-bond.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-civic-55-bond.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "Art Stock Certificate"
+    },
+    {
+      "name": "Shares",
+      "value": "FIVE (5)"
+    },
+    {
+      "name": "Certificate No.",
+      "value": "ES-EQ-2027-003"
+    },
+    {
+      "name": "Company",
+      "value": "FIVE POINT FIVE CIVIC ART TRUST"
+    },
+    {
+      "name": "Registrar",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

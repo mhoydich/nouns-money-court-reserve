@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 South Bay Solar & Court Lights Trust",
+  "description": "Slate-teal infrastructure trust certificate uniting neighborhood solar microgrids with community pickleball court lighting.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-south-bay-solar.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/equity-south-bay-solar.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-south-bay-solar.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "Art Stock Certificate"
+    },
+    {
+      "name": "Shares",
+      "value": "TWENTY (20)"
+    },
+    {
+      "name": "Certificate No.",
+      "value": "ES-EQ-2027-007"
+    },
+    {
+      "name": "Company",
+      "value": "SOUTH BAY MICROGRID & COURT TRUST"
+    },
+    {
+      "name": "Registrar",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

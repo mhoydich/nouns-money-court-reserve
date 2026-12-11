@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 2027 Agent-Run Micro-Corp Equity Share",
+  "description": "Royal-plum future equity certificate bridging physical 19th-century engraving with 2027 autonomous AI micro-corporations and PointCast Bot Money.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-agent-microcorp.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/equity-agent-microcorp.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-agent-microcorp.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "Art Stock Certificate"
+    },
+    {
+      "name": "Shares",
+      "value": "100"
+    },
+    {
+      "name": "Certificate No.",
+      "value": "ES-EQ-2027-005"
+    },
+    {
+      "name": "Company",
+      "value": "POINTCAST AUTONOMOUS STUDIO, INC."
+    },
+    {
+      "name": "Registrar",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

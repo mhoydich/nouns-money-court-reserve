@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 1928 Gold Certificate \u00b7 $10 Ten Nouns",
+  "description": "Homage to the 1928 US Gold Certificate \u2014 amber-gold treasury seal, charcoal intaglio engraving, and warm bullion parchment.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-10-gold-cert.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-10-gold-cert.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-10-gold-cert.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "treasury_currency"
+    },
+    {
+      "name": "Denomination",
+      "value": "10"
+    },
+    {
+      "name": "Serial",
+      "value": "ES 001042027 G"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+    },
+    {
+      "name": "Location",
+      "value": "140 MAIN STREET \u00b7 EL SEGUNDO, CALIFORNIA"
+    }
+  ]
+}

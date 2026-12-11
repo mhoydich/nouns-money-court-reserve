@@ -8,7 +8,7 @@
     "category": "music_queue",
     "denom": "16",
     "serial": "FO-2016-SKYLINE",
-    "trait": "head-#201 \u00b7 glasses-#22 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#201 \u00b7 glasses-#22 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-venice-drum-sunset",
     "story": "This is joy, this is summer \u2014 Blond (2016) morning beams over Pacific haze. From Mike's midnight queue.",
     "image": "/assets/frank-ocean-skyline.webp"
@@ -22,7 +22,7 @@
     "category": "music_queue",
     "denom": "78",
     "serial": "JT-1978-BURSTING",
-    "trait": "head-#4 \u00b7 glasses-#15 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#4 \u00b7 glasses-#15 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-echo-stage",
     "story": "Live theatrical prog-folk energy from Bursting Out (1978) \u2014 too old to rock 'n' roll, too young to die.",
     "image": "/assets/jethro-tull-bursting.webp"
@@ -36,7 +36,7 @@
     "category": "music_queue",
     "denom": "83",
     "serial": "ASIA-1983-ROUND",
-    "trait": "head-#131 \u00b7 glasses-#5 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#131 \u00b7 glasses-#5 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-joshua-tree-starvault",
     "story": "Mountains come out of the sky and they stand there \u2014 live prog-rock bassline & alpine engraving.",
     "image": "/assets/asia-roundabout.webp"
@@ -50,7 +50,7 @@
     "category": "music_queue",
     "denom": "98",
     "serial": "CPR-1998-SHIPS",
-    "trait": "head-#182 \u00b7 glasses-#16 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#182 \u00b7 glasses-#16 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-uncharted-atoll",
     "story": "Crosby, Pevar & Raymond live at Cuesta College \u2014 sailing free and easy on wooden ships across calm water.",
     "image": "/assets/cpr-wooden-ships.webp"
@@ -64,7 +64,7 @@
     "category": "music_queue",
     "denom": "20",
     "serial": "DRK-2020-LNCL",
-    "trait": "head-#143 \u00b7 glasses-#11 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#143 \u00b7 glasses-#11 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-sovereign-vault-rotunda",
     "story": "Sometimes we laugh and sometimes we cry \u2014 24K nocturnal owl bullion for late-night doubles victories.",
     "image": "/assets/drake-laugh-now.webp"
@@ -78,7 +78,7 @@
     "category": "music_queue",
     "denom": "93",
     "serial": "DD-1993-UNDONE",
-    "trait": "head-#179 \u00b7 glasses-#14 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#179 \u00b7 glasses-#14 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-vinyl-listening-alcove",
     "story": "Who do you need, who do you love when you come undone \u2014 1993 silver-indigo velvet soundstage scrip.",
     "image": "/assets/duran-duran-come-undone.webp"
@@ -88,11 +88,11 @@
     "token_id": 45,
     "tez_price": 0,
     "cap": 100,
-    "title": "Think Small. Print 100. \u00b7 DDB / MFH",
+    "title": "Think Small. Print 100. \u00b7 DDB / MH",
     "category": "ogilvy_80s",
     "denom": "100",
-    "serial": "MFH-DDB-1984-01",
-    "trait": "head-#33 \u00b7 glasses-#3 \u00b7 ogilvy-edition \u00b7 MFH",
+    "serial": "MH-DDB-1984-01",
+    "trait": "head-#33 \u00b7 glasses-#3 \u00b7 ogilvy-edition \u00b7 MH",
     "reverse": "back-first-light",
     "story": "Bill Bernbach's 1960s/80s DDB restraint meets 2027 currency: one crisp cotton note beats a thousand noisy tokens.",
     "image": "/assets/ogilvy-think-small.webp"
@@ -105,8 +105,8 @@
     "title": "At 0-0-2, The Loudest Noise Is Cotton.",
     "category": "ogilvy_80s",
     "denom": "60",
-    "serial": "MFH-OGM-1984-02",
-    "trait": "head-#223 \u00b7 glasses-#7 \u00b7 ogilvy-edition \u00b7 MFH",
+    "serial": "MH-OGM-1984-02",
+    "trait": "head-#223 \u00b7 glasses-#7 \u00b7 ogilvy-edition \u00b7 MH",
     "reverse": "back-sovereign-vault-rotunda",
     "story": "Inspired by David Ogilvy's Rolls-Royce headline: at 0-0-2, the loudest sound at the net is a freshly cut cotton note.",
     "image": "/assets/ogilvy-loudest-noise.webp"
@@ -116,11 +116,11 @@
     "token_id": 47,
     "tez_price": 0,
     "cap": 100,
-    "title": "The Man in the Red Noggles. \u00b7 MFH",
+    "title": "The Man in the Red Noggles. \u00b7 MH",
     "category": "ogilvy_80s",
     "denom": "51",
-    "serial": "MFH-OGM-1984-03",
-    "trait": "head-#107 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MFH",
+    "serial": "MH-OGM-1984-03",
+    "trait": "head-#107 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MH",
     "reverse": "back-elsegundo-watertower-dusk",
     "story": "A tribute to Ogilvy's Man in the Hathaway Shirt \u2014 unmistakable silhouette, zero explanation needed.",
     "image": "/assets/ogilvy-red-noggles.webp"
@@ -133,8 +133,8 @@
     "title": "Enjoy. Money \u00b7 Hoydich Enterprises",
     "category": "ogilvy_80s",
     "denom": "27",
-    "serial": "MFH-ENJOY-2027",
-    "trait": "head-#192 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MFH",
+    "serial": "MH-ENJOY-2027",
+    "trait": "head-#192 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MH",
     "reverse": "back-coastal-pavilion",
     "story": "Paper notes you scan to claim on Tezos, a public Ledger, and agent wallets that pay and earn Bot Notes.",
     "image": "/assets/ogilvy-enjoy-money.webp"
@@ -147,8 +147,8 @@
     "title": "A Note Is Finished When You Name Who It's For.",
     "category": "ogilvy_80s",
     "denom": "20",
-    "serial": "MFH-OGM-1984-05",
-    "trait": "head-#149 \u00b7 glasses-#16 \u00b7 ogilvy-edition \u00b7 MFH",
+    "serial": "MH-OGM-1984-05",
+    "trait": "head-#149 \u00b7 glasses-#16 \u00b7 ogilvy-edition \u00b7 MH",
     "reverse": "back-twilight-rose-promenade",
     "story": "The core manifesto of Nouns Money: money becomes human the moment a pen writes a person's name on it.",
     "image": "/assets/ogilvy-named-tender.webp"
@@ -161,8 +161,8 @@
     "title": "A Machine That Dispenses Kindness.",
     "category": "ogilvy_80s",
     "denom": "24",
-    "serial": "MFH-OGM-1984-06",
-    "trait": "head-#240 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MFH",
+    "serial": "MH-OGM-1984-06",
+    "trait": "head-#240 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MH",
     "reverse": "back-elsegundo-watertower-dusk",
     "story": "A brushed-steel Main Street ATM that never charges an overdraft fee \u2014 only crisp dedicated art notes and thermal receipts.",
     "image": "/assets/ogilvy-main-st-machine.webp"
@@ -175,8 +175,8 @@
     "title": "Why Pour Ordinary When You Own the Table?",
     "category": "ogilvy_80s",
     "denom": "12",
-    "serial": "MFH-DDB-1984-07",
-    "trait": "head-#241 \u00b7 glasses-#11 \u00b7 ogilvy-edition \u00b7 MFH",
+    "serial": "MH-DDB-1984-07",
+    "trait": "head-#241 \u00b7 glasses-#11 \u00b7 ogilvy-edition \u00b7 MH",
     "reverse": "back-mosaic-hop-conservatory",
     "story": "1980s DDB Chivas Regal hospitality copy reimagined for local post-match tables, breweries, and neighborhood rounds.",
     "image": "/assets/ogilvy-chivas-pour.webp"
@@ -189,8 +189,8 @@
     "title": "The Future of Money Fits in a Shirt Pocket.",
     "category": "ogilvy_80s",
     "denom": "2027",
-    "serial": "MFH-OGM-2027-08",
-    "trait": "head-#220 \u00b7 glasses-#3 \u00b7 ogilvy-edition \u00b7 MFH",
+    "serial": "MH-OGM-2027-08",
+    "trait": "head-#220 \u00b7 glasses-#3 \u00b7 ogilvy-edition \u00b7 MH",
     "reverse": "back-pointcast-shortwave-tower",
     "story": "2027 sophistication: cryptographic provenance, AI agent discoverability, and a folded cotton note in your front pocket.",
     "image": "/assets/ogilvy-future-brief.webp"
@@ -203,8 +203,8 @@
     "title": "Small Paper. Big Ideas. \u00b7 UES Currency Lab",
     "category": "ogilvy_80s",
     "denom": "10",
-    "serial": "MFH-UES-2027-09",
-    "trait": "head-#68 \u00b7 glasses-#5 \u00b7 ogilvy-edition \u00b7 MFH",
+    "serial": "MH-UES-2027-09",
+    "trait": "head-#68 \u00b7 glasses-#5 \u00b7 ogilvy-edition \u00b7 MH",
     "reverse": "back-dawn-roastery-courtyard",
     "story": "Direct from PointCast's University of El Segundo Currency Lab: four hands-on exercises in meaning and print.",
     "image": "/assets/ogilvy-small-paper.webp"
@@ -214,11 +214,11 @@
     "token_id": 54,
     "tez_price": 0,
     "cap": 100,
-    "title": "MFH \u00b7 Studio Proof 1984 \u2192 2027",
+    "title": "MH \u00b7 Studio Proof 1984 \u2192 2027",
     "category": "ogilvy_80s",
     "denom": "1984",
-    "serial": "MFH-STUDIO-2027",
-    "trait": "head-#171 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MFH",
+    "serial": "MH-STUDIO-2027",
+    "trait": "head-#171 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MH",
     "reverse": "back-marine-sanctuary",
     "story": "The director's colophon note: 1980s editorial advertising discipline fused with 2027 agentic publishing.",
     "image": "/assets/ogilvy-mfh-signature.webp"
@@ -232,7 +232,7 @@
     "category": "commons",
     "denom": "1",
     "serial": "CMN-PORCH-001",
-    "trait": "head-#107 \u00b7 glasses-#6 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#107 \u00b7 glasses-#6 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-first-light",
     "story": "From PointCast Commons: leave a Porch Note when watering a neighbor's plants or taking in the bins.",
     "image": "/assets/commons-porch-note.webp"
@@ -246,7 +246,7 @@
     "category": "commons",
     "denom": "5",
     "serial": "CMN-CARPOOL-02",
-    "trait": "head-#203 \u00b7 glasses-#19 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#203 \u00b7 glasses-#19 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-california-poppy-coast",
     "story": "From PointCast Commons: drop on the dashboard for the driver taking the early morning South Bay run.",
     "image": "/assets/commons-carpool-note.webp"
@@ -260,7 +260,7 @@
     "category": "commons",
     "denom": "12",
     "serial": "CMN-TABLE-003",
-    "trait": "head-#160 \u00b7 glasses-#13 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#160 \u00b7 glasses-#13 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-dawn-roastery-courtyard",
     "story": "From PointCast Commons: pull up a chair at the Long Table \u2014 bring bread, wine, or a good story.",
     "image": "/assets/commons-long-table.webp"
@@ -274,7 +274,7 @@
     "category": "commons",
     "denom": "2",
     "serial": "CMN-BOOK-004",
-    "trait": "head-#68 \u00b7 glasses-#4 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#68 \u00b7 glasses-#4 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-eucalyptus-canyon",
     "story": "From PointCast Commons: tuck inside a paperback left in a sidewalk Little Free Library.",
     "image": "/assets/commons-little-library.webp"
@@ -288,7 +288,7 @@
     "category": "commons",
     "denom": "10",
     "serial": "CMN-GRID-005",
-    "trait": "head-#116 \u00b7 glasses-#20 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#116 \u00b7 glasses-#20 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-deep-space-dish",
     "story": "From PointCast Commons: peer-to-peer neighborhood kilowatt credit when the afternoon sun peaks.",
     "image": "/assets/commons-microgrid.webp"
@@ -302,7 +302,7 @@
     "category": "commons",
     "denom": "24",
     "serial": "CMN-EME-006",
-    "trait": "head-#128 \u00b7 glasses-#16 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#128 \u00b7 glasses-#16 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-pointcast-shortwave-tower",
     "story": "From PointCast Commons: Earth-Moon-Earth amateur radio QSL card printed as a collectible nocturnal note.",
     "image": "/assets/commons-moonbounce.webp"
@@ -316,7 +316,7 @@
     "category": "commons",
     "denom": "8",
     "serial": "CMN-RISO-007",
-    "trait": "head-#145 \u00b7 glasses-#12 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#145 \u00b7 glasses-#12 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-coastal-pavilion",
     "story": "From PointCast Commons: credit for one risograph master drum pass or neighborhood zine run.",
     "image": "/assets/commons-ink-relay.webp"
@@ -330,7 +330,7 @@
     "category": "commons",
     "denom": "15",
     "serial": "CMN-FILM-008",
-    "trait": "head-#82 \u00b7 glasses-#3 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#82 \u00b7 glasses-#3 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-echo-stage",
     "story": "From PointCast Commons: admit two to the backyard projector & 35mm neighborhood movie night.",
     "image": "/assets/commons-screening-room.webp"
@@ -344,7 +344,7 @@
     "category": "commons",
     "denom": "4",
     "serial": "CMN-SPIN-009",
-    "trait": "head-#222 \u00b7 glasses-#17 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#222 \u00b7 glasses-#17 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-kelp-forest-cathedral",
     "story": "From PointCast Commons: four crisp units for the neighborhood wash-and-fold or shared utility room.",
     "image": "/assets/commons-spin-cycle.webp"
@@ -358,7 +358,7 @@
     "category": "commons",
     "denom": "3",
     "serial": "CMN-JAR-010",
-    "trait": "head-#56 \u00b7 glasses-#11 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#56 \u00b7 glasses-#11 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-dawn-roastery-courtyard",
     "story": "From PointCast Commons: the honor-system kitchen jar for fresh-baked batches and studio snacks.",
     "image": "/assets/commons-cookie-jar.webp"
@@ -372,7 +372,7 @@
     "category": "commons",
     "denom": "16",
     "serial": "CMN-RING-011",
-    "trait": "head-#175 \u00b7 glasses-#5 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#175 \u00b7 glasses-#5 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-deep-space-dish",
     "story": "From PointCast Commons: token-ring neighborhood Wi-Fi & LoRa mesh relay voucher.",
     "image": "/assets/commons-ring-network.webp"
@@ -386,7 +386,7 @@
     "category": "commons",
     "denom": "32",
     "serial": "CMN-NODE-012",
-    "trait": "head-#76 \u00b7 glasses-#8 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#76 \u00b7 glasses-#8 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-tidal-bathymetry",
     "story": "From PointCast Commons: thank-you note for anyone pinning public CC0 art and civic archives.",
     "image": "/assets/commons-planet-node.webp"
@@ -400,7 +400,7 @@
     "category": "commons",
     "denom": "25",
     "serial": "CMN-DESK-013",
-    "trait": "head-#115 \u00b7 glasses-#9 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#115 \u00b7 glasses-#9 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-first-light",
     "story": "From PointCast Commons: good for one quiet desk day, espresso pour, and whiteboard session.",
     "image": "/assets/commons-desk-day.webp"
@@ -414,7 +414,7 @@
     "category": "commons",
     "denom": "5",
     "serial": "CMN-GAME-014",
-    "trait": "head-#55 \u00b7 glasses-#14 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#55 \u00b7 glasses-#14 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-coastal-pavilion",
     "story": "From PointCast Commons: borrow a paddle, chess clock, or tabletop game for the weekend.",
     "image": "/assets/commons-game-library.webp"
@@ -428,7 +428,7 @@
     "category": "barter",
     "denom": "10",
     "serial": "BRT-AMOLE-001",
-    "trait": "head-#178 \u00b7 glasses-#11 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#178 \u00b7 glasses-#11 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-joshua-tree-starvault",
     "story": "From PointCast Global Barter: historic highland salt bars \u2014 edible, divisible, and universally prized.",
     "image": "/assets/barter-amole-salt.webp"
@@ -442,7 +442,7 @@
     "category": "barter",
     "denom": "50",
     "serial": "BRT-PEARL-002",
-    "trait": "head-#144 \u00b7 glasses-#17 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#144 \u00b7 glasses-#17 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-kelp-forest-cathedral",
     "story": "From PointCast Global Barter: ancient Dilmun oyster pearl weights connecting sea harbors across millennia.",
     "image": "/assets/barter-dilmun-pearl.webp"
@@ -456,7 +456,7 @@
     "category": "barter",
     "denom": "91",
     "serial": "BRT-DEBEN-003",
-    "trait": "head-#227 \u00b7 glasses-#13 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#227 \u00b7 glasses-#13 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-sovereign-vault-rotunda",
     "story": "From PointCast Global Barter: Old Kingdom unit of account \u2014 goods priced in copper weight without metal changing hands.",
     "image": "/assets/barter-copper-deben.webp"
@@ -470,7 +470,7 @@
     "category": "barter",
     "denom": "5",
     "serial": "BRT-SEL-004",
-    "trait": "head-#225 \u00b7 glasses-#4 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#225 \u00b7 glasses-#4 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-tidal-bathymetry",
     "story": "From PointCast Global Barter: Atlantic tidal marsh salt harvest scrip \u2014 a pinch of flavor and critique.",
     "image": "/assets/barter-grain-de-sel.webp"
@@ -484,7 +484,7 @@
     "category": "barter",
     "denom": "2",
     "serial": "BRT-SEED-005",
-    "trait": "head-#87 \u00b7 glasses-#22 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#87 \u00b7 glasses-#22 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-california-poppy-coast",
     "story": "From PointCast Global Barter: heirloom seed swap voucher \u2014 plant today, repay in next autumn's harvest.",
     "image": "/assets/barter-brighton-seed.webp"
@@ -498,7 +498,7 @@
     "category": "barter",
     "denom": "7",
     "serial": "BRT-OKAZ-006",
-    "trait": "head-#151 \u00b7 glasses-#14 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#151 \u00b7 glasses-#14 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-vinyl-listening-alcove",
     "story": "From PointCast Global Barter: inspired by Souk Okaz where poets traded verses alongside silk and spice.",
     "image": "/assets/barter-okaz-verse.webp"
@@ -512,7 +512,7 @@
     "category": "barter",
     "denom": "1",
     "serial": "BRT-NNOBOA-07",
-    "trait": "head-#51 \u00b7 glasses-#6 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#51 \u00b7 glasses-#6 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-redwood-amphitheater",
     "story": "From PointCast Global Barter: Akan mutual-aid harvest rotation \u2014 we clear your field today, mine tomorrow.",
     "image": "/assets/barter-nnoboa-turn.webp"
@@ -526,7 +526,7 @@
     "category": "barter",
     "denom": "20",
     "serial": "BRT-COAST-008",
-    "trait": "head-#60 \u00b7 glasses-#18 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#60 \u00b7 glasses-#18 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-coastal-pavilion",
     "story": "From PointCast Global Barter: beach-town trade voucher connecting surfboards, coffee, and court time.",
     "image": "/assets/barter-coastal-voucher.webp"
@@ -540,7 +540,7 @@
     "category": "barter",
     "denom": "30",
     "serial": "BRT-RESIN-009",
-    "trait": "head-#84 \u00b7 glasses-#11 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#84 \u00b7 glasses-#11 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-eucalyptus-canyon",
     "story": "From PointCast Global Barter: sacred aromatic resin trade along the monsoon coast.",
     "image": "/assets/barter-dhofar-resin.webp"
@@ -554,7 +554,7 @@
     "category": "barter",
     "denom": "1",
     "serial": "BRT-CARE-010",
-    "trait": "head-#101 \u00b7 glasses-#0 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#101 \u00b7 glasses-#0 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-twilight-rose-promenade",
     "story": "From PointCast Global Barter: Japan's Fureai Kippu caring-hour timebank \u2014 one hour of care banked for family.",
     "image": "/assets/barter-caring-ticket.webp"
@@ -568,7 +568,7 @@
     "category": "companions",
     "denom": "01",
     "serial": "ALM-WK01-QUAD",
-    "trait": "head-#199 \u00b7 glasses-#5 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#199 \u00b7 glasses-#5 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-deep-space-dish",
     "story": "Week 01 of the PointCast South Bay Almanac: January pre-dawn meteor shower above the El Segundo bluffs.",
     "image": "/assets/almanac-quadrantids.webp"
@@ -582,7 +582,7 @@
     "category": "companions",
     "denom": "14",
     "serial": "ALM-WK14-GRUN",
-    "trait": "head-#97 \u00b7 glasses-#17 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#97 \u00b7 glasses-#17 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-venice-drum-sunset",
     "story": "Spring full-moon grunion run on Dockweiler & El Porto sand \u2014 silver flashes in the midnight surf.",
     "image": "/assets/almanac-grunion-run.webp"
@@ -596,7 +596,7 @@
     "category": "companions",
     "denom": "47",
     "serial": "ALM-WK47-KING",
-    "trait": "head-#225 \u00b7 glasses-#21 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#225 \u00b7 glasses-#21 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-tidal-bathymetry",
     "story": "Winter King Tide exposing the deepest South Bay tide pools and pushing surf to the berm.",
     "image": "/assets/almanac-king-tide.webp"
@@ -610,7 +610,7 @@
     "category": "companions",
     "denom": "28",
     "serial": "ALM-WK28-BLUE",
-    "trait": "head-#87 \u00b7 glasses-#5 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#87 \u00b7 glasses-#5 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-elsegundo-watertower-dusk",
     "story": "Honoring Euphilotes battoides allyni \u2014 the native El Segundo blue butterfly and coastal seacliff buckwheat.",
     "image": "/assets/almanac-blue-butterfly.webp"
@@ -624,7 +624,7 @@
     "category": "companions",
     "denom": "52",
     "serial": "ALM-WK52-BIRD",
-    "trait": "head-#74 \u00b7 glasses-#15 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#74 \u00b7 glasses-#15 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-eucalyptus-canyon",
     "story": "Week 52 of the PointCast South Bay Almanac: binoculars, dawn coffee, and citizen ornithology.",
     "image": "/assets/almanac-christmas-bird.webp"
@@ -638,7 +638,7 @@
     "category": "companions",
     "denom": "95",
     "serial": "CMP-OFFICE-01",
-    "trait": "head-#115 \u00b7 glasses-#3 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#115 \u00b7 glasses-#3 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-dawn-roastery-courtyard",
     "story": "A Noun keeps a daybook at the office \u2014 companion note for mhoydich/officenoun & familiar-mcp.",
     "image": "/assets/companion-officenoun.webp"
@@ -652,7 +652,7 @@
     "category": "companions",
     "denom": "34",
     "serial": "CMP-HEARTH-34",
-    "trait": "head-#217 \u00b7 glasses-#13 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#217 \u00b7 glasses-#13 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-vinyl-listening-alcove",
     "story": "34 embeddable pixel-art digital fireplaces + MCP server, brought to you by Good Feels.",
     "image": "/assets/companion-digital-fireplace.webp"
@@ -666,7 +666,7 @@
     "category": "companions",
     "denom": "1710",
     "serial": "CMP-FROG-1710",
-    "trait": "head-#89 \u00b7 glasses-#14 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#89 \u00b7 glasses-#14 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-kelp-forest-cathedral",
     "story": "Playable Tezos/objkt tribute to Froggos #1710 with EVA-01 Sync, clip capture, and Tez402 ribbits.",
     "image": "/assets/companion-froggos-1710.webp"
@@ -680,7 +680,7 @@
     "category": "companions",
     "denom": "45",
     "serial": "CMP-THASHER",
-    "trait": "head-#189 \u00b7 glasses-#12 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#189 \u00b7 glasses-#12 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-coastal-pavilion",
     "story": "Riso Thrasher-parody ladies pickleball zine (thasher.xyz) with Tezos self-rating passport.",
     "image": "/assets/companion-thas-her.webp"
@@ -694,7 +694,7 @@
     "category": "companions",
     "denom": "808",
     "serial": "CMP-DRUM-808",
-    "trait": "head-#250 \u00b7 glasses-#19 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#250 \u00b7 glasses-#19 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-venice-drum-sunset",
     "story": "The fungible Tezos FA2 you earn by drumming (KT1P2F1...hhME) \u2014 a run of taps settles as one mint.",
     "image": "/assets/companion-tez-drum.webp"
@@ -708,7 +708,7 @@
     "category": "companions",
     "denom": "100",
     "serial": "CMP-SUSU-008",
-    "trait": "head-#154 \u00b7 glasses-#11 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#154 \u00b7 glasses-#11 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-sovereign-vault-rotunda",
     "story": "From tez-experiments #08: ROSCA/tanda savings circle + 1-tez wishing fountain on Tezos.",
     "image": "/assets/companion-tez-susu.webp"
@@ -722,7 +722,7 @@
     "category": "future_money",
     "denom": "402",
     "serial": "FUT-BOT-2027",
-    "trait": "head-#177 \u00b7 glasses-#5 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#177 \u00b7 glasses-#5 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-pointcast-shortwave-tower",
     "story": "From pointcast.xyz/bot-money: make one useful thing, let people and their AI assistants find it and pay fairly.",
     "image": "/assets/future-bot-money.webp"
@@ -736,7 +736,7 @@
     "category": "future_money",
     "denom": "402",
     "serial": "FUT-X402-HTTP",
-    "trait": "head-#29 \u00b7 glasses-#2 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#29 \u00b7 glasses-#2 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-deep-space-dish",
     "story": "The 1997 HTTP status code finally awake in 2027: sub-cent API & content settlement without subscriptions.",
     "image": "/assets/future-x402-micropay.webp"
@@ -750,7 +750,7 @@
     "category": "future_money",
     "denom": "1000",
     "serial": "FUT-GPU-2027",
-    "trait": "head-#47 \u00b7 glasses-#17 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#47 \u00b7 glasses-#17 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-deep-space-dish",
     "story": "From tez-reservoir (KT1CRqD...MxTT): a local club pools dues into shared AI API credits & GPU compute.",
     "image": "/assets/future-compute-reservoir.webp"
@@ -764,7 +764,7 @@
     "category": "future_money",
     "denom": "100",
     "serial": "FUT-KWH-2030",
-    "trait": "head-#201 \u00b7 glasses-#20 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#201 \u00b7 glasses-#20 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-first-light",
     "story": "When intelligence and desalination become energy-bound, a crisp kilowatt-hour is the cleanest unit of account.",
     "image": "/assets/future-solar-kwh.webp"
@@ -778,7 +778,7 @@
     "category": "future_money",
     "denom": "10",
     "serial": "FUT-H2O-2032",
-    "trait": "head-#50 \u00b7 glasses-#4 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#50 \u00b7 glasses-#4 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-kelp-forest-cathedral",
     "story": "Fresh water as sacred civic commons \u2014 engraved with coastal fog harvesters and subtidal kelp currents.",
     "image": "/assets/future-fresh-water.webp"
@@ -792,7 +792,7 @@
     "category": "future_money",
     "denom": "60",
     "serial": "FUT-QUIET-60",
-    "trait": "head-#223 \u00b7 glasses-#16 \u00b7 ogilvy-edition \u00b7 MFH",
+    "trait": "head-#223 \u00b7 glasses-#16 \u00b7 ogilvy-edition \u00b7 MH",
     "reverse": "back-redwood-amphitheater",
     "story": "In an economy of infinite synthetic noise, sixty uninterrupted minutes of human presence is the scarcest asset.",
     "image": "/assets/future-quiet-hour.webp"
@@ -806,7 +806,7 @@
     "category": "future_money",
     "denom": "5",
     "serial": "FUT-MCP-TIP5",
-    "trait": "head-#248 \u00b7 glasses-#14 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#248 \u00b7 glasses-#14 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-pointcast-shortwave-tower",
     "story": "A tip jar for helpful AI agents & toolsmiths \u2014 verifiable over OAuth 2.1 MCP and settled on Tezos.",
     "image": "/assets/future-agent-tip.webp"
@@ -820,7 +820,7 @@
     "category": "future_money",
     "denom": "256",
     "serial": "FUT-P256-KEY",
-    "trait": "head-#120 \u00b7 glasses-#3 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#120 \u00b7 glasses-#3 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-sovereign-vault-rotunda",
     "story": "Zero seed phrases to lose: FaceID / WebAuthn passkeys + Kukai DirectAuth paired with physical cotton backup.",
     "image": "/assets/future-passkey-bearer.webp"
@@ -834,7 +834,7 @@
     "category": "future_money",
     "denom": "90245",
     "serial": "FUT-TRUST-ES",
-    "trait": "head-#10 \u00b7 glasses-#6 \u00b7 standard-edition \u00b7 MFH",
+    "trait": "head-#10 \u00b7 glasses-#6 \u00b7 standard-edition \u00b7 MH",
     "reverse": "back-elsegundo-watertower-dusk",
     "story": "Local money that circulates seven times down Main Street before ever leaving zip code 90245.",
     "image": "/assets/future-neighborhood-trust.webp"
@@ -844,13 +844,13 @@
     "token_id": 99,
     "tez_price": 0,
     "cap": 100,
-    "title": "Century Reserve \u00b7 Note #100 / 100 \u00b7 MFH",
+    "title": "Century Reserve \u00b7 Note #100 / 100 \u00b7 MH",
     "category": "ogilvy_80s",
     "denom": "100",
-    "serial": "MFH-CENTURY-100",
-    "trait": "head-#63 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MFH",
+    "serial": "MH-CENTURY-100",
+    "trait": "head-#63 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MH",
     "reverse": "back-twilight-rose-promenade",
-    "story": "The 100th plate of the Nouns Money Century Archive \u2014 signed MFH for Morgan, El Segundo, and the future of human tender.",
+    "story": "The 100th plate of the Nouns Money Century Archive \u2014 signed MH for Morgan, El Segundo, and the future of human tender.",
     "image": "/assets/future-century-100.webp"
   }
 ]

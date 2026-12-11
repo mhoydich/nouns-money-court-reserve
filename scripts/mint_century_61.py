@@ -3,11 +3,11 @@
 Nouns Money — THE CENTURY EXPANSION (#40 -> #100 · 61 New CC0 @nouns/assets Notes!)
 Mints 61 brand-new collectible notes bringing the live archive to EXACTLY 100 OBVERSES:
   - Midnight Queue Music Tributes (Frank Ocean, Jethro Tull, Asia, CPR, Drake, Duran Duran)
-  - 1980s Ogilvy & Mather / DDB x 2027 Editorial Print Campaign Reserve (Signed MFH)
+  - 1980s Ogilvy & Mather / DDB x 2027 Editorial Print Campaign Reserve (Signed MH)
   - PointCast Commons (Porch Note, Long Table, Microgrid, Moonbounce, Ink Relay, etc.)
   - Global Barter & Ancient Specie (Amole Salt, Dilmun Pearl, Grain de Sel, Okaz Verse, etc.)
   - South Bay Almanac & PointCast Companions (OfficeNoun, Digital Fireplace, Froggos #1710, Thas Her, Tez-Drum, Tez-Susu)
-  - The Future of Money 2027-2040 (Bot Money, x402, Compute Reservoir, Solar kWh, Quiet Hour, Century #100 MFH)
+  - The Future of Money 2027-2040 (Bot Money, x402, Compute Reservoir, Solar kWh, Quiet Hour, Century #100 MH)
 
 Writes:
   - 61 retina WebP plates -> assets/<id>.webp
@@ -58,86 +58,86 @@ CENTURY_61 = [
     # --- A. MIDNIGHT QUEUE MUSIC TRIBUTES (6 notes: #40-#45) ---
     ("frank-ocean-skyline", "Skyline To · Blond Summer Haze", "music_queue", "16", "FO-2016-SKYLINE", 201, 22, 20, 57, "back-venice-drum-sunset", "blond_haze", "standard",
      "This is joy, this is summer — Blond (2016) morning beams over Pacific haze. From Mike's midnight queue.",
-     ["SKYLINE TO", "BLOND · 2016", "03:04 · TRACK 08", "IN COMES MORNING", "MFH QUEUE"],
+     ["SKYLINE TO", "BLOND · 2016", "03:04 · TRACK 08", "IN COMES MORNING", "MH QUEUE"],
      ["THIS IS JOY", "THIS IS SUMMER", "CC0 HEAD #201", "PACIFIC HAZE", "SERIES 2027"],
      "HAUNTING US WITH THE BEAMS · NOT LEGAL TENDER. JUST TENDER."),
     ("jethro-tull-bursting", "Too Old to Rock 'n' Roll · Bursting Out", "music_queue", "78", "JT-1978-BURSTING", 4, 15, 25, 100, "back-echo-stage", "ogilvy_ink", "standard",
      "Live theatrical prog-folk energy from Bursting Out (1978) — too old to rock 'n' roll, too young to die.",
-     ["JETHRO TULL", "BURSTING OUT", "LIVE · 1978", "THEATRICAL STAGE", "MFH QUEUE"],
+     ["JETHRO TULL", "BURSTING OUT", "LIVE · 1978", "THEATRICAL STAGE", "MH QUEUE"],
      ["TOO YOUNG", "TO DIE", "CC0 HEAD #004", "ENCORE EDITION", "SERIES 2027"],
      "LIVE FROM THE STAGE · NOT LEGAL TENDER. JUST TENDER."),
     ("asia-roundabout", "Roundabout · Live In The Mountains", "music_queue", "83", "ASIA-1983-ROUND", 131, 5, 2, 66, "back-joshua-tree-starvault", "alpine_prog", "standard",
      "Mountains come out of the sky and they stand there — live prog-rock bassline & alpine engraving.",
-     ["ROUNDABOUT", "ASIA · LIVE", "IN AND AROUND", "THE LAKE", "MFH QUEUE"],
+     ["ROUNDABOUT", "ASIA · LIVE", "IN AND AROUND", "THE LAKE", "MH QUEUE"],
      ["MOUNTAINS", "OUT OF SKY", "CC0 HEAD #131", "PROG RESERVE", "SERIES 2027"],
      "TEN MILES OVER · NOT LEGAL TENDER. JUST TENDER."),
     ("cpr-wooden-ships", "Wooden Ships · Live at Cuesta College", "music_queue", "98", "CPR-1998-SHIPS", 182, 16, 3, 91, "back-uncharted-atoll", "maritime_wood", "standard",
      "Crosby, Pevar & Raymond live at Cuesta College — sailing free and easy on wooden ships across calm water.",
-     ["WOODEN SHIPS", "C · P · R", "CUESTA COLLEGE", "LIVE ARCHIVE", "MFH QUEUE"],
+     ["WOODEN SHIPS", "C · P · R", "CUESTA COLLEGE", "LIVE ARCHIVE", "MH QUEUE"],
      ["FREE & EASY", "SAIL AWAY", "CC0 HEAD #182", "PACIFIC SWELL", "SERIES 2027"],
      "SILVER PEOPLE ON THE SHORELINE · NOT LEGAL TENDER. JUST TENDER."),
     ("drake-laugh-now", "Laugh Now Cry Later · Court Bullion", "music_queue", "20", "DRK-2020-LNCL", 143, 11, 9, 57, "back-sovereign-vault-rotunda", "ovo_bullion", "standard",
      "Sometimes we laugh and sometimes we cry — 24K nocturnal owl bullion for late-night doubles victories.",
-     ["LAUGH NOW", "CRY LATER", "24K BULLION", "NOCTURNE PRESS", "MFH QUEUE"],
+     ["LAUGH NOW", "CRY LATER", "24K BULLION", "NOCTURNE PRESS", "MH QUEUE"],
      ["TAKE THE", "CROWN HOME", "CC0 HEAD #143", "OWL RESERVE", "SERIES 2027"],
      "DISTANCE BETWEEN US · NOT LEGAL TENDER. JUST TENDER."),
     ("duran-duran-come-undone", "Come Undone · 1993 Velvet Nocturne", "music_queue", "93", "DD-1993-UNDONE", 179, 14, 22, 65, "back-vinyl-listening-alcove", "midnight_velvet", "standard",
      "Who do you need, who do you love when you come undone — 1993 silver-indigo velvet soundstage scrip.",
-     ["COME UNDONE", "DURAN DURAN", "1993 · VELVET", "MIDNIGHT HI-FI", "MFH QUEUE"],
+     ["COME UNDONE", "DURAN DURAN", "1993 · VELVET", "MIDNIGHT HI-FI", "MH QUEUE"],
      ["WHO DO YOU", "NEED TONIGHT", "CC0 HEAD #179", "SILVER INK", "SERIES 2027"],
      "MY IMMACULATE DREAM · NOT LEGAL TENDER. JUST TENDER."),
 
-    # --- B. 1980s OGILVY & MATHER / DDB x 2027 PRINT CAMPAIGN SERIES (10 notes: #46-#55 · SIGNED MFH) ---
-    ("ogilvy-think-small", "Think Small. Print 100. · DDB / MFH", "ogilvy_80s", "100", "MFH-DDB-1984-01", 33, 3, 10, 100, "back-first-light", "ogilvy_cream", "ogilvy",
+    # --- B. 1980s OGILVY & MATHER / DDB x 2027 PRINT CAMPAIGN SERIES (10 notes: #46-#55 · SIGNED MH) ---
+    ("ogilvy-think-small", "Think Small. Print 100. · DDB / MH", "ogilvy_80s", "100", "MH-DDB-1984-01", 33, 3, 10, 100, "back-first-light", "ogilvy_cream", "ogilvy",
      "Bill Bernbach's 1960s/80s DDB restraint meets 2027 currency: one crisp cotton note beats a thousand noisy tokens.",
-     ["THINK SMALL.", "PRINT 100.", "DDB SPIRIT", "1984 -> 2027", "SIGNED MFH"],
-     ["LESS HYPE.", "MORE PAPER.", "32LB COTTON", "EL SEGUNDO", "COLOPHON MFH"],
-     "THINK SMALL. PRINT SOMETHING WORTH KEEPING. — MFH"),
-    ("ogilvy-loudest-noise", "At 0-0-2, The Loudest Noise Is Cotton.", "ogilvy_80s", "60", "MFH-OGM-1984-02", 223, 7, 13, 81, "back-sovereign-vault-rotunda", "ogilvy_ink", "ogilvy",
+     ["THINK SMALL.", "PRINT 100.", "DDB SPIRIT", "1984 -> 2027", "SIGNED MH"],
+     ["LESS HYPE.", "MORE PAPER.", "32LB COTTON", "EL SEGUNDO", "COLOPHON MH"],
+     "THINK SMALL. PRINT SOMETHING WORTH KEEPING. — MH"),
+    ("ogilvy-loudest-noise", "At 0-0-2, The Loudest Noise Is Cotton.", "ogilvy_80s", "60", "MH-OGM-1984-02", 223, 7, 13, 81, "back-sovereign-vault-rotunda", "ogilvy_ink", "ogilvy",
      "Inspired by David Ogilvy's Rolls-Royce headline: at 0-0-2, the loudest sound at the net is a freshly cut cotton note.",
-     ["AT 0-0-2,", "THE LOUDEST", "NOISE IS", "CRISP COTTON.", "OGILVY / MFH"],
-     ["QUIET LUXURY", "STEEL PLATE", "156 x 66.3 MM", "NO NOISE.", "SIGNED MFH"],
-     "PRECISION ENGRAVED FOR QUIET GENEROSITY. — MFH"),
-    ("ogilvy-red-noggles", "The Man in the Red Noggles. · MFH", "ogilvy_80s", "51", "MFH-OGM-1984-03", 107, 15, 10, 103, "back-elsegundo-watertower-dusk", "ogilvy_cream", "ogilvy",
+     ["AT 0-0-2,", "THE LOUDEST", "NOISE IS", "CRISP COTTON.", "OGILVY / MH"],
+     ["QUIET LUXURY", "STEEL PLATE", "156 x 66.3 MM", "NO NOISE.", "SIGNED MH"],
+     "PRECISION ENGRAVED FOR QUIET GENEROSITY. — MH"),
+    ("ogilvy-red-noggles", "The Man in the Red Noggles. · MH", "ogilvy_80s", "51", "MH-OGM-1984-03", 107, 15, 10, 103, "back-elsegundo-watertower-dusk", "ogilvy_cream", "ogilvy",
      "A tribute to Ogilvy's Man in the Hathaway Shirt — unmistakable silhouette, zero explanation needed.",
-     ["THE MAN IN", "THE RED", "NOGGLES.", "HATHAWAY HOMAGE", "SIGNED MFH"],
+     ["THE MAN IN", "THE RED", "NOGGLES.", "HATHAWAY HOMAGE", "SIGNED MH"],
      ["STORY APPEAL", "IN ONE MARK", "CC0 NOUN", "MAIN ST. 90245", "EST. 2026"],
-     "EVERY GOOD NOTE HAS A STORY BEFORE YOU SPEAK. — MFH"),
-    ("ogilvy-enjoy-money", "Enjoy. Money · Hoydich Enterprises", "ogilvy_80s", "27", "MFH-ENJOY-2027", 192, 15, 9, 100, "back-coastal-pavilion", "ogilvy_cream", "ogilvy",
+     "EVERY GOOD NOTE HAS A STORY BEFORE YOU SPEAK. — MH"),
+    ("ogilvy-enjoy-money", "Enjoy. Money · Hoydich Enterprises", "ogilvy_80s", "27", "MH-ENJOY-2027", 192, 15, 9, 100, "back-coastal-pavilion", "ogilvy_cream", "ogilvy",
      "Paper notes you scan to claim on Tezos, a public Ledger, and agent wallets that pay and earn Bot Notes.",
      ["ENJOY.", "MONEY", "HOYDICH", "ENTERPRISES", "POINTCAST.XYZ"],
-     ["PAPER TO", "TEZOS FA2", "PUBLIC LEDGER", "BOT NOTES", "SIGNED MFH"],
-     "ENJOY. MONEY — PAPER FIRST, LEDGER SECOND. — MFH"),
-    ("ogilvy-named-tender", "A Note Is Finished When You Name Who It's For.", "ogilvy_80s", "20", "MFH-OGM-1984-05", 149, 16, 11, 100, "back-twilight-rose-promenade", "ogilvy_cream", "ogilvy",
+     ["PAPER TO", "TEZOS FA2", "PUBLIC LEDGER", "BOT NOTES", "SIGNED MH"],
+     "ENJOY. MONEY — PAPER FIRST, LEDGER SECOND. — MH"),
+    ("ogilvy-named-tender", "A Note Is Finished When You Name Who It's For.", "ogilvy_80s", "20", "MH-OGM-1984-05", 149, 16, 11, 100, "back-twilight-rose-promenade", "ogilvy_cream", "ogilvy",
      "The core manifesto of Nouns Money: money becomes human the moment a pen writes a person's name on it.",
-     ["FINISHED", "WHEN NAMED.", "FOR: ________", "PEN ON RAG", "SIGNED MFH"],
+     ["FINISHED", "WHEN NAMED.", "FOR: ________", "PEN ON RAG", "SIGNED MH"],
      ["NOT LEGAL", "TENDER.", "JUST TENDER.", "PASS IT ON", "SERIES 2027"],
-     "A NOTE IS FINISHED WHEN SOMEONE NAMES WHO IT'S FOR. — MFH"),
-    ("ogilvy-main-st-machine", "A Machine That Dispenses Kindness.", "ogilvy_80s", "24", "MFH-OGM-1984-06", 240, 15, 13, 100, "back-elsegundo-watertower-dusk", "ogilvy_ink", "ogilvy",
+     "A NOTE IS FINISHED WHEN SOMEONE NAMES WHO IT'S FOR. — MH"),
+    ("ogilvy-main-st-machine", "A Machine That Dispenses Kindness.", "ogilvy_80s", "24", "MH-OGM-1984-06", 240, 15, 13, 100, "back-elsegundo-watertower-dusk", "ogilvy_ink", "ogilvy",
      "A brushed-steel Main Street ATM that never charges an overdraft fee — only crisp dedicated art notes and thermal receipts.",
-     ["MAIN STREET", "KINDNESS ATM", "PULOON LCDM", "80MM RECEIPT", "SIGNED MFH"],
+     ["MAIN STREET", "KINDNESS ATM", "PULOON LCDM", "80MM RECEIPT", "SIGNED MH"],
      ["ZERO FEES.", "100% COTTON.", "TAP OR FREE", "EL SEGUNDO", "SERIES 2027"],
-     "WHAT IF THE ATM GAVE YOU SOMETHING WORTH FRAMING? — MFH"),
-    ("ogilvy-chivas-pour", "Why Pour Ordinary When You Own the Table?", "ogilvy_80s", "12", "MFH-DDB-1984-07", 241, 11, 6, 100, "back-mosaic-hop-conservatory", "ogilvy_ink", "ogilvy",
+     "WHAT IF THE ATM GAVE YOU SOMETHING WORTH FRAMING? — MH"),
+    ("ogilvy-chivas-pour", "Why Pour Ordinary When You Own the Table?", "ogilvy_80s", "12", "MH-DDB-1984-07", 241, 11, 6, 100, "back-mosaic-hop-conservatory", "ogilvy_ink", "ogilvy",
      "1980s DDB Chivas Regal hospitality copy reimagined for local post-match tables, breweries, and neighborhood rounds.",
-     ["WHY POUR", "ORDINARY?", "TABLE TENDER", "1984 PRINT", "SIGNED MFH"],
+     ["WHY POUR", "ORDINARY?", "TABLE TENDER", "1984 PRINT", "SIGNED MH"],
      ["FIRST ROUND", "ON THE NOTE", "LOCAL CRAFT", "SOUTH BAY", "SERIES 2027"],
-     "HOSPITALITY IS THE OLDEST CURRENCY ON EARTH. — MFH"),
-    ("ogilvy-future-brief", "The Future of Money Fits in a Shirt Pocket.", "ogilvy_80s", "2027", "MFH-OGM-2027-08", 220, 3, 12, 100, "back-pointcast-shortwave-tower", "ogilvy_cream", "ogilvy",
+     "HOSPITALITY IS THE OLDEST CURRENCY ON EARTH. — MH"),
+    ("ogilvy-future-brief", "The Future of Money Fits in a Shirt Pocket.", "ogilvy_80s", "2027", "MH-OGM-2027-08", 220, 3, 12, 100, "back-pointcast-shortwave-tower", "ogilvy_cream", "ogilvy",
      "2027 sophistication: cryptographic provenance, AI agent discoverability, and a folded cotton note in your front pocket.",
-     ["FITS IN A", "SHIRT POCKET.", "2027 SPEC", "CRYPTO + RAG", "SIGNED MFH"],
+     ["FITS IN A", "SHIRT POCKET.", "2027 SPEC", "CRYPTO + RAG", "SIGNED MH"],
      ["AI AGENTS", "MEET COTTON", "TEZOS + MCP", "POINTCAST", "SERIES 2027"],
-     "THE FUTURE OF MONEY IS BOTH DIGITAL AND TANGIBLE. — MFH"),
-    ("ogilvy-small-paper", "Small Paper. Big Ideas. · UES Currency Lab", "ogilvy_80s", "10", "MFH-UES-2027-09", 68, 5, 10, 102, "back-dawn-roastery-courtyard", "ogilvy_cream", "ogilvy",
+     "THE FUTURE OF MONEY IS BOTH DIGITAL AND TANGIBLE. — MH"),
+    ("ogilvy-small-paper", "Small Paper. Big Ideas. · UES Currency Lab", "ogilvy_80s", "10", "MH-UES-2027-09", 68, 5, 10, 102, "back-dawn-roastery-courtyard", "ogilvy_cream", "ogilvy",
      "Direct from PointCast's University of El Segundo Currency Lab: four hands-on exercises in meaning and print.",
-     ["SMALL PAPER.", "BIG IDEAS.", "U · E · S", "CURRENCY LAB", "SIGNED MFH"],
+     ["SMALL PAPER.", "BIG IDEAS.", "U · E · S", "CURRENCY LAB", "SIGNED MH"],
      ["MEANING +", "GRAPHIC ART", "SERIAL PROOF", "EL SEGUNDO", "SERIES 2027"],
-     "UNIVERSITY OF EL SEGUNDO · CURRENCY LAB. — MFH"),
-    ("ogilvy-mfh-signature", "MFH · Studio Proof 1984 → 2027", "ogilvy_80s", "1984", "MFH-STUDIO-2027", 171, 15, 13, 81, "back-marine-sanctuary", "ogilvy_ink", "ogilvy",
+     "UNIVERSITY OF EL SEGUNDO · CURRENCY LAB. — MH"),
+    ("ogilvy-mfh-signature", "MH · Studio Proof 1984 → 2027", "ogilvy_80s", "1984", "MH-STUDIO-2027", 171, 15, 13, 81, "back-marine-sanctuary", "ogilvy_ink", "ogilvy",
      "The director's colophon note: 1980s editorial advertising discipline fused with 2027 agentic publishing.",
      ["M · F · H", "DIRECTOR PROOF", "1984 -> 2027", "OGILVY / DDB", "EL SEGUNDO"],
      ["CENTURY RUN", "100 EDITIONS", "CC0 PUBLIC", "POINTCAST", "NO. 055/100"],
-     "MAKE IT WORTH READING. MAKE IT WORTH KEEPING. — MFH"),
+     "MAKE IT WORTH READING. MAKE IT WORTH KEEPING. — MH"),
 
     # --- C. POINTCAST COMMONS & NEIGHBORHOOD EXCHANGE (14 notes: #56-#69) ---
     ("commons-porch-note", "Porch Note · Neighborhood Favor Scrip", "commons", "1", "CMN-PORCH-001", 107, 6, 14, 57, "back-first-light", "commons_sage", "standard",
@@ -348,9 +348,9 @@ CENTURY_61 = [
      "CLEAN WATER OUTLASTS EVERY EMPIRE. · NOT LEGAL TENDER. JUST TENDER."),
     ("future-quiet-hour", "One Quiet Hour · Uninterrupted Attention", "future_money", "60", "FUT-QUIET-60", 223, 16, 8, 57, "back-redwood-amphitheater", "ogilvy_cream", "ogilvy",
      "In an economy of infinite synthetic noise, sixty uninterrupted minutes of human presence is the scarcest asset.",
-     ["ONE QUIET", "HOUR · 60M", "NO SCREENS.", "NO ALERTS.", "SIGNED MFH"],
+     ["ONE QUIET", "HOUR · 60M", "NO SCREENS.", "NO ALERTS.", "SIGNED MH"],
      ["THE SCARCEST", "CURRENCY OF", "2027 IS", "ATTENTION.", "REDWOODS"],
-     "SIXTY MINUTES OF UNDIVIDED PRESENCE. — MFH"),
+     "SIXTY MINUTES OF UNDIVIDED PRESENCE. — MH"),
     ("future-agent-tip", "Agent Tip · Verified MCP Helper Voucher", "future_money", "5", "FUT-MCP-TIP5", 248, 14, 22, 29, "back-pointcast-shortwave-tower", "future_cobalt", "standard",
      "A tip jar for helpful AI agents & toolsmiths — verifiable over OAuth 2.1 MCP and settled on Tezos.",
      ["AGENT TIP", "MCP HELPER", "OAUTH 2.1", "CLAUDE / GPT", "VERIFIED"],
@@ -366,11 +366,11 @@ CENTURY_61 = [
      ["LOCAL TRUST", "ZIP 90245", "7X VELOCITY", "MAIN STREET", "EL SEGUNDO"],
      ["STAYS IN", "TOWN LONGER", "SMALL SHOPS", "COURTS & PUB", "SERIES 2027"],
      "MONEY THAT KNOWS YOUR NEIGHBOR'S NAME. · NOT LEGAL TENDER. JUST TENDER."),
-    ("future-century-100", "Century Reserve · Note #100 / 100 · MFH", "ogilvy_80s", "100", "MFH-CENTURY-100", 63, 15, 9, 100, "back-twilight-rose-promenade", "ogilvy_ink", "ogilvy",
-     "The 100th plate of the Nouns Money Century Archive — signed MFH for Morgan, El Segundo, and the future of human tender.",
-     ["NOTE #100", "OF 100.", "THE CENTURY", "RESERVE.", "SIGNED MFH"],
+    ("future-century-100", "Century Reserve · Note #100 / 100 · MH", "ogilvy_80s", "100", "MH-CENTURY-100", 63, 15, 9, 100, "back-twilight-rose-promenade", "ogilvy_ink", "ogilvy",
+     "The 100th plate of the Nouns Money Century Archive — signed MH for Morgan, El Segundo, and the future of human tender.",
+     ["NOTE #100", "OF 100.", "THE CENTURY", "RESERVE.", "SIGNED MH"],
      ["FOR MORGAN,", "THE COURTS,", "MAIN STREET,", "AND 2027.", "CC0 PUBLIC"],
-     "ONE HUNDRED NOTES. NOT LEGAL TENDER. JUST TENDER. — MFH"),
+     "ONE HUNDRED NOTES. NOT LEGAL TENDER. JUST TENDER. — MH"),
 ]
 
 assert len(CENTURY_61) == 61, f"Expected 61 notes, got {len(CENTURY_61)}"
@@ -393,7 +393,7 @@ def render_century_note(row, idx_offset):
     if mode == "ogilvy":
         # 1980s Ogilvy & Mather / DDB Editorial Currency Aesthetic:
         # Ultra-clean Madison Avenue double-hairline editorial grid, restrained subtle micro-guilloche,
-        # generous breathing room, Caslon-style bold serif headline with period, and MFH colophon!
+        # generous breathing room, Caslon-style bold serif headline with period, and MH colophon!
         d.rectangle([34, 34, W - 34, H - 34], outline=hex_rgba(ink_h, 255), width=6)
         d.rectangle([48, 48, W - 48, H - 48], outline=hex_rgba(acc_h, 230), width=2)
         # Subtle editorial vertical column rules (3-column 1984 New Yorker / WSJ print grid!)
@@ -457,7 +457,7 @@ def render_century_note(row, idx_offset):
         f_fb = fnt(FONT_MONO, 17)
         for k in range(6):
             cy_f = 125 + k * 155
-            lbl = "MFH" if k % 2 == 0 else f"#{idx_offset:03d}"
+            lbl = "MH" if k % 2 == 0 else f"#{idx_offset:03d}"
             bb = sd.textbbox((0, 0), lbl, font=f_fb)
             tw = bb[2] - bb[0]
             sd.rounded_rectangle([strip_w // 2 - tw // 2 - 8, cy_f - 15, strip_w // 2 + tw // 2 + 8, cy_f + 15], radius=6, fill=(15, 23, 42, 226))
@@ -495,7 +495,7 @@ def render_century_note(row, idx_offset):
     for i_r, ln in enumerate(r_lines[:5]):
         d2.text((rx0 + 22, 392 + i_r * 45), ln, font=f_h if i_r < 2 else f_m, fill=hex_rgba(acc_h if i_r == 1 else plaque_fg, 255))
 
-    # Dual Matching Serials + MFH Century Stamp
+    # Dual Matching Serials + MH Century Stamp
     f_ser = fnt(FONT_MONO, 25)
     d2.rounded_rectangle([235, 168, 565, 214], radius=8, fill=hex_rgba(plaque_bg, 236), outline=hex_rgba(acc_h, 220), width=2)
     d2.text((252, 177), serial, font=f_ser, fill=hex_rgba(acc_h, 255))
@@ -523,7 +523,7 @@ def render_century_note(row, idx_offset):
         "category": cat,
         "denom": denom,
         "serial": serial,
-        "trait": f"head-#{h_idx} · glasses-#{g_idx} · {mode}-edition · MFH",
+        "trait": f"head-#{h_idx} · glasses-#{g_idx} · {mode}-edition · MH",
         "reverse": rev_id,
         "story": story,
         "image": f"/assets/{nid}.webp",

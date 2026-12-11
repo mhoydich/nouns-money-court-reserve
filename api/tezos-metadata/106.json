@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 Treasury Note \u00b7 $100 One Hundred Nouns",
+  "description": "Flagship $100 banknote with iconic blue security ribbon, steel-engraved horizontal intaglio portrait oval, and 12-ES seal.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-100-benji-intaglio.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-100-benji-intaglio.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-100-benji-intaglio.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "treasury_currency"
+    },
+    {
+      "name": "Denomination",
+      "value": "100"
+    },
+    {
+      "name": "Serial",
+      "value": "ES 001072027 F"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+    },
+    {
+      "name": "Location",
+      "value": "5.5 SQUARE MILES \u00b7 EL SEGUNDO, CALIFORNIA"
+    }
+  ]
+}

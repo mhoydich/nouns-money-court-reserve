@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 The Coffee Bar \u00b7 520 Center St",
+  "description": "Independent farm-to-cup neighborhood coffee house on Center Street \u2014 crisp sage scrip for flat whites, warm caneles, and Coffee 101 mornings.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-the-coffee-bar.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-the-coffee-bar.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-the-coffee-bar.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "el_segundo_biz"
+    },
+    {
+      "name": "Denomination",
+      "value": "5"
+    },
+    {
+      "name": "Serial",
+      "value": "ESB-520-CENTER-03"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+    },
+    {
+      "name": "Location",
+      "value": "520 CENTER STREET \u00b7 EL SEGUNDO, CA 90245"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 Five Point Five Brewing \u00b7 137 Nevada St",
+  "description": "Named for El Segundo's exact 5.5 square miles \u2014 a 5.5-denomination local note for Food Truck Fridays, trivia nights, and patio pours.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-five-point-five.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-five-point-five.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-five-point-five.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "el_segundo_biz"
+    },
+    {
+      "name": "Denomination",
+      "value": "5.5"
+    },
+    {
+      "name": "Serial",
+      "value": "ESB-137-NEVADA-05"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+    },
+    {
+      "name": "Location",
+      "value": "137 NEVADA STREET \u00b7 EL SEGUNDO, CA 90245"
+    }
+  ]
+}

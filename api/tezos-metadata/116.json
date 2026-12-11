@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 Neighborhood Patronage Share \u00b7 Class A",
+  "description": "Classic ABNCo orange-border stock certificate reimagined for 2027: customers buy a framable $100 art share that pays quarterly coffee, pint, and print dividends instead of loyalty points.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-neighborhood-patron.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/equity-neighborhood-patron.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-neighborhood-patron.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "Art Stock Certificate"
+    },
+    {
+      "name": "Shares",
+      "value": "ONE (1)"
+    },
+    {
+      "name": "Certificate No.",
+      "value": "ES-EQ-2027-001"
+    },
+    {
+      "name": "Company",
+      "value": "MAIN STREET PATRONAGE SYNDICATE"
+    },
+    {
+      "name": "Registrar",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

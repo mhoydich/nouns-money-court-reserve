@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 The Hoydich Press Founders' Certificate \u00b7 MH",
+  "description": "Deep-burgundy Founders' Certificate signed MH \u2014 the keystone art stock certificate tying together physical currency, local El Segundo commerce, and Tezos FA2.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-hoydich-founders.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/equity-hoydich-founders.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-hoydich-founders.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "Art Stock Certificate"
+    },
+    {
+      "name": "Shares",
+      "value": "ONE (1)"
+    },
+    {
+      "name": "Certificate No.",
+      "value": "ES-EQ-2027-100"
+    },
+    {
+      "name": "Company",
+      "value": "THE HOYDICH PRESS \u00b7 EL SEGUNDO"
+    },
+    {
+      "name": "Registrar",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

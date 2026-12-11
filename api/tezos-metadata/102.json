@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 Treasury Note \u00b7 $5 Five Nouns",
+  "description": "Copper-umber five-noun banknote printed on warm kraft cotton with woven guilloche corners and Smoky Hollow district mark.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-5-five-nouns.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-5-five-nouns.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-5-five-nouns.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "treasury_currency"
+    },
+    {
+      "name": "Denomination",
+      "value": "5"
+    },
+    {
+      "name": "Serial",
+      "value": "ES 001032027 C"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+    },
+    {
+      "name": "Location",
+      "value": "SIERRA ST & GRAND AVE \u00b7 EL SEGUNDO, CA 90245"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money \u00b7 Art-Backed Treasury Certificate \u00b7 Steel Plate",
+  "description": "Cobalt-blue ABNCo share sheet pairing physical museum-grade printmaking with cryptographic Tezos FA2 authenticity \u2014 the art stock certificate of tomorrow.",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-art-backed-treasury.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/equity-art-backed-treasury.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-art-backed-treasury.webp",
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "Art Stock Certificate"
+    },
+    {
+      "name": "Shares",
+      "value": "TEN (10)"
+    },
+    {
+      "name": "Certificate No.",
+      "value": "ES-EQ-2027-002"
+    },
+    {
+      "name": "Company",
+      "value": "THE NOUNS MONEY ENGRAVING PRESS"
+    },
+    {
+      "name": "Registrar",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}
