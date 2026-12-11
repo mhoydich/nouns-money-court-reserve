@@ -1,31 +1,82 @@
 {
   "name": "Nouns Money \u00b7 Sugar Monkey & Boardroom \u00b7 Smoky Hollow",
-  "description": "Community brewery & taproom scrip celebrating Smoky Hollow's playful social-club energy at Sugar Monkey & Boardroom.",
   "symbol": "NMONEY",
   "decimals": 0,
-  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-sugar-monkey-boardroom.webp",
-  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-sugar-monkey-boardroom.jpg",
-  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-sugar-monkey-boardroom.webp",
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Community brewery & taproom scrip celebrating Smoky Hollow's playful social-club energy at Sugar Monkey & Boardroom. \u2014 Paired Noggles-free sanctuary back: The Midnight Soundstage \u00b7 Encore (NM-2027-STAGE-081). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/es-sugar-monkey-boardroom",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-sugar-monkey-boardroom.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-sugar-monkey-boardroom.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-echo-stage.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-sugar-monkey-boardroom.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-echo-stage.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-sugar-monkey-boardroom.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
   "attributes": [
     {
       "name": "Category",
       "value": "el_segundo_biz"
     },
     {
-      "name": "Denomination",
+      "name": "Art Units",
       "value": "10"
     },
     {
-      "name": "Serial",
+      "name": "Serial Prefix",
       "value": "ESB-339-IND-06"
     },
     {
-      "name": "Issuer",
-      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+      "name": "CC0 Noun Traits",
+      "value": "head-#156 \u00b7 glasses-#16 \u00b7 guilloche-currency \u00b7 MH"
     },
     {
-      "name": "Location",
-      "value": "339 INDIANA ST & SMOKY HOLLOW \u00b7 EL SEGUNDO, CA"
+      "name": "Sanctuary Reverse",
+      "value": "The Midnight Soundstage \u00b7 Encore"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-STAGE-081"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
     }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "el_segundo_biz"
   ]
 }

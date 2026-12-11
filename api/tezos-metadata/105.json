@@ -1,31 +1,82 @@
 {
   "name": "Nouns Money \u00b7 Treasury Note \u00b7 $50 Fifty Nouns",
-  "description": "Crimson-plum fifty-noun reserve bill with multi-phase corner spirographs and dusk-rose cotton-rag paper.",
   "symbol": "NMONEY",
   "decimals": 0,
-  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-50-sunset-crimson.webp",
-  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-50-sunset-crimson.jpg",
-  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-50-sunset-crimson.webp",
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Crimson-plum fifty-noun reserve bill with multi-phase corner spirographs and dusk-rose cotton-rag paper. \u2014 Paired Noggles-free sanctuary back: Low-Tide Mirror Sand & Rhythm Circle (NM-2027-DRUM-310). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/treasury-50-sunset-crimson",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-50-sunset-crimson.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-50-sunset-crimson.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-venice-drum-sunset.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-50-sunset-crimson.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-venice-drum-sunset.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-50-sunset-crimson.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
   "attributes": [
     {
       "name": "Category",
       "value": "treasury_currency"
     },
     {
-      "name": "Denomination",
+      "name": "Art Units",
       "value": "50"
     },
     {
-      "name": "Serial",
+      "name": "Serial Prefix",
       "value": "ES 001062027 E"
     },
     {
-      "name": "Issuer",
-      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+      "name": "CC0 Noun Traits",
+      "value": "head-#179 \u00b7 glasses-#5 \u00b7 guilloche-currency \u00b7 MH"
     },
     {
-      "name": "Location",
-      "value": "MAIN STREET & IMPERIAL \u00b7 EL SEGUNDO, CA"
+      "name": "Sanctuary Reverse",
+      "value": "Low-Tide Mirror Sand & Rhythm Circle"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-DRUM-310"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
     }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "treasury_currency"
   ]
 }

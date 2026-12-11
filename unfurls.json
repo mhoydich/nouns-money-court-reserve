@@ -1,6 +1,6 @@
 {
   "schema": "pointcast.unfurl-shrines/v2",
-  "count": 126,
+  "count": 176,
   "shrines": [
     {
       "slug": "nouns-money-court-reserve",
@@ -1256,6 +1256,506 @@
       "image": "/assets/og/equity-hoydich-founders.jpg",
       "serial": "ES-EQ-2027-100",
       "reverse": "back-twenty-year-promenade",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-old-town-music-hall",
+      "path": "/n/es50-old-town-music-hall",
+      "title": "Old Town Music Hall \u00b7 140 RICHMOND ST \u2014 Nouns Money",
+      "description": "El Segundo's 1921 movie palace & 1925 pipe organ \u2014 4.9-star non-profit treasure on Richmond Street.",
+      "image": "/assets/og/es50-old-town-music-hall.jpg",
+      "serial": "ES50-01-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-richmond-bar-grill",
+      "path": "/n/es50-richmond-bar-grill",
+      "title": "Richmond Bar & Grill \u00b7 145 RICHMOND ST \u2014 Nouns Money",
+      "description": "Serving Richmond Street since 1976 with handmade chuck burgers, cold craft pints, and the back-back beer garden.",
+      "image": "/assets/og/es50-richmond-bar-grill.jpg",
+      "serial": "ES50-02-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-purple-orchid-tiki",
+      "path": "/n/es50-purple-orchid-tiki",
+      "title": "Purple Orchid Tiki Lounge \u00b7 221 RICHMOND ST \u2014 Nouns Money",
+      "description": "Dimly lit bamboo-and-rum refuge on Richmond Street \u2014 coveted late-night vault edition.",
+      "image": "/assets/og/es50-purple-orchid-tiki.jpg",
+      "serial": "ES50-03-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-old-town-patio",
+      "path": "/n/es50-old-town-patio",
+      "title": "Old Town Patio \u00b7 115 RICHMOND ST \u2014 Nouns Money",
+      "description": "Sunny backyard patio at 115 Richmond serving slow-smoked BBQ, cold drinks, and neighborhood live sets.",
+      "image": "/assets/og/es50-old-town-patio.jpg",
+      "serial": "ES50-04-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-uncle-steveys-bagels",
+      "path": "/n/es50-uncle-steveys-bagels",
+      "title": "Uncle Stevey'S Bagels \u00b7 213 RICHMOND ST \u2014 Nouns Money",
+      "description": "Warm toasted bagels and morning fuel right in the heart of Old Town Richmond Street.",
+      "image": "/assets/og/es50-uncle-steveys-bagels.jpg",
+      "serial": "ES50-05-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-traditional-barber",
+      "path": "/n/es50-traditional-barber",
+      "title": "The Traditional Barber \u00b7 117 RICHMOND ST \u2014 Nouns Money",
+      "description": "Old-school craftsmanship and sharp fades steps from Grand and Richmond.",
+      "image": "/assets/og/es50-traditional-barber.jpg",
+      "serial": "ES50-06-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-studio-antiques-records",
+      "path": "/n/es50-studio-antiques-records",
+      "title": "Studio Antiques & Records \u00b7 337 RICHMOND ST \u2014 Nouns Money",
+      "description": "Legendary Richmond Street wonderland of first-pressing vinyl records, hi-fi decks, and curiosities.",
+      "image": "/assets/og/es50-studio-antiques-records.jpg",
+      "serial": "ES50-07-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-deluca-trattoria",
+      "path": "/n/es50-deluca-trattoria",
+      "title": "Deluca Trattoria \u00b7 225 RICHMOND ST \u2014 Nouns Money",
+      "description": "Intimate neighborhood trattoria pouring Tuscan reds and classic house pastas.",
+      "image": "/assets/og/es50-deluca-trattoria.jpg",
+      "serial": "ES50-08-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-blue-butterfly-coffee",
+      "path": "/n/es50-blue-butterfly-coffee",
+      "title": "Blue Butterfly Coffee Co. \u00b7 351 MAIN ST \u2014 Nouns Money",
+      "description": "El Segundo's living room on Main Street \u2014 espresso, community tables, and 1,100+ local reviews.",
+      "image": "/assets/og/es50-blue-butterfly-coffee.jpg",
+      "serial": "ES50-09-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-el-segundo-brewing",
+      "path": "/n/es50-el-segundo-brewing",
+      "title": "El Segundo Brewing Co. \u00b7 140 MAIN ST \u2014 Nouns Money",
+      "description": "Award-winning craft hop pioneer at 140 Main Street pouring fresh pints and crowlers to go.",
+      "image": "/assets/og/es50-el-segundo-brewing.jpg",
+      "serial": "ES50-10-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-rock-and-brews-og",
+      "path": "/n/es50-rock-and-brews-og",
+      "title": "Rock & Brews (Original #1) \u00b7 143 MAIN ST \u2014 Nouns Money",
+      "description": "The very first Rock & Brews ever opened \u2014 dog-friendly patio, scratch kitchen, and concert energy.",
+      "image": "/assets/og/es50-rock-and-brews-og.jpg",
+      "serial": "ES50-11-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-tavern-on-main",
+      "path": "/n/es50-tavern-on-main",
+      "title": "Tavern On Main \u00b7 123 MAIN ST \u2014 Nouns Money",
+      "description": "Neighborhood tavern anchor at the foot of Main Street for late nights, wings, and game days.",
+      "image": "/assets/og/es50-tavern-on-main.jpg",
+      "serial": "ES50-12-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-little-gourmet-pizza",
+      "path": "/n/es50-little-gourmet-pizza",
+      "title": "Little Gourmet \u00b7 117 MAIN ST \u2014 Nouns Money",
+      "description": "Unpretentious, crisp-crust Main Street pizzeria loved by El Segundo locals.",
+      "image": "/assets/og/es50-little-gourmet-pizza.jpg",
+      "serial": "ES50-13-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-i-love-teriyaki",
+      "path": "/n/es50-i-love-teriyaki",
+      "title": "I Love Teriyaki \u00b7 130 MAIN ST \u2014 Nouns Money",
+      "description": "Fast, smoky, reliable Main Street lunch institution.",
+      "image": "/assets/og/es50-i-love-teriyaki.jpg",
+      "serial": "ES50-14-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-brewport-tap-house",
+      "path": "/n/es50-brewport-tap-house",
+      "title": "Brewport Tap House \u00b7 204 MAIN ST \u2014 Nouns Money",
+      "description": "Modern Main Street craft beer hall with 800+ reviews, rotating taps, and lively game nights.",
+      "image": "/assets/og/es50-brewport-tap-house.jpg",
+      "serial": "ES50-15-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-esmoa-art-lab",
+      "path": "/n/es50-esmoa-art-lab",
+      "title": "Esmoa \u00b7 Museum Of Art \u00b7 208 MAIN ST \u2014 Nouns Money",
+      "description": "El Segundo's fearless contemporary art lab sparking creativity right in the center of Main Street.",
+      "image": "/assets/og/es50-esmoa-art-lab.jpg",
+      "serial": "ES50-16-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-el-tarasco-main",
+      "path": "/n/es50-el-tarasco-main",
+      "title": "El Tarasco Mexican Food \u00b7 210 MAIN ST \u2014 Nouns Money",
+      "description": "Classic coastal Mexican counter serving hearty burritos and breakfast plates on Main.",
+      "image": "/assets/og/es50-el-tarasco-main.jpg",
+      "serial": "ES50-17-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-sausal-nuevo-rancho",
+      "path": "/n/es50-sausal-nuevo-rancho",
+      "title": "Sausal \u00b7 Nuevo Rancho \u00b7 219 MAIN ST \u2014 Nouns Money",
+      "description": "Acclaimed Main Street dining room with live-fire hearth cooking and 1,190+ rave reviews.",
+      "image": "/assets/og/es50-sausal-nuevo-rancho.jpg",
+      "serial": "ES50-18-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-gingers-divine-ice-cream",
+      "path": "/n/es50-gingers-divine-ice-cream",
+      "title": "Ginger'S Divine Ice Creams \u00b7 225 MAIN ST \u2014 Nouns Money",
+      "description": "Sweet after-dinner staple scooping inventive small-batch flavors and warm waffle cones.",
+      "image": "/assets/og/es50-gingers-divine-ice-cream.jpg",
+      "serial": "ES50-19-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-japonica-sushi",
+      "path": "/n/es50-japonica-sushi",
+      "title": "Japonica El Segundo \u00b7 229 MAIN ST \u2014 Nouns Money",
+      "description": "4.7-star rustic sushi house with 1,000+ reviews and standout signature rolls.",
+      "image": "/assets/og/es50-japonica-sushi.jpg",
+      "serial": "ES50-20-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-jame-enoteca",
+      "path": "/n/es50-jame-enoteca",
+      "title": "Jame Enoteca \u00b7 241 MAIN ST \u2014 Nouns Money",
+      "description": "Pint-sized culinary powerhouse turning out cacio e pepe, rigatoni, and natural wines.",
+      "image": "/assets/og/es50-jame-enoteca.jpg",
+      "serial": "ES50-21-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-toast-and-thai",
+      "path": "/n/es50-toast-and-thai",
+      "title": "Toast & Thai \u00b7 243 MAIN ST \u2014 Nouns Money",
+      "description": "Beloved Main Street dual-threat serving morning lattes alongside rich Panang curry and Pad Thai.",
+      "image": "/assets/og/es50-toast-and-thai.jpg",
+      "serial": "ES50-22-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-blue-diamond-jeweler",
+      "path": "/n/es50-blue-diamond-jeweler",
+      "title": "Blue Diamond Jeweler \u00b7 245 MAIN ST \u2014 Nouns Money",
+      "description": "Independent Main Street jeweler crafting timeless milestones for El Segundo families.",
+      "image": "/assets/og/es50-blue-diamond-jeweler.jpg",
+      "serial": "ES50-23-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-yls-bakery-cafe",
+      "path": "/n/es50-yls-bakery-cafe",
+      "title": "Your Landing Stop Bakery \u00b7 247 MAIN ST \u2014 Nouns Money",
+      "description": "Opens at 5 AM sharp for dawn-patrol bakers, pilots, and pickleball players.",
+      "image": "/assets/og/es50-yls-bakery-cafe.jpg",
+      "serial": "ES50-24-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-chicken-dijon",
+      "path": "/n/es50-chicken-dijon",
+      "title": "Chicken Dijon \u00b7 251 MAIN ST \u2014 Nouns Money",
+      "description": "South Bay Mediterranean favorite keeping Main Street fed with warm pita and grilled plates.",
+      "image": "/assets/og/es50-chicken-dijon.jpg",
+      "serial": "ES50-25-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-ezpz-pizza-softserve",
+      "path": "/n/es50-ezpz-pizza-softserve",
+      "title": "Ezpz Pizza & Soft-Serve \u00b7 321 MAIN ST \u2014 Nouns Money",
+      "description": "High-craft neighborhood newcomer pairing charred sourdough pies with dreamy soft-serve.",
+      "image": "/assets/og/es50-ezpz-pizza-softserve.jpg",
+      "serial": "ES50-26-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-original-rinaldis-deli",
+      "path": "/n/es50-original-rinaldis-deli",
+      "title": "The Original Rinaldi'S \u00b7 323 MAIN ST \u2014 Nouns Money",
+      "description": "4.7-star El Segundo deli legend \u2014 meatball subs, cold cuts, and 600+ loyal regulars.",
+      "image": "/assets/og/es50-original-rinaldis-deli.jpg",
+      "serial": "ES50-27-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-southwest-bread",
+      "path": "/n/es50-southwest-bread",
+      "title": "Southwest Bread \u00b7 357 MAIN ST \u2014 Nouns Money",
+      "description": "Neighborhood bread baker filling the 300-block of Main Street with warm crust aromas.",
+      "image": "/assets/og/es50-southwest-bread.jpg",
+      "serial": "ES50-28-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-industrial-lock-security",
+      "path": "/n/es50-industrial-lock-security",
+      "title": "Industrial Lock & Security \u00b7 401 MAIN ST \u2014 Nouns Money",
+      "description": "Old-school Main Street institution cutting keys, guarding vaults, and selling Movie in the Park tickets.",
+      "image": "/assets/og/es50-industrial-lock-security.jpg",
+      "serial": "ES50-29-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-kagura-tonkatsu",
+      "path": "/n/es50-kagura-tonkatsu",
+      "title": "Kagura El Segundo \u00b7 403 MAIN ST \u2014 Nouns Money",
+      "description": "Masterful panko-crusted Japanese katsu and shredded cabbage right on Main Street.",
+      "image": "/assets/og/es50-kagura-tonkatsu.jpg",
+      "serial": "ES50-30-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-britts-bbq",
+      "path": "/n/es50-britts-bbq",
+      "title": "Britt'S Bbq & Catering \u00b7 408 MAIN ST \u2014 Nouns Money",
+      "description": "1,300+ reviews of oak-smoked tri-tip, ribs, and hearty sides on Main Street.",
+      "image": "/assets/og/es50-britts-bbq.jpg",
+      "serial": "ES50-31-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-hana-haru",
+      "path": "/n/es50-hana-haru",
+      "title": "Hana Haru Japanese \u00b7 409 MAIN ST \u2014 Nouns Money",
+      "description": "Warm, unhurried neighborhood Japanese dining across from Britt's.",
+      "image": "/assets/og/es50-hana-haru.jpg",
+      "serial": "ES50-32-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-fantastic-cafe",
+      "path": "/n/es50-fantastic-cafe",
+      "title": "Fantastic Cafe \u00b7 410 MAIN ST \u2014 Nouns Money",
+      "description": "All-day Main Street comfort diner flipping charbroiled burgers and golden fries from 6 AM to 9 PM.",
+      "image": "/assets/og/es50-fantastic-cafe.jpg",
+      "serial": "ES50-33-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-unico-tokyo-pasta",
+      "path": "/n/es50-unico-tokyo-pasta",
+      "title": "Unico Tokyo Pasta \u00b7 411 MAIN ST \u2014 Nouns Money",
+      "description": "Cult-favorite Tokyo-style pasta studio serving uni, mentaiko, and truffle cream noodles.",
+      "image": "/assets/og/es50-unico-tokyo-pasta.jpg",
+      "serial": "ES50-34-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-el-gringo-main",
+      "path": "/n/es50-el-gringo-main",
+      "title": "El Gringo \u00b7 422 MAIN ST \u2014 Nouns Money",
+      "description": "Laid-back South Bay taco counter serving crunchy tacos, beans, and cold horchata.",
+      "image": "/assets/og/es50-el-gringo-main.jpg",
+      "serial": "ES50-35-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-canton-low",
+      "path": "/n/es50-canton-low",
+      "title": "Canton Low Restaurant \u00b7 439 MAIN ST \u2014 Nouns Money",
+      "description": "Generational El Segundo Chinese kitchen known for family-style platters and warm welcomes.",
+      "image": "/assets/og/es50-canton-low.jpg",
+      "serial": "ES50-36-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-jaime-taqueria",
+      "path": "/n/es50-jaime-taqueria",
+      "title": "\u00a1Jaime! Taqueria \u00b7 450 MAIN ST \u2014 Nouns Money",
+      "description": "Vibrant Main Street taqueria bringing bold salsas and sizzling al pastor to downtown.",
+      "image": "/assets/og/es50-jaime-taqueria.jpg",
+      "serial": "ES50-37-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-spread-please-big-mikes",
+      "path": "/n/es50-spread-please-big-mikes",
+      "title": "Spread Please / Big Mike'S \u00b7 507 MAIN ST \u2014 Nouns Money",
+      "description": "Flavor-packed Main Street powerhouse serving crispy-edge smashburgers and loaded rolls.",
+      "image": "/assets/og/es50-spread-please-big-mikes.jpg",
+      "serial": "ES50-38-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-luckys-donuts",
+      "path": "/n/es50-luckys-donuts",
+      "title": "Lucky'S Donuts \u00b7 964 MAIN ST \u2014 Nouns Money",
+      "description": "The $2 pocket-change champion of North Main Street \u2014 grab a dozen on the way to the courts.",
+      "image": "/assets/og/es50-luckys-donuts.jpg",
+      "serial": "ES50-39-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-wendys-place-diner",
+      "path": "/n/es50-wendys-place-diner",
+      "title": "Wendy'S Place \u00b7 107 W GRAND AVE \u2014 Nouns Money",
+      "description": "4.7-star beloved local breakfast counter where everybody knows your order.",
+      "image": "/assets/og/es50-wendys-place-diner.jpg",
+      "serial": "ES50-40-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-the-powder-room",
+      "path": "/n/es50-the-powder-room",
+      "title": "The Powder Room \u00b7 120 W GRAND AVE \u2014 Nouns Money",
+      "description": "Boutique West Grand Avenue hair studio with 4.7-star neighborhood devotion.",
+      "image": "/assets/og/es50-the-powder-room.jpg",
+      "serial": "ES50-41-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-the-slice-and-pint",
+      "path": "/n/es50-the-slice-and-pint",
+      "title": "The Slice & Pint \u00b7 130 W GRAND AVE \u2014 Nouns Money",
+      "description": "1,330+ reviews of crisp thin-crust pies paired directly with fresh Main Street hops.",
+      "image": "/assets/og/es50-the-slice-and-pint.jpg",
+      "serial": "ES50-42-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-good-stuff-grand",
+      "path": "/n/es50-good-stuff-grand",
+      "title": "Good Stuff Restaurant \u00b7 131 W GRAND AVE \u2014 Nouns Money",
+      "description": "4.7-star South Bay breakfast institution with 2,260+ reviews and legendary morning hospitality.",
+      "image": "/assets/og/es50-good-stuff-grand.jpg",
+      "serial": "ES50-43-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-blossom-ramen",
+      "path": "/n/es50-blossom-ramen",
+      "title": "Blossom Ramen \u00b7 130 E GRAND AVE \u2014 Nouns Money",
+      "description": "Steaming bowls of slow-simmered broth and bouncy noodles right off Main & Grand.",
+      "image": "/assets/og/es50-blossom-ramen.jpg",
+      "serial": "ES50-44-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-champion-vibes-barber",
+      "path": "/n/es50-champion-vibes-barber",
+      "title": "Champion Vibes Barbershop \u00b7 130 E GRAND AVE \u2014 Nouns Money",
+      "description": "El Segundo's highest-rated modern barbershop bringing crisp lines and community energy.",
+      "image": "/assets/og/es50-champion-vibes-barber.jpg",
+      "serial": "ES50-45-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-ensenadas-surf-n-turf",
+      "path": "/n/es50-ensenadas-surf-n-turf",
+      "title": "Ensenada'S Surf N Turf \u00b7 310 E GRAND AVE \u2014 Nouns Money",
+      "description": "Crispy Ensenada-style fish tacos, shrimp burritos, and legendary Wednesday specials.",
+      "image": "/assets/og/es50-ensenadas-surf-n-turf.jpg",
+      "serial": "ES50-46-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-vinnys-pizza",
+      "path": "/n/es50-vinnys-pizza",
+      "title": "Vinny'S Pizza \u00b7 310 E GRAND AVE \u2014 Nouns Money",
+      "description": "380+ reviews of old-school East Grand Avenue pizza perfection.",
+      "image": "/assets/og/es50-vinnys-pizza.jpg",
+      "serial": "ES50-47-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-aristo-cafe",
+      "path": "/n/es50-aristo-cafe",
+      "title": "Aristo Cafe \u00b7 310 E GRAND AVE \u2014 Nouns Money",
+      "description": "Hidden-gem 4.4-star kitchen serving bright, herb-packed plates on East Grand.",
+      "image": "/assets/og/es50-aristo-cafe.jpg",
+      "serial": "ES50-48-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-the-coffee-bar-center",
+      "path": "/n/es50-the-coffee-bar-center",
+      "title": "The Coffee Bar \u00b7 520 CENTER ST \u2014 Nouns Money",
+      "description": "Analog neighborhood sanctuary pouring rotating village-farm coffees and crisp caneles.",
+      "image": "/assets/og/es50-the-coffee-bar-center.jpg",
+      "serial": "ES50-49-2027",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es50-la-paz-mexican",
+      "path": "/n/es50-la-paz-mexican",
+      "title": "La Paz Mexican Restaurant \u00b7 514 CENTER ST \u2014 Nouns Money",
+      "description": "Beloved Center Street institution where El Segundo gathers for Cinco de Mayo and Friday fajitas.",
+      "image": "/assets/og/es50-la-paz-mexican.jpg",
+      "serial": "ES50-50-2027",
+      "reverse": "back-first-light",
       "kind": "page"
     }
   ]

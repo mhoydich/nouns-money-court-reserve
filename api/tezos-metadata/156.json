@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Fantastic Cafe \u00b7 410 MAIN ST",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "All-day Main Street comfort diner flipping charbroiled burgers and golden fries from 6 AM to 9 PM. \u2014 Paired Noggles-free sanctuary back: The Cathedral of First Light \u00b7 6:15 AM (NM-2027-DAWN-001). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/es50-fantastic-cafe",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es50-fantastic-cafe.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es50-fantastic-cafe.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-first-light.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es50-fantastic-cafe.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-first-light.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es50-fantastic-cafe.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "es50_actuals"
+    },
+    {
+      "name": "Art Units",
+      "value": "5"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "ES50-33-2027"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-#112 \u00b7 glasses-#0 \u00b7 COMMON \u00b7 MH"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Cathedral of First Light \u00b7 6:15 AM"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-DAWN-001"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "es50_actuals"
+  ]
+}

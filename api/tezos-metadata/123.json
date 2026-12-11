@@ -1,31 +1,82 @@
 {
   "name": "Nouns Money \u00b7 The Hoydich Press Founders' Certificate \u00b7 MH",
-  "description": "Deep-burgundy Founders' Certificate signed MH \u2014 the keystone art stock certificate tying together physical currency, local El Segundo commerce, and Tezos FA2.",
   "symbol": "NMONEY",
   "decimals": 0,
-  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-hoydich-founders.webp",
-  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/equity-hoydich-founders.jpg",
-  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-hoydich-founders.webp",
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Deep-burgundy Founders' Certificate signed MH \u2014 the keystone art stock certificate tying together physical currency, local El Segundo commerce, and Tezos FA2. \u2014 Paired Noggles-free sanctuary back: The Twenty-Year Promenade \u00b7 Twilight (MM-20YRS-FOREVER). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/equity-hoydich-founders",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-hoydich-founders.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/equity-hoydich-founders.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-twilight-rose-promenade.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-hoydich-founders.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-twilight-rose-promenade.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/equity-hoydich-founders.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
   "attributes": [
     {
       "name": "Category",
-      "value": "Art Stock Certificate"
+      "value": "art_equity"
     },
     {
-      "name": "Shares",
+      "name": "Art Units",
       "value": "ONE (1)"
     },
     {
-      "name": "Certificate No.",
+      "name": "Serial Prefix",
       "value": "ES-EQ-2027-100"
     },
     {
-      "name": "Company",
-      "value": "THE HOYDICH PRESS \u00b7 EL SEGUNDO"
+      "name": "CC0 Noun Traits",
+      "value": "head-#84 \u00b7 glasses-#0 \u00b7 abnco-stock-certificate \u00b7 MH"
     },
     {
-      "name": "Registrar",
-      "value": "MH \u00b7 The Hoydich Press"
+      "name": "Sanctuary Reverse",
+      "value": "The Twenty-Year Promenade \u00b7 Twilight"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "MM-20YRS-FOREVER"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
     }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "art_equity"
   ]
 }

@@ -1,31 +1,82 @@
 {
   "name": "Nouns Money \u00b7 The Coffee Bar \u00b7 520 Center St",
-  "description": "Independent farm-to-cup neighborhood coffee house on Center Street \u2014 crisp sage scrip for flat whites, warm caneles, and Coffee 101 mornings.",
   "symbol": "NMONEY",
   "decimals": 0,
-  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-the-coffee-bar.webp",
-  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-the-coffee-bar.jpg",
-  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-the-coffee-bar.webp",
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Independent farm-to-cup neighborhood coffee house on Center Street \u2014 crisp sage scrip for flat whites, warm caneles, and Coffee 101 mornings. \u2014 Paired Noggles-free sanctuary back: The Twenty-Year Promenade \u00b7 Twilight (MM-20YRS-FOREVER). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/es-the-coffee-bar",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-the-coffee-bar.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-the-coffee-bar.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-twilight-rose-promenade.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-the-coffee-bar.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-twilight-rose-promenade.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-the-coffee-bar.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
   "attributes": [
     {
       "name": "Category",
       "value": "el_segundo_biz"
     },
     {
-      "name": "Denomination",
+      "name": "Art Units",
       "value": "5"
     },
     {
-      "name": "Serial",
+      "name": "Serial Prefix",
       "value": "ESB-520-CENTER-03"
     },
     {
-      "name": "Issuer",
-      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+      "name": "CC0 Noun Traits",
+      "value": "head-#64 \u00b7 glasses-#14 \u00b7 guilloche-currency \u00b7 MH"
     },
     {
-      "name": "Location",
-      "value": "520 CENTER STREET \u00b7 EL SEGUNDO, CA 90245"
+      "name": "Sanctuary Reverse",
+      "value": "The Twenty-Year Promenade \u00b7 Twilight"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "MM-20YRS-FOREVER"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
     }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "el_segundo_biz"
   ]
 }

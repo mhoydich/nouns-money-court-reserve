@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 El Gringo \u00b7 422 MAIN ST",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Laid-back South Bay taco counter serving crunchy tacos, beans, and cold horchata. \u2014 Paired Noggles-free sanctuary back: The Cathedral of First Light \u00b7 6:15 AM (NM-2027-DAWN-001). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/es50-el-gringo-main",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es50-el-gringo-main.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es50-el-gringo-main.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-first-light.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es50-el-gringo-main.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-first-light.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es50-el-gringo-main.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "es50_actuals"
+    },
+    {
+      "name": "Art Units",
+      "value": "5"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "ES50-35-2027"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-#47 \u00b7 glasses-#3 \u00b7 COMMON \u00b7 MH"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Cathedral of First Light \u00b7 6:15 AM"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-DAWN-001"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "es50_actuals"
+  ]
+}

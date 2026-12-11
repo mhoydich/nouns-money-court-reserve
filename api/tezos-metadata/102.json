@@ -1,31 +1,82 @@
 {
   "name": "Nouns Money \u00b7 Treasury Note \u00b7 $5 Five Nouns",
-  "description": "Copper-umber five-noun banknote printed on warm kraft cotton with woven guilloche corners and Smoky Hollow district mark.",
   "symbol": "NMONEY",
   "decimals": 0,
-  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-5-five-nouns.webp",
-  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-5-five-nouns.jpg",
-  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-5-five-nouns.webp",
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Copper-umber five-noun banknote printed on warm kraft cotton with woven guilloche corners and Smoky Hollow district mark. \u2014 Paired Noggles-free sanctuary back: The Twenty-Year Promenade \u00b7 Twilight (MM-20YRS-FOREVER). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/treasury-5-five-nouns",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-5-five-nouns.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-5-five-nouns.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-twilight-rose-promenade.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-5-five-nouns.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-twilight-rose-promenade.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-5-five-nouns.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
   "attributes": [
     {
       "name": "Category",
       "value": "treasury_currency"
     },
     {
-      "name": "Denomination",
+      "name": "Art Units",
       "value": "5"
     },
     {
-      "name": "Serial",
+      "name": "Serial Prefix",
       "value": "ES 001032027 C"
     },
     {
-      "name": "Issuer",
-      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+      "name": "CC0 Noun Traits",
+      "value": "head-#112 \u00b7 glasses-#7 \u00b7 guilloche-currency \u00b7 MH"
     },
     {
-      "name": "Location",
-      "value": "SIERRA ST & GRAND AVE \u00b7 EL SEGUNDO, CA 90245"
+      "name": "Sanctuary Reverse",
+      "value": "The Twenty-Year Promenade \u00b7 Twilight"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "MM-20YRS-FOREVER"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
     }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "treasury_currency"
   ]
 }

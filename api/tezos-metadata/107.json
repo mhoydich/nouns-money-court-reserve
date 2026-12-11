@@ -1,31 +1,82 @@
 {
   "name": "Nouns Money \u00b7 Treasury Note \u00b7 $500 High Reserve",
-  "description": "Euro-500 & Swiss Franc inspired violet-silver vault banknote for tournament jackpots and collector framing.",
   "symbol": "NMONEY",
   "decimals": 0,
-  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-500-swiss-reserve.webp",
-  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-500-swiss-reserve.jpg",
-  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-500-swiss-reserve.webp",
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Euro-500 & Swiss Franc inspired violet-silver vault banknote for tournament jackpots and collector framing. \u2014 Paired Noggles-free sanctuary back: High-Desert Yucca & Milky Way Vault (NM-2027-MOJAVE-760). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/treasury-500-swiss-reserve",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-500-swiss-reserve.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-500-swiss-reserve.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-joshua-tree-starvault.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-500-swiss-reserve.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-joshua-tree-starvault.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-500-swiss-reserve.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
   "attributes": [
     {
       "name": "Category",
       "value": "treasury_currency"
     },
     {
-      "name": "Denomination",
+      "name": "Art Units",
       "value": "500"
     },
     {
-      "name": "Serial",
+      "name": "Serial Prefix",
       "value": "ES 001082027 H"
     },
     {
-      "name": "Issuer",
-      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+      "name": "CC0 Noun Traits",
+      "value": "head-#219 \u00b7 glasses-#22 \u00b7 guilloche-currency \u00b7 MH"
     },
     {
-      "name": "Location",
-      "value": "HOYDICH PRESS \u00b7 EL SEGUNDO & TEZOS FA2"
+      "name": "Sanctuary Reverse",
+      "value": "High-Desert Yucca & Milky Way Vault"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-MOJAVE-760"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
     }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "treasury_currency"
   ]
 }

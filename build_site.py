@@ -160,6 +160,16 @@ if os.path.exists(TREASURY_MANIFEST):
             CATALOG["notes"].append(en)
     print(f"Merged Treasury & Equity 24 manifest -> Total catalog notes: {len(CATALOG['notes'])} | Reverses: {len(CATALOG['reverses'])}")
 
+ES50_MANIFEST = os.path.join(SITE_DIR, "scripts", "es50_actuals_manifest.json")
+if os.path.exists(ES50_MANIFEST):
+    with open(ES50_MANIFEST) as ef:
+        extra_es50 = json.load(ef)
+    existing_ids = {n["id"] for n in CATALOG["notes"]}
+    for en in extra_es50:
+        if en["id"] not in existing_ids:
+            CATALOG["notes"].append(en)
+    print(f"Merged El Segundo 50 Actuals manifest -> Total catalog notes: {len(CATALOG['notes'])} | Reverses: {len(CATALOG['reverses'])}")
+
 with open(os.path.join(SITE_DIR, "catalog.json"), "w") as f:
     json.dump(CATALOG, f, indent=2)
 
@@ -253,7 +263,7 @@ for n in CATALOG["notes"]:
         title=n["title"],
         subtitle=n["story"],
         front_webp=n["image"],
-        back_webp=rev["image"],
+        back_webp=n.get("back_image", rev["image"]),
         serial_txt=n["serial"],
         denom_txt=str(n["denom"]),
     )

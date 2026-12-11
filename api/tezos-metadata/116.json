@@ -1,31 +1,82 @@
 {
   "name": "Nouns Money \u00b7 Neighborhood Patronage Share \u00b7 Class A",
-  "description": "Classic ABNCo orange-border stock certificate reimagined for 2027: customers buy a framable $100 art share that pays quarterly coffee, pint, and print dividends instead of loyalty points.",
   "symbol": "NMONEY",
   "decimals": 0,
-  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-neighborhood-patron.webp",
-  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/equity-neighborhood-patron.jpg",
-  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-neighborhood-patron.webp",
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Classic ABNCo orange-border stock certificate reimagined for 2027: customers buy a framable $100 art share that pays quarterly coffee, pint, and print dividends instead of loyalty points. \u2014 Paired Noggles-free sanctuary back: The Cathedral of First Light \u00b7 6:15 AM (NM-2027-DAWN-001). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/equity-neighborhood-patron",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-neighborhood-patron.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/equity-neighborhood-patron.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-first-light.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-neighborhood-patron.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-first-light.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/equity-neighborhood-patron.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
   "attributes": [
     {
       "name": "Category",
-      "value": "Art Stock Certificate"
+      "value": "art_equity"
     },
     {
-      "name": "Shares",
+      "name": "Art Units",
       "value": "ONE (1)"
     },
     {
-      "name": "Certificate No.",
+      "name": "Serial Prefix",
       "value": "ES-EQ-2027-001"
     },
     {
-      "name": "Company",
-      "value": "MAIN STREET PATRONAGE SYNDICATE"
+      "name": "CC0 Noun Traits",
+      "value": "head-#33 \u00b7 glasses-#3 \u00b7 abnco-stock-certificate \u00b7 MH"
     },
     {
-      "name": "Registrar",
-      "value": "MH \u00b7 The Hoydich Press"
+      "name": "Sanctuary Reverse",
+      "value": "The Cathedral of First Light \u00b7 6:15 AM"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-DAWN-001"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
     }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "art_equity"
   ]
 }

@@ -1,31 +1,82 @@
 {
   "name": "Nouns Money \u00b7 El Segundo 5.5 Sq. Mi. Civic Mural Bond",
-  "description": "Forest-green municipal bond certificate showing how neighborhoods can crowdfund public joy with framable paper bonds and tangible seasonal perks.",
   "symbol": "NMONEY",
   "decimals": 0,
-  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-civic-55-bond.webp",
-  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/equity-civic-55-bond.jpg",
-  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-civic-55-bond.webp",
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Forest-green municipal bond certificate showing how neighborhoods can crowdfund public joy with framable paper bonds and tangible seasonal perks. \u2014 Paired Noggles-free sanctuary back: The Twenty-Year Promenade \u00b7 Twilight (MM-20YRS-FOREVER). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/equity-civic-55-bond",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-civic-55-bond.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/equity-civic-55-bond.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-twilight-rose-promenade.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/equity-civic-55-bond.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-twilight-rose-promenade.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/equity-civic-55-bond.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
   "attributes": [
     {
       "name": "Category",
-      "value": "Art Stock Certificate"
+      "value": "art_equity"
     },
     {
-      "name": "Shares",
+      "name": "Art Units",
       "value": "FIVE (5)"
     },
     {
-      "name": "Certificate No.",
+      "name": "Serial Prefix",
       "value": "ES-EQ-2027-003"
     },
     {
-      "name": "Company",
-      "value": "FIVE POINT FIVE CIVIC ART TRUST"
+      "name": "CC0 Noun Traits",
+      "value": "head-#131 \u00b7 glasses-#7 \u00b7 abnco-stock-certificate \u00b7 MH"
     },
     {
-      "name": "Registrar",
-      "value": "MH \u00b7 The Hoydich Press"
+      "name": "Sanctuary Reverse",
+      "value": "The Twenty-Year Promenade \u00b7 Twilight"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "MM-20YRS-FOREVER"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
     }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "art_equity"
   ]
 }

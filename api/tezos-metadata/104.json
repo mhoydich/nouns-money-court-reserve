@@ -1,31 +1,82 @@
 {
   "name": "Nouns Money \u00b7 Treasury Note \u00b7 $20 Twenty Nouns",
-  "description": "The workhorse $20 ATM banknote \u2014 Swiss-inspired sage security tint, embedded vertical thread, and crisp Puloon cassette sizing.",
   "symbol": "NMONEY",
   "decimals": 0,
-  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-20-pacific-sage.webp",
-  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-20-pacific-sage.jpg",
-  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-20-pacific-sage.webp",
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "The workhorse $20 ATM banknote \u2014 Swiss-inspired sage security tint, embedded vertical thread, and crisp Puloon cassette sizing. \u2014 Paired Noggles-free sanctuary back: The Twenty-Year Promenade \u00b7 Twilight (MM-20YRS-FOREVER). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/treasury-20-pacific-sage",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-20-pacific-sage.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-20-pacific-sage.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-twilight-rose-promenade.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-20-pacific-sage.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-twilight-rose-promenade.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-20-pacific-sage.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
   "attributes": [
     {
       "name": "Category",
       "value": "treasury_currency"
     },
     {
-      "name": "Denomination",
+      "name": "Art Units",
       "value": "20"
     },
     {
-      "name": "Serial",
+      "name": "Serial Prefix",
       "value": "ES 001052027 D"
     },
     {
-      "name": "Issuer",
-      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+      "name": "CC0 Noun Traits",
+      "value": "head-#201 \u00b7 glasses-#14 \u00b7 guilloche-currency \u00b7 MH"
     },
     {
-      "name": "Location",
-      "value": "EL SEGUNDO TO PALOS VERDES \u00b7 CALIFORNIA"
+      "name": "Sanctuary Reverse",
+      "value": "The Twenty-Year Promenade \u00b7 Twilight"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "MM-20YRS-FOREVER"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
     }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "treasury_currency"
   ]
 }

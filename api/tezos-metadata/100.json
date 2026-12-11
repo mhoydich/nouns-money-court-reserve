@@ -1,31 +1,82 @@
 {
   "name": "Nouns Money \u00b7 Treasury Note \u00b7 $1 One Noun",
-  "description": "Authentic US Dollar Crane & Co. cotton-rag geometry: red & blue pulp fibers, spirograph rosettes, 12-ES District Seal, and steel-engraved CC0 Noun #25.",
   "symbol": "NMONEY",
   "decimals": 0,
-  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-1-one-noun.webp",
-  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-1-one-noun.jpg",
-  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-1-one-noun.webp",
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Authentic US Dollar Crane & Co. cotton-rag geometry: red & blue pulp fibers, spirograph rosettes, 12-ES District Seal, and steel-engraved CC0 Noun #25. \u2014 Paired Noggles-free sanctuary back: The Cathedral of First Light \u00b7 6:15 AM (NM-2027-DAWN-001). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/treasury-1-one-noun",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-1-one-noun.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-1-one-noun.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-first-light.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/treasury-1-one-noun.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-first-light.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/treasury-1-one-noun.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
   "attributes": [
     {
       "name": "Category",
       "value": "treasury_currency"
     },
     {
-      "name": "Denomination",
+      "name": "Art Units",
       "value": "1"
     },
     {
-      "name": "Serial",
+      "name": "Serial Prefix",
       "value": "ES 001012027 A"
     },
     {
-      "name": "Issuer",
-      "value": "MH \u00b7 Nouns Money \u00b7 El Segundo"
+      "name": "CC0 Noun Traits",
+      "value": "head-#25 \u00b7 glasses-#0 \u00b7 guilloche-currency \u00b7 MH"
     },
     {
-      "name": "Location",
-      "value": "MAIN STREET & RICHMOND \u00b7 EL SEGUNDO, CA 90245"
+      "name": "Sanctuary Reverse",
+      "value": "The Cathedral of First Light \u00b7 6:15 AM"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-DAWN-001"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
     }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "treasury_currency"
   ]
 }
