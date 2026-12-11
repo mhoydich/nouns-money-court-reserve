@@ -251,7 +251,7 @@
         document.getElementById("inp-admin").value = activeAddress;
         document.getElementById("btn-kukai-top").textContent = `● ${activeAddress.slice(0, 6)}…${activeAddress.slice(-4)}`;
 
-        const chRes = await fetch("/api/auth/tezos/challenge?address=" + encodeURIComponent(activeAddress)).then(r => r.json());
+        const chRes = await fetch((location.hostname.endsWith("workers.dev")?"":"https://nouns-money-atm.mhoydich.workers.dev")+"/api/auth/tezos/challenge?address=" + encodeURIComponent(activeAddress)).then(r => r.json());
         const hexMsg = strToHex(chRes.message);
         const micheline = "0501" + (hexMsg.length / 2).toString(16).padStart(8, "0") + hexMsg;
         const sig = await client.requestSignPayload({
@@ -259,7 +259,7 @@
           payload: micheline
         });
 
-        const verRes = await fetch("/api/auth/tezos/verify", {
+        const verRes = await fetch((location.hostname.endsWith("workers.dev")?"":"https://nouns-money-atm.mhoydich.workers.dev")+"/api/auth/tezos/verify", {
           method: "POST",
           headers: { "content-type": "application/json" },
           body: JSON.stringify({
@@ -382,7 +382,7 @@
       const who = document.getElementById("inp-mint-for").value.trim() || "For Morgan";
       if (!kt1.startsWith("KT1")) {
         // Show exact verified Micheline call parameter ready for origination!
-        const preview = await fetch("/api/mcp", {
+        const preview = await fetch((location.hostname.endsWith("workers.dev")?"":"https://nouns-money-atm.mhoydich.workers.dev")+"/api/mcp", {
           method: "POST",
           headers: { "content-type": "application/json" },
           body: JSON.stringify({
@@ -439,7 +439,7 @@
     document.getElementById("btn-mint-live").addEventListener("click", mintLiveNote);
 
     document.getElementById("btn-test-mcp-list").addEventListener("click", async () => {
-      const r = await fetch("/api/mcp", {
+      const r = await fetch((location.hostname.endsWith("workers.dev")?"":"https://nouns-money-atm.mhoydich.workers.dev")+"/api/mcp", {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify({ jsonrpc: "2.0", id: 10, method: "tools/list", params: {} })
@@ -448,7 +448,7 @@
     });
 
     document.getElementById("btn-test-mcp-dispense").addEventListener("click", async () => {
-      const r = await fetch("/api/mcp", {
+      const r = await fetch((location.hostname.endsWith("workers.dev")?"":"https://nouns-money-atm.mhoydich.workers.dev")+"/api/mcp", {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify({
