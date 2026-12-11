@@ -1,5 +1,5 @@
 {
-  "name": "Nouns Money \u00b7 MFH \u00b7 Studio Proof 1984 \u2192 2027",
+  "name": "Nouns Money \u00b7 MH \u00b7 Studio Proof 1984 \u2192 2027",
   "symbol": "NMONEY",
   "decimals": 0,
   "isBooleanAmount": false,
@@ -52,11 +52,11 @@
     },
     {
       "name": "Serial Prefix",
-      "value": "MFH-STUDIO-2027"
+      "value": "MH-STUDIO-2027"
     },
     {
       "name": "CC0 Noun Traits",
-      "value": "head-#171 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MFH"
+      "value": "head-#171 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MH"
     },
     {
       "name": "Sanctuary Reverse",

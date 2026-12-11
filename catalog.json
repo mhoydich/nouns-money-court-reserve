@@ -1631,8 +1631,11 @@
       "trait": "head-#25 \u00b7 glasses-#0 \u00b7 guilloche-currency \u00b7 MH",
       "story": "Authentic US Dollar Crane & Co. cotton-rag geometry: red & blue pulp fibers, spirograph rosettes, 12-ES District Seal, and steel-engraved CC0 Noun #25.",
       "file": "/assets/treasury-1-one-noun.webp",
-      "reverse_id": "back-first-light",
-      "aspect": "banknote"
+      "reverse": "back-first-light",
+      "aspect": "banknote",
+      "image": "/assets/treasury-1-one-noun.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/treasury-1-one-noun.jpg"
     },
     {
       "id": "treasury-2-two-nouns",
@@ -1643,8 +1646,11 @@
       "trait": "head-#84 \u00b7 glasses-#3 \u00b7 guilloche-currency \u00b7 MH",
       "story": "Rare $2 denomination slate-blue reserve note with engraved Monticello-inspired lathe frame and lucky pocket-carry geometry.",
       "file": "/assets/treasury-2-two-nouns.webp",
-      "reverse_id": "back-dawn-courtyard",
-      "aspect": "banknote"
+      "reverse": "back-dawn-courtyard",
+      "aspect": "banknote",
+      "image": "/assets/treasury-2-two-nouns.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/treasury-2-two-nouns.jpg"
     },
     {
       "id": "treasury-5-five-nouns",
@@ -1655,8 +1661,11 @@
       "trait": "head-#112 \u00b7 glasses-#7 \u00b7 guilloche-currency \u00b7 MH",
       "story": "Copper-umber five-noun banknote printed on warm kraft cotton with woven guilloche corners and Smoky Hollow district mark.",
       "file": "/assets/treasury-5-five-nouns.webp",
-      "reverse_id": "back-watertower-dusk",
-      "aspect": "banknote"
+      "reverse": "back-watertower-dusk",
+      "aspect": "banknote",
+      "image": "/assets/treasury-5-five-nouns.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/treasury-5-five-nouns.jpg"
     },
     {
       "id": "treasury-10-gold-cert",
@@ -1667,8 +1676,11 @@
       "trait": "head-#143 \u00b7 glasses-#11 \u00b7 guilloche-currency \u00b7 MH",
       "story": "Homage to the 1928 US Gold Certificate \u2014 amber-gold treasury seal, charcoal intaglio engraving, and warm bullion parchment.",
       "file": "/assets/treasury-10-gold-cert.webp",
-      "reverse_id": "back-sovereign-vault-rotunda",
-      "aspect": "banknote"
+      "reverse": "back-sovereign-vault-rotunda",
+      "aspect": "banknote",
+      "image": "/assets/treasury-10-gold-cert.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/treasury-10-gold-cert.jpg"
     },
     {
       "id": "treasury-20-pacific-sage",
@@ -1679,8 +1691,11 @@
       "trait": "head-#201 \u00b7 glasses-#14 \u00b7 guilloche-currency \u00b7 MH",
       "story": "The workhorse $20 ATM banknote \u2014 Swiss-inspired sage security tint, embedded vertical thread, and crisp Puloon cassette sizing.",
       "file": "/assets/treasury-20-pacific-sage.webp",
-      "reverse_id": "back-marine-layer",
-      "aspect": "banknote"
+      "reverse": "back-marine-layer",
+      "aspect": "banknote",
+      "image": "/assets/treasury-20-pacific-sage.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/treasury-20-pacific-sage.jpg"
     },
     {
       "id": "treasury-50-sunset-crimson",
@@ -1691,8 +1706,11 @@
       "trait": "head-#179 \u00b7 glasses-#5 \u00b7 guilloche-currency \u00b7 MH",
       "story": "Crimson-plum fifty-noun reserve bill with multi-phase corner spirographs and dusk-rose cotton-rag paper.",
       "file": "/assets/treasury-50-sunset-crimson.webp",
-      "reverse_id": "back-venice-drum-sunset",
-      "aspect": "banknote"
+      "reverse": "back-venice-drum-sunset",
+      "aspect": "banknote",
+      "image": "/assets/treasury-50-sunset-crimson.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/treasury-50-sunset-crimson.jpg"
     },
     {
       "id": "treasury-100-benji-intaglio",
@@ -1703,8 +1721,11 @@
       "trait": "head-#33 \u00b7 glasses-#16 \u00b7 guilloche-currency \u00b7 MH",
       "story": "Flagship $100 banknote with iconic blue security ribbon, steel-engraved horizontal intaglio portrait oval, and 12-ES seal.",
       "file": "/assets/treasury-100-benji-intaglio.webp",
-      "reverse_id": "back-catalinatrench",
-      "aspect": "banknote"
+      "reverse": "back-catalinatrench",
+      "aspect": "banknote",
+      "image": "/assets/treasury-100-benji-intaglio.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/treasury-100-benji-intaglio.jpg"
     },
     {
       "id": "treasury-500-swiss-reserve",
@@ -1715,8 +1736,11 @@
       "trait": "head-#219 \u00b7 glasses-#22 \u00b7 guilloche-currency \u00b7 MH",
       "story": "Euro-500 & Swiss Franc inspired violet-silver vault banknote for tournament jackpots and collector framing.",
       "file": "/assets/treasury-500-swiss-reserve.webp",
-      "reverse_id": "back-joshua-tree-starvault",
-      "aspect": "banknote"
+      "reverse": "back-joshua-tree-starvault",
+      "aspect": "banknote",
+      "image": "/assets/treasury-500-swiss-reserve.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/treasury-500-swiss-reserve.jpg"
     },
     {
       "id": "es-blue-butterfly-coffee",
@@ -1727,8 +1751,11 @@
       "trait": "head-#12 \u00b7 glasses-#3 \u00b7 guilloche-currency \u00b7 MH",
       "story": "23+ year Main Street mainstay named for the native El Segundo Blue Butterfly \u2014 neighborhood coffee tender that circulates between courts and counter.",
       "file": "/assets/es-blue-butterfly-coffee.webp",
-      "reverse_id": "back-poppy-headlands",
-      "aspect": "banknote"
+      "reverse": "back-poppy-headlands",
+      "aspect": "banknote",
+      "image": "/assets/es-blue-butterfly-coffee.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/es-blue-butterfly-coffee.jpg"
     },
     {
       "id": "es-smoky-hollow-roasters",
@@ -1739,8 +1766,11 @@
       "trait": "head-#47 \u00b7 glasses-#7 \u00b7 guilloche-currency \u00b7 MH",
       "story": "Industrial-courtyard craft roastery in Smoky Hollow \u2014 redeemable for small-batch whole beans, pour-overs, and work-session fuel.",
       "file": "/assets/es-smoky-hollow-roasters.webp",
-      "reverse_id": "back-watertower-dusk",
-      "aspect": "banknote"
+      "reverse": "back-watertower-dusk",
+      "aspect": "banknote",
+      "image": "/assets/es-smoky-hollow-roasters.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/es-smoky-hollow-roasters.jpg"
     },
     {
       "id": "es-the-coffee-bar",
@@ -1751,8 +1781,11 @@
       "trait": "head-#64 \u00b7 glasses-#14 \u00b7 guilloche-currency \u00b7 MH",
       "story": "Independent farm-to-cup neighborhood coffee house on Center Street \u2014 crisp sage scrip for flat whites, warm caneles, and Coffee 101 mornings.",
       "file": "/assets/es-the-coffee-bar.webp",
-      "reverse_id": "back-dawn-courtyard",
-      "aspect": "banknote"
+      "reverse": "back-dawn-courtyard",
+      "aspect": "banknote",
+      "image": "/assets/es-the-coffee-bar.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/es-the-coffee-bar.jpg"
     },
     {
       "id": "es-brewing-taproom",
@@ -1763,8 +1796,11 @@
       "trait": "head-#98 \u00b7 glasses-#11 \u00b7 guilloche-currency \u00b7 MH",
       "story": "Award-winning Main Street craft taproom tender \u2014 pass a crisp hop-emerald note across the bar after Friday doubles.",
       "file": "/assets/es-brewing-taproom.webp",
-      "reverse_id": "back-hop-conservatory",
-      "aspect": "banknote"
+      "reverse": "back-hop-conservatory",
+      "aspect": "banknote",
+      "image": "/assets/es-brewing-taproom.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/es-brewing-taproom.jpg"
     },
     {
       "id": "es-five-point-five",
@@ -1775,8 +1811,11 @@
       "trait": "head-#131 \u00b7 glasses-#5 \u00b7 guilloche-currency \u00b7 MH",
       "story": "Named for El Segundo's exact 5.5 square miles \u2014 a 5.5-denomination local note for Food Truck Fridays, trivia nights, and patio pours.",
       "file": "/assets/es-five-point-five.webp",
-      "reverse_id": "back-marine-layer",
-      "aspect": "banknote"
+      "reverse": "back-marine-layer",
+      "aspect": "banknote",
+      "image": "/assets/es-five-point-five.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/es-five-point-five.jpg"
     },
     {
       "id": "es-sugar-monkey-boardroom",
@@ -1787,8 +1826,11 @@
       "trait": "head-#156 \u00b7 glasses-#16 \u00b7 guilloche-currency \u00b7 MH",
       "story": "Community brewery & taproom scrip celebrating Smoky Hollow's playful social-club energy at Sugar Monkey & Boardroom.",
       "file": "/assets/es-sugar-monkey-boardroom.webp",
-      "reverse_id": "back-echo-stage",
-      "aspect": "banknote"
+      "reverse": "back-echo-stage",
+      "aspect": "banknote",
+      "image": "/assets/es-sugar-monkey-boardroom.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/es-sugar-monkey-boardroom.jpg"
     },
     {
       "id": "es-studio-antiques",
@@ -1799,8 +1841,11 @@
       "trait": "head-#182 \u00b7 glasses-#15 \u00b7 guilloche-currency \u00b7 MH",
       "story": "One block off Main on Richmond Street \u2014 sepia-burgundy collector scrip for vinyl crates, mid-century glass, and treasure hunting.",
       "file": "/assets/es-studio-antiques.webp",
-      "reverse_id": "back-vinyl-listening-alcove",
-      "aspect": "banknote"
+      "reverse": "back-vinyl-listening-alcove",
+      "aspect": "banknote",
+      "image": "/assets/es-studio-antiques.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/es-studio-antiques.jpg"
     },
     {
       "id": "es-esmoa-jame",
@@ -1811,8 +1856,11 @@
       "trait": "head-#223 \u00b7 glasses-#22 \u00b7 guilloche-currency \u00b7 MH",
       "story": "A Main Street evening in one banknote \u2014 gallery curiosity at El Segundo Museum of Art followed by Californian-Italian pasta at Jame Enoteca.",
       "file": "/assets/es-esmoa-jame.webp",
-      "reverse_id": "back-redwood-clearing",
-      "aspect": "banknote"
+      "reverse": "back-redwood-clearing",
+      "aspect": "banknote",
+      "image": "/assets/es-esmoa-jame.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/es-esmoa-jame.jpg"
     },
     {
       "id": "equity-neighborhood-patron",
@@ -1823,8 +1871,11 @@
       "trait": "head-#33 \u00b7 glasses-#3 \u00b7 abnco-stock-certificate \u00b7 MH",
       "story": "Classic ABNCo orange-border stock certificate reimagined for 2027: customers buy a framable $100 art share that pays quarterly coffee, pint, and print dividends instead of loyalty points.",
       "file": "/assets/equity-neighborhood-patron.webp",
-      "reverse_id": "back-first-light",
-      "aspect": "certificate"
+      "reverse": "back-first-light",
+      "aspect": "certificate",
+      "image": "/assets/equity-neighborhood-patron.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/equity-neighborhood-patron.jpg"
     },
     {
       "id": "equity-art-backed-treasury",
@@ -1835,8 +1886,11 @@
       "trait": "head-#219 \u00b7 glasses-#16 \u00b7 abnco-stock-certificate \u00b7 MH",
       "story": "Cobalt-blue ABNCo share sheet pairing physical museum-grade printmaking with cryptographic Tezos FA2 authenticity \u2014 the art stock certificate of tomorrow.",
       "file": "/assets/equity-art-backed-treasury.webp",
-      "reverse_id": "back-sovereign-vault-rotunda",
-      "aspect": "certificate"
+      "reverse": "back-sovereign-vault-rotunda",
+      "aspect": "certificate",
+      "image": "/assets/equity-art-backed-treasury.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/equity-art-backed-treasury.jpg"
     },
     {
       "id": "equity-civic-55-bond",
@@ -1847,8 +1901,11 @@
       "trait": "head-#131 \u00b7 glasses-#7 \u00b7 abnco-stock-certificate \u00b7 MH",
       "story": "Forest-green municipal bond certificate showing how neighborhoods can crowdfund public joy with framable paper bonds and tangible seasonal perks.",
       "file": "/assets/equity-civic-55-bond.webp",
-      "reverse_id": "back-poppy-headlands",
-      "aspect": "certificate"
+      "reverse": "back-poppy-headlands",
+      "aspect": "certificate",
+      "image": "/assets/equity-civic-55-bond.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/equity-civic-55-bond.jpg"
     },
     {
       "id": "equity-main-st-coop",
@@ -1859,8 +1916,11 @@
       "trait": "head-#98 \u00b7 glasses-#11 \u00b7 abnco-stock-certificate \u00b7 MH",
       "story": "Crimson ABNCo preferred stock designed for small business coalitions: turns regulars into proud card-carrying local stakeholders while bypassing credit-card processing drag.",
       "file": "/assets/equity-main-st-coop.webp",
-      "reverse_id": "back-hop-conservatory",
-      "aspect": "certificate"
+      "reverse": "back-hop-conservatory",
+      "aspect": "certificate",
+      "image": "/assets/equity-main-st-coop.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/equity-main-st-coop.jpg"
     },
     {
       "id": "equity-agent-microcorp",
@@ -1871,8 +1931,11 @@
       "trait": "head-#201 \u00b7 glasses-#22 \u00b7 abnco-stock-certificate \u00b7 MH",
       "story": "Royal-plum future equity certificate bridging physical 19th-century engraving with 2027 autonomous AI micro-corporations and PointCast Bot Money.",
       "file": "/assets/equity-agent-microcorp.webp",
-      "reverse_id": "back-shortwave-lattice",
-      "aspect": "certificate"
+      "reverse": "back-shortwave-lattice",
+      "aspect": "certificate",
+      "image": "/assets/equity-agent-microcorp.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/equity-agent-microcorp.jpg"
     },
     {
       "id": "equity-perpetual-espresso",
@@ -1883,8 +1946,11 @@
       "trait": "head-#47 \u00b7 glasses-#14 \u00b7 abnco-stock-certificate \u00b7 MH",
       "story": "Antique-gold coffee roastery share certificate \u2014 how an independent cafe raises upfront equipment capital from regulars in exchange for framable, tradable bean dividends.",
       "file": "/assets/equity-perpetual-espresso.webp",
-      "reverse_id": "back-dawn-courtyard",
-      "aspect": "certificate"
+      "reverse": "back-dawn-courtyard",
+      "aspect": "certificate",
+      "image": "/assets/equity-perpetual-espresso.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/equity-perpetual-espresso.jpg"
     },
     {
       "id": "equity-south-bay-solar",
@@ -1895,8 +1961,11 @@
       "trait": "head-#179 \u00b7 glasses-#5 \u00b7 abnco-stock-certificate \u00b7 MH",
       "story": "Slate-teal infrastructure trust certificate uniting neighborhood solar microgrids with community pickleball court lighting.",
       "file": "/assets/equity-south-bay-solar.webp",
-      "reverse_id": "back-catalinatrench",
-      "aspect": "certificate"
+      "reverse": "back-catalinatrench",
+      "aspect": "certificate",
+      "image": "/assets/equity-south-bay-solar.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/equity-south-bay-solar.jpg"
     },
     {
       "id": "equity-hoydich-founders",
@@ -1907,8 +1976,11 @@
       "trait": "head-#84 \u00b7 glasses-#0 \u00b7 abnco-stock-certificate \u00b7 MH",
       "story": "Deep-burgundy Founders' Certificate signed MH \u2014 the keystone art stock certificate tying together physical currency, local El Segundo commerce, and Tezos FA2.",
       "file": "/assets/equity-hoydich-founders.webp",
-      "reverse_id": "back-twenty-year-promenade",
-      "aspect": "certificate"
+      "reverse": "back-twenty-year-promenade",
+      "aspect": "certificate",
+      "image": "/assets/equity-hoydich-founders.webp",
+      "orientation": "landscape",
+      "og_image": "/assets/og/equity-hoydich-founders.jpg"
     }
   ],
   "stickers": [

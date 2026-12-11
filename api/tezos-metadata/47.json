@@ -1,5 +1,5 @@
 {
-  "name": "Nouns Money \u00b7 The Man in the Red Noggles. \u00b7 MFH",
+  "name": "Nouns Money \u00b7 The Man in the Red Noggles. \u00b7 MH",
   "symbol": "NMONEY",
   "decimals": 0,
   "isBooleanAmount": false,
@@ -52,11 +52,11 @@
     },
     {
       "name": "Serial Prefix",
-      "value": "MFH-OGM-1984-03"
+      "value": "MH-OGM-1984-03"
     },
     {
       "name": "CC0 Noun Traits",
-      "value": "head-#107 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MFH"
+      "value": "head-#107 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MH"
     },
     {
       "name": "Sanctuary Reverse",

@@ -1,5 +1,5 @@
 {
-  "name": "Nouns Money \u00b7 Think Small. Print 100. \u00b7 DDB / MFH",
+  "name": "Nouns Money \u00b7 Think Small. Print 100. \u00b7 DDB / MH",
   "symbol": "NMONEY",
   "decimals": 0,
   "isBooleanAmount": false,
@@ -52,11 +52,11 @@
     },
     {
       "name": "Serial Prefix",
-      "value": "MFH-DDB-1984-01"
+      "value": "MH-DDB-1984-01"
     },
     {
       "name": "CC0 Noun Traits",
-      "value": "head-#33 \u00b7 glasses-#3 \u00b7 ogilvy-edition \u00b7 MFH"
+      "value": "head-#33 \u00b7 glasses-#3 \u00b7 ogilvy-edition \u00b7 MH"
     },
     {
       "name": "Sanctuary Reverse",

@@ -1,10 +1,10 @@
 {
-  "name": "Nouns Money \u00b7 Century Reserve \u00b7 Note #100 / 100 \u00b7 MFH",
+  "name": "Nouns Money \u00b7 Century Reserve \u00b7 Note #100 / 100 \u00b7 MH",
   "symbol": "NMONEY",
   "decimals": 0,
   "isBooleanAmount": false,
   "shouldPreferSymbol": false,
-  "description": "The 100th plate of the Nouns Money Century Archive \u2014 signed MFH for Morgan, El Segundo, and the future of human tender. \u2014 Paired Noggles-free sanctuary back: The Twenty-Year Promenade \u00b7 Twilight (MM-20YRS-FOREVER). not legal tender. just tender.",
+  "description": "The 100th plate of the Nouns Money Century Archive \u2014 signed MH for Morgan, El Segundo, and the future of human tender. \u2014 Paired Noggles-free sanctuary back: The Twenty-Year Promenade \u00b7 Twilight (MM-20YRS-FOREVER). not legal tender. just tender.",
   "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
   "creators": [
     "@nounsmoneyxyz",
@@ -52,11 +52,11 @@
     },
     {
       "name": "Serial Prefix",
-      "value": "MFH-CENTURY-100"
+      "value": "MH-CENTURY-100"
     },
     {
       "name": "CC0 Noun Traits",
-      "value": "head-#63 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MFH"
+      "value": "head-#63 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MH"
     },
     {
       "name": "Sanctuary Reverse",

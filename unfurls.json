@@ -1,6 +1,6 @@
 {
   "schema": "pointcast.unfurl-shrines/v2",
-  "count": 102,
+  "count": 126,
   "shrines": [
     {
       "slug": "nouns-money-court-reserve",
@@ -471,10 +471,10 @@
     {
       "slug": "note-ogilvy-think-small",
       "path": "/n/ogilvy-think-small",
-      "title": "Think Small. Print 100. \u00b7 DDB / MFH \u2014 Nouns Money",
+      "title": "Think Small. Print 100. \u00b7 DDB / MH \u2014 Nouns Money",
       "description": "Bill Bernbach's 1960s/80s DDB restraint meets 2027 currency: one crisp cotton note beats a thousand noisy tokens.",
       "image": "/assets/og/ogilvy-think-small.jpg",
-      "serial": "MFH-DDB-1984-01",
+      "serial": "MH-DDB-1984-01",
       "reverse": "back-first-light",
       "kind": "page"
     },
@@ -484,17 +484,17 @@
       "title": "At 0-0-2, The Loudest Noise Is Cotton. \u2014 Nouns Money",
       "description": "Inspired by David Ogilvy's Rolls-Royce headline: at 0-0-2, the loudest sound at the net is a freshly cut cotton note.",
       "image": "/assets/og/ogilvy-loudest-noise.jpg",
-      "serial": "MFH-OGM-1984-02",
+      "serial": "MH-OGM-1984-02",
       "reverse": "back-sovereign-vault-rotunda",
       "kind": "page"
     },
     {
       "slug": "note-ogilvy-red-noggles",
       "path": "/n/ogilvy-red-noggles",
-      "title": "The Man in the Red Noggles. \u00b7 MFH \u2014 Nouns Money",
+      "title": "The Man in the Red Noggles. \u00b7 MH \u2014 Nouns Money",
       "description": "A tribute to Ogilvy's Man in the Hathaway Shirt \u2014 unmistakable silhouette, zero explanation needed.",
       "image": "/assets/og/ogilvy-red-noggles.jpg",
-      "serial": "MFH-OGM-1984-03",
+      "serial": "MH-OGM-1984-03",
       "reverse": "back-elsegundo-watertower-dusk",
       "kind": "page"
     },
@@ -504,7 +504,7 @@
       "title": "Enjoy. Money \u00b7 Hoydich Enterprises \u2014 Nouns Money",
       "description": "Paper notes you scan to claim on Tezos, a public Ledger, and agent wallets that pay and earn Bot Notes.",
       "image": "/assets/og/ogilvy-enjoy-money.jpg",
-      "serial": "MFH-ENJOY-2027",
+      "serial": "MH-ENJOY-2027",
       "reverse": "back-coastal-pavilion",
       "kind": "page"
     },
@@ -514,7 +514,7 @@
       "title": "A Note Is Finished When You Name Who It's For. \u2014 Nouns Money",
       "description": "The core manifesto of Nouns Money: money becomes human the moment a pen writes a person's name on it.",
       "image": "/assets/og/ogilvy-named-tender.jpg",
-      "serial": "MFH-OGM-1984-05",
+      "serial": "MH-OGM-1984-05",
       "reverse": "back-twilight-rose-promenade",
       "kind": "page"
     },
@@ -524,7 +524,7 @@
       "title": "A Machine That Dispenses Kindness. \u2014 Nouns Money",
       "description": "A brushed-steel Main Street ATM that never charges an overdraft fee \u2014 only crisp dedicated art notes and thermal receipts.",
       "image": "/assets/og/ogilvy-main-st-machine.jpg",
-      "serial": "MFH-OGM-1984-06",
+      "serial": "MH-OGM-1984-06",
       "reverse": "back-elsegundo-watertower-dusk",
       "kind": "page"
     },
@@ -534,7 +534,7 @@
       "title": "Why Pour Ordinary When You Own the Table? \u2014 Nouns Money",
       "description": "1980s DDB Chivas Regal hospitality copy reimagined for local post-match tables, breweries, and neighborhood rounds.",
       "image": "/assets/og/ogilvy-chivas-pour.jpg",
-      "serial": "MFH-DDB-1984-07",
+      "serial": "MH-DDB-1984-07",
       "reverse": "back-mosaic-hop-conservatory",
       "kind": "page"
     },
@@ -544,7 +544,7 @@
       "title": "The Future of Money Fits in a Shirt Pocket. \u2014 Nouns Money",
       "description": "2027 sophistication: cryptographic provenance, AI agent discoverability, and a folded cotton note in your front pocket.",
       "image": "/assets/og/ogilvy-future-brief.jpg",
-      "serial": "MFH-OGM-2027-08",
+      "serial": "MH-OGM-2027-08",
       "reverse": "back-pointcast-shortwave-tower",
       "kind": "page"
     },
@@ -554,17 +554,17 @@
       "title": "Small Paper. Big Ideas. \u00b7 UES Currency Lab \u2014 Nouns Money",
       "description": "Direct from PointCast's University of El Segundo Currency Lab: four hands-on exercises in meaning and print.",
       "image": "/assets/og/ogilvy-small-paper.jpg",
-      "serial": "MFH-UES-2027-09",
+      "serial": "MH-UES-2027-09",
       "reverse": "back-dawn-roastery-courtyard",
       "kind": "page"
     },
     {
       "slug": "note-ogilvy-mfh-signature",
       "path": "/n/ogilvy-mfh-signature",
-      "title": "MFH \u00b7 Studio Proof 1984 \u2192 2027 \u2014 Nouns Money",
+      "title": "MH \u00b7 Studio Proof 1984 \u2192 2027 \u2014 Nouns Money",
       "description": "The director's colophon note: 1980s editorial advertising discipline fused with 2027 agentic publishing.",
       "image": "/assets/og/ogilvy-mfh-signature.jpg",
-      "serial": "MFH-STUDIO-2027",
+      "serial": "MH-STUDIO-2027",
       "reverse": "back-marine-sanctuary",
       "kind": "page"
     },
@@ -1011,11 +1011,251 @@
     {
       "slug": "note-future-century-100",
       "path": "/n/future-century-100",
-      "title": "Century Reserve \u00b7 Note #100 / 100 \u00b7 MFH \u2014 Nouns Money",
-      "description": "The 100th plate of the Nouns Money Century Archive \u2014 signed MFH for Morgan, El Segundo, and the future of human tender.",
+      "title": "Century Reserve \u00b7 Note #100 / 100 \u00b7 MH \u2014 Nouns Money",
+      "description": "The 100th plate of the Nouns Money Century Archive \u2014 signed MH for Morgan, El Segundo, and the future of human tender.",
       "image": "/assets/og/future-century-100.jpg",
-      "serial": "MFH-CENTURY-100",
+      "serial": "MH-CENTURY-100",
       "reverse": "back-twilight-rose-promenade",
+      "kind": "page"
+    },
+    {
+      "slug": "note-treasury-1-one-noun",
+      "path": "/n/treasury-1-one-noun",
+      "title": "Treasury Note \u00b7 $1 One Noun \u2014 Nouns Money",
+      "description": "Authentic US Dollar Crane & Co. cotton-rag geometry: red & blue pulp fibers, spirograph rosettes, 12-ES District Seal, and steel-engraved CC0 Noun #25.",
+      "image": "/assets/og/treasury-1-one-noun.jpg",
+      "serial": "ES 001012027 A",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-treasury-2-two-nouns",
+      "path": "/n/treasury-2-two-nouns",
+      "title": "Treasury Note \u00b7 $2 Two Nouns \u2014 Nouns Money",
+      "description": "Rare $2 denomination slate-blue reserve note with engraved Monticello-inspired lathe frame and lucky pocket-carry geometry.",
+      "image": "/assets/og/treasury-2-two-nouns.jpg",
+      "serial": "ES 001022027 B",
+      "reverse": "back-dawn-courtyard",
+      "kind": "page"
+    },
+    {
+      "slug": "note-treasury-5-five-nouns",
+      "path": "/n/treasury-5-five-nouns",
+      "title": "Treasury Note \u00b7 $5 Five Nouns \u2014 Nouns Money",
+      "description": "Copper-umber five-noun banknote printed on warm kraft cotton with woven guilloche corners and Smoky Hollow district mark.",
+      "image": "/assets/og/treasury-5-five-nouns.jpg",
+      "serial": "ES 001032027 C",
+      "reverse": "back-watertower-dusk",
+      "kind": "page"
+    },
+    {
+      "slug": "note-treasury-10-gold-cert",
+      "path": "/n/treasury-10-gold-cert",
+      "title": "1928 Gold Certificate \u00b7 $10 Ten Nouns \u2014 Nouns Money",
+      "description": "Homage to the 1928 US Gold Certificate \u2014 amber-gold treasury seal, charcoal intaglio engraving, and warm bullion parchment.",
+      "image": "/assets/og/treasury-10-gold-cert.jpg",
+      "serial": "ES 001042027 G",
+      "reverse": "back-sovereign-vault-rotunda",
+      "kind": "page"
+    },
+    {
+      "slug": "note-treasury-20-pacific-sage",
+      "path": "/n/treasury-20-pacific-sage",
+      "title": "Treasury Note \u00b7 $20 Twenty Nouns \u2014 Nouns Money",
+      "description": "The workhorse $20 ATM banknote \u2014 Swiss-inspired sage security tint, embedded vertical thread, and crisp Puloon cassette sizing.",
+      "image": "/assets/og/treasury-20-pacific-sage.jpg",
+      "serial": "ES 001052027 D",
+      "reverse": "back-marine-layer",
+      "kind": "page"
+    },
+    {
+      "slug": "note-treasury-50-sunset-crimson",
+      "path": "/n/treasury-50-sunset-crimson",
+      "title": "Treasury Note \u00b7 $50 Fifty Nouns \u2014 Nouns Money",
+      "description": "Crimson-plum fifty-noun reserve bill with multi-phase corner spirographs and dusk-rose cotton-rag paper.",
+      "image": "/assets/og/treasury-50-sunset-crimson.jpg",
+      "serial": "ES 001062027 E",
+      "reverse": "back-venice-drum-sunset",
+      "kind": "page"
+    },
+    {
+      "slug": "note-treasury-100-benji-intaglio",
+      "path": "/n/treasury-100-benji-intaglio",
+      "title": "Treasury Note \u00b7 $100 One Hundred Nouns \u2014 Nouns Money",
+      "description": "Flagship $100 banknote with iconic blue security ribbon, steel-engraved horizontal intaglio portrait oval, and 12-ES seal.",
+      "image": "/assets/og/treasury-100-benji-intaglio.jpg",
+      "serial": "ES 001072027 F",
+      "reverse": "back-catalinatrench",
+      "kind": "page"
+    },
+    {
+      "slug": "note-treasury-500-swiss-reserve",
+      "path": "/n/treasury-500-swiss-reserve",
+      "title": "Treasury Note \u00b7 $500 High Reserve \u2014 Nouns Money",
+      "description": "Euro-500 & Swiss Franc inspired violet-silver vault banknote for tournament jackpots and collector framing.",
+      "image": "/assets/og/treasury-500-swiss-reserve.jpg",
+      "serial": "ES 001082027 H",
+      "reverse": "back-joshua-tree-starvault",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es-blue-butterfly-coffee",
+      "path": "/n/es-blue-butterfly-coffee",
+      "title": "Blue Butterfly Coffee Co. \u00b7 351 Main St \u2014 Nouns Money",
+      "description": "23+ year Main Street mainstay named for the native El Segundo Blue Butterfly \u2014 neighborhood coffee tender that circulates between courts and counter.",
+      "image": "/assets/og/es-blue-butterfly-coffee.jpg",
+      "serial": "ESB-351-MAIN-01",
+      "reverse": "back-poppy-headlands",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es-smoky-hollow-roasters",
+      "path": "/n/es-smoky-hollow-roasters",
+      "title": "Smoky Hollow Roasters \u00b7 118 Sierra St \u2014 Nouns Money",
+      "description": "Industrial-courtyard craft roastery in Smoky Hollow \u2014 redeemable for small-batch whole beans, pour-overs, and work-session fuel.",
+      "image": "/assets/og/es-smoky-hollow-roasters.jpg",
+      "serial": "ESB-118-SIERRA-02",
+      "reverse": "back-watertower-dusk",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es-the-coffee-bar",
+      "path": "/n/es-the-coffee-bar",
+      "title": "The Coffee Bar \u00b7 520 Center St \u2014 Nouns Money",
+      "description": "Independent farm-to-cup neighborhood coffee house on Center Street \u2014 crisp sage scrip for flat whites, warm caneles, and Coffee 101 mornings.",
+      "image": "/assets/og/es-the-coffee-bar.jpg",
+      "serial": "ESB-520-CENTER-03",
+      "reverse": "back-dawn-courtyard",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es-brewing-taproom",
+      "path": "/n/es-brewing-taproom",
+      "title": "El Segundo Brewing Co. \u00b7 140 Main St \u2014 Nouns Money",
+      "description": "Award-winning Main Street craft taproom tender \u2014 pass a crisp hop-emerald note across the bar after Friday doubles.",
+      "image": "/assets/og/es-brewing-taproom.jpg",
+      "serial": "ESB-140-MAIN-04",
+      "reverse": "back-hop-conservatory",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es-five-point-five",
+      "path": "/n/es-five-point-five",
+      "title": "Five Point Five Brewing \u00b7 137 Nevada St \u2014 Nouns Money",
+      "description": "Named for El Segundo's exact 5.5 square miles \u2014 a 5.5-denomination local note for Food Truck Fridays, trivia nights, and patio pours.",
+      "image": "/assets/og/es-five-point-five.jpg",
+      "serial": "ESB-137-NEVADA-05",
+      "reverse": "back-marine-layer",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es-sugar-monkey-boardroom",
+      "path": "/n/es-sugar-monkey-boardroom",
+      "title": "Sugar Monkey & Boardroom \u00b7 Smoky Hollow \u2014 Nouns Money",
+      "description": "Community brewery & taproom scrip celebrating Smoky Hollow's playful social-club energy at Sugar Monkey & Boardroom.",
+      "image": "/assets/og/es-sugar-monkey-boardroom.jpg",
+      "serial": "ESB-339-IND-06",
+      "reverse": "back-echo-stage",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es-studio-antiques",
+      "path": "/n/es-studio-antiques",
+      "title": "Studio Antiques \u00b7 337 Richmond St \u2014 Nouns Money",
+      "description": "One block off Main on Richmond Street \u2014 sepia-burgundy collector scrip for vinyl crates, mid-century glass, and treasure hunting.",
+      "image": "/assets/og/es-studio-antiques.jpg",
+      "serial": "ESB-337-RICH-07",
+      "reverse": "back-vinyl-listening-alcove",
+      "kind": "page"
+    },
+    {
+      "slug": "note-es-esmoa-jame",
+      "path": "/n/es-esmoa-jame",
+      "title": "ESMoA & Jame Enoteca \u00b7 Main St Culture \u2014 Nouns Money",
+      "description": "A Main Street evening in one banknote \u2014 gallery curiosity at El Segundo Museum of Art followed by Californian-Italian pasta at Jame Enoteca.",
+      "image": "/assets/og/es-esmoa-jame.jpg",
+      "serial": "ESB-208-MAIN-08",
+      "reverse": "back-redwood-clearing",
+      "kind": "page"
+    },
+    {
+      "slug": "note-equity-neighborhood-patron",
+      "path": "/n/equity-neighborhood-patron",
+      "title": "Neighborhood Patronage Share \u00b7 Class A \u2014 Nouns Money",
+      "description": "Classic ABNCo orange-border stock certificate reimagined for 2027: customers buy a framable $100 art share that pays quarterly coffee, pint, and print dividends instead of loyalty points.",
+      "image": "/assets/og/equity-neighborhood-patron.jpg",
+      "serial": "ES-EQ-2027-001",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-equity-art-backed-treasury",
+      "path": "/n/equity-art-backed-treasury",
+      "title": "Art-Backed Treasury Certificate \u00b7 Steel Plate \u2014 Nouns Money",
+      "description": "Cobalt-blue ABNCo share sheet pairing physical museum-grade printmaking with cryptographic Tezos FA2 authenticity \u2014 the art stock certificate of tomorrow.",
+      "image": "/assets/og/equity-art-backed-treasury.jpg",
+      "serial": "ES-EQ-2027-002",
+      "reverse": "back-sovereign-vault-rotunda",
+      "kind": "page"
+    },
+    {
+      "slug": "note-equity-civic-55-bond",
+      "path": "/n/equity-civic-55-bond",
+      "title": "El Segundo 5.5 Sq. Mi. Civic Mural Bond \u2014 Nouns Money",
+      "description": "Forest-green municipal bond certificate showing how neighborhoods can crowdfund public joy with framable paper bonds and tangible seasonal perks.",
+      "image": "/assets/og/equity-civic-55-bond.jpg",
+      "serial": "ES-EQ-2027-003",
+      "reverse": "back-poppy-headlands",
+      "kind": "page"
+    },
+    {
+      "slug": "note-equity-main-st-coop",
+      "path": "/n/equity-main-st-coop",
+      "title": "Main Street Small Business Co-Op Share \u2014 Nouns Money",
+      "description": "Crimson ABNCo preferred stock designed for small business coalitions: turns regulars into proud card-carrying local stakeholders while bypassing credit-card processing drag.",
+      "image": "/assets/og/equity-main-st-coop.jpg",
+      "serial": "ES-EQ-2027-004",
+      "reverse": "back-hop-conservatory",
+      "kind": "page"
+    },
+    {
+      "slug": "note-equity-agent-microcorp",
+      "path": "/n/equity-agent-microcorp",
+      "title": "2027 Agent-Run Micro-Corp Equity Share \u2014 Nouns Money",
+      "description": "Royal-plum future equity certificate bridging physical 19th-century engraving with 2027 autonomous AI micro-corporations and PointCast Bot Money.",
+      "image": "/assets/og/equity-agent-microcorp.jpg",
+      "serial": "ES-EQ-2027-005",
+      "reverse": "back-shortwave-lattice",
+      "kind": "page"
+    },
+    {
+      "slug": "note-equity-perpetual-espresso",
+      "path": "/n/equity-perpetual-espresso",
+      "title": "Perpetual Espresso & Roastery Dividend \u2014 Nouns Money",
+      "description": "Antique-gold coffee roastery share certificate \u2014 how an independent cafe raises upfront equipment capital from regulars in exchange for framable, tradable bean dividends.",
+      "image": "/assets/og/equity-perpetual-espresso.jpg",
+      "serial": "ES-EQ-2027-006",
+      "reverse": "back-dawn-courtyard",
+      "kind": "page"
+    },
+    {
+      "slug": "note-equity-south-bay-solar",
+      "path": "/n/equity-south-bay-solar",
+      "title": "South Bay Solar & Court Lights Trust \u2014 Nouns Money",
+      "description": "Slate-teal infrastructure trust certificate uniting neighborhood solar microgrids with community pickleball court lighting.",
+      "image": "/assets/og/equity-south-bay-solar.jpg",
+      "serial": "ES-EQ-2027-007",
+      "reverse": "back-catalinatrench",
+      "kind": "page"
+    },
+    {
+      "slug": "note-equity-hoydich-founders",
+      "path": "/n/equity-hoydich-founders",
+      "title": "The Hoydich Press Founders' Certificate \u00b7 MH \u2014 Nouns Money",
+      "description": "Deep-burgundy Founders' Certificate signed MH \u2014 the keystone art stock certificate tying together physical currency, local El Segundo commerce, and Tezos FA2.",
+      "image": "/assets/og/equity-hoydich-founders.jpg",
+      "serial": "ES-EQ-2027-100",
+      "reverse": "back-twenty-year-promenade",
       "kind": "page"
     }
   ]

@@ -654,7 +654,10 @@ def main():
             "trait": f"head-#{h_i} · glasses-#{g_i} · guilloche-currency · MH",
             "story": story,
             "file": f"/assets/{nid}.webp",
-            "reverse_id": rev_id,
+            "image": f"/assets/{nid}.webp",
+            "og_image": f"/assets/og/{nid}.jpg",
+            "orientation": "landscape",
+            "reverse": rev_id,
             "aspect": "banknote",
         })
         meta = {
@@ -692,7 +695,10 @@ def main():
             "trait": f"head-#{h_i} · glasses-#{g_i} · abnco-stock-certificate · MH",
             "story": story,
             "file": f"/assets/{nid}.webp",
-            "reverse_id": rev_id,
+            "image": f"/assets/{nid}.webp",
+            "og_image": f"/assets/og/{nid}.jpg",
+            "orientation": "landscape",
+            "reverse": rev_id,
             "aspect": "certificate",
         })
         meta = {
