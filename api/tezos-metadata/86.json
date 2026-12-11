@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Froggos #1710 \u00b7 EVA-01 Pond Tribute",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Playable Tezos/objkt tribute to Froggos #1710 with EVA-01 Sync, clip capture, and Tez402 ribbits. \u2014 Paired Noggles-free sanctuary back: Catalina Kelp Forest Sunbeams (NM-2027-KELP-033). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/companion-froggos-1710",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/companion-froggos-1710.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/companion-froggos-1710.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-kelp-forest-cathedral.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/companion-froggos-1710.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-kelp-forest-cathedral.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/companion-froggos-1710.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "companions"
+    },
+    {
+      "name": "Art Units",
+      "value": "1710"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "CMP-FROG-1710"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-#89 \u00b7 glasses-#14 \u00b7 standard-edition \u00b7 MFH"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "Catalina Kelp Forest Sunbeams"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-KELP-033"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "companions"
+  ]
+}

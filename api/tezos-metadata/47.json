@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 The Man in the Red Noggles. \u00b7 MFH",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "A tribute to Ogilvy's Man in the Hathaway Shirt \u2014 unmistakable silhouette, zero explanation needed. \u2014 Paired Noggles-free sanctuary back: Coastal Water Tower & Evening Dunes (NM-2027-ES-TOWER). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/ogilvy-red-noggles",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/ogilvy-red-noggles.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/ogilvy-red-noggles.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-elsegundo-watertower-dusk.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/ogilvy-red-noggles.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-elsegundo-watertower-dusk.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/ogilvy-red-noggles.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "ogilvy_80s"
+    },
+    {
+      "name": "Art Units",
+      "value": "51"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "MFH-OGM-1984-03"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-#107 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MFH"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "Coastal Water Tower & Evening Dunes"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-ES-TOWER"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "ogilvy_80s"
+  ]
+}

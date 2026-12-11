@@ -663,14 +663,14 @@
       return "data:image/svg+xml;utf8," + encodeURIComponent(svg);
     }
 
-    // 5. ATM Cassettes & State
+    // 5. ATM Cassettes & State (All 100 Century Editions!)
     const CASSETTES = [
-      { id: "scrips", code: "CASSETTE A · 140 MAIN", name: "Mayberry IPA, Coffee & Vibes", filter: n => n.category === "scrips" },
-      { id: "moody", code: "CASSETTE B · AFTER HOURS", name: "For Morgan, Floyd '79 & Moody", filter: n => n.category === "dedication" || n.category === "moody" },
-      { id: "clubs", code: "CASSETTE C · SOUTH BAY", name: "El Segundo SMASH, PVTC & SBTC", filter: n => n.category === "clubs" },
-      { id: "core", code: "CASSETTE D · COURT 1–100", name: "Core 1–100 Court Reserve", filter: n => n.category === "core" },
-      { id: "bonds", code: "CASSETTE E · 9:16 BONDS", name: "Golden Slam & CAPA 2027", filter: n => n.category === "bonds" },
-      { id: "heavy", code: "CASSETTE F · CREWS & 10K", name: "Crews, Frontier AI & Bankrolls", filter: n => n.category === "worlds" || n.category === "bankroll" }
+      { id: "ogilvy", code: "CASSETTE A · 1984→2027 MFH", name: "Ogilvy/DDB & Century #100", filter: n => n.category === "ogilvy_80s" || n.category === "dedication" },
+      { id: "music", code: "CASSETTE B · MIDNIGHT QUEUE", name: "Frank Ocean, Floyd '79 & Moody", filter: n => n.category === "music_queue" || n.category === "moody" },
+      { id: "scrips", code: "CASSETTE C · 140 MAIN ST.", name: "Mayberry IPA, Coffee & Vibes", filter: n => n.category === "scrips" || n.category === "clubs" },
+      { id: "commons", code: "CASSETTE D · COMMONS & BARTER", name: "PointCast Commons & Global Barter", filter: n => n.category === "commons" || n.category === "barter" },
+      { id: "future", code: "CASSETTE E · FUTURE OF MONEY", name: "Bot Money, x402 & Companions", filter: n => n.category === "future_money" || n.category === "companions" },
+      { id: "courts", code: "CASSETTE F · COURTS & 10K", name: "1–100 Core, 9:16 Bonds & Bankrolls", filter: n => ["core", "bonds", "worlds", "bankroll"].includes(n.category) }
     ];
 
     let CATALOG = null;

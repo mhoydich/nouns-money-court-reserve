@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Microgrid \u00b7 Rooftop Solar Watt Scrip",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "From PointCast Commons: peer-to-peer neighborhood kilowatt credit when the afternoon sun peaks. \u2014 Paired Noggles-free sanctuary back: The Coastal Telemetry Array \u00b7 33.91\u00b0 N (NM-2027-ESC-534). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/commons-microgrid",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/commons-microgrid.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/commons-microgrid.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-deep-space-dish.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/commons-microgrid.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-deep-space-dish.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/commons-microgrid.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "commons"
+    },
+    {
+      "name": "Art Units",
+      "value": "10"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "CMN-GRID-005"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-#116 \u00b7 glasses-#20 \u00b7 standard-edition \u00b7 MFH"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Coastal Telemetry Array \u00b7 33.91\u00b0 N"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-ESC-534"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "commons"
+  ]
+}

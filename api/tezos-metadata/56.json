@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Carpool Note \u00b7 Shared Ride Tender",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "From PointCast Commons: drop on the dashboard for the driver taking the early morning South Bay run. \u2014 Paired Noggles-free sanctuary back: Pacific Headlands & Wild Poppy Bluff (NM-2027-CALIF-310). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/commons-carpool-note",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/commons-carpool-note.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/commons-carpool-note.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-california-poppy-coast.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/commons-carpool-note.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-california-poppy-coast.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/commons-carpool-note.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "commons"
+    },
+    {
+      "name": "Art Units",
+      "value": "5"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "CMN-CARPOOL-02"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-#203 \u00b7 glasses-#19 \u00b7 standard-edition \u00b7 MFH"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "Pacific Headlands & Wild Poppy Bluff"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-CALIF-310"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "commons"
+  ]
+}

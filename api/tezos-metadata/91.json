@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 HTTP 402 \u00b7 Payment Required Micro-Ticket",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "The 1997 HTTP status code finally awake in 2027: sub-cent API & content settlement without subscriptions. \u2014 Paired Noggles-free sanctuary back: The Coastal Telemetry Array \u00b7 33.91\u00b0 N (NM-2027-ESC-534). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/future-x402-micropay",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/future-x402-micropay.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/future-x402-micropay.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-deep-space-dish.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/future-x402-micropay.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-deep-space-dish.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/future-x402-micropay.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "future_money"
+    },
+    {
+      "name": "Art Units",
+      "value": "402"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "FUT-X402-HTTP"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-#29 \u00b7 glasses-#2 \u00b7 standard-edition \u00b7 MFH"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Coastal Telemetry Array \u00b7 33.91\u00b0 N"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-ESC-534"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "future_money"
+  ]
+}

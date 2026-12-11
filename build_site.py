@@ -140,6 +140,16 @@ CATALOG = {
     ]
 }
 
+CENTURY_MANIFEST = os.path.join(SITE_DIR, "scripts", "century_61_manifest.json")
+if os.path.exists(CENTURY_MANIFEST):
+    with open(CENTURY_MANIFEST) as cf:
+        extra_notes = json.load(cf)
+    existing_ids = {n["id"] for n in CATALOG["notes"]}
+    for en in extra_notes:
+        if en["id"] not in existing_ids:
+            CATALOG["notes"].append(en)
+    print(f"Merged Century 61 manifest -> Total catalog notes: {len(CATALOG['notes'])} | Reverses: {len(CATALOG['reverses'])}")
+
 with open(os.path.join(SITE_DIR, "catalog.json"), "w") as f:
     json.dump(CATALOG, f, indent=2)
 

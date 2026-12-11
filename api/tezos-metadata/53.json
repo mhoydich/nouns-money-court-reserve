@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Small Paper. Big Ideas. \u00b7 UES Currency Lab",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Direct from PointCast's University of El Segundo Currency Lab: four hands-on exercises in meaning and print. \u2014 Paired Noggles-free sanctuary back: The Seven O'Clock Pergola Courtyard (NM-2027-CAFE-700). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/ogilvy-small-paper",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/ogilvy-small-paper.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/ogilvy-small-paper.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-dawn-roastery-courtyard.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/ogilvy-small-paper.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-dawn-roastery-courtyard.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/ogilvy-small-paper.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "ogilvy_80s"
+    },
+    {
+      "name": "Art Units",
+      "value": "10"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "MFH-UES-2027-09"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-#68 \u00b7 glasses-#5 \u00b7 ogilvy-edition \u00b7 MFH"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Seven O'Clock Pergola Courtyard"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-CAFE-700"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "ogilvy_80s"
+  ]
+}

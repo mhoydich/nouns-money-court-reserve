@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Too Old to Rock 'n' Roll \u00b7 Bursting Out",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Live theatrical prog-folk energy from Bursting Out (1978) \u2014 too old to rock 'n' roll, too young to die. \u2014 Paired Noggles-free sanctuary back: The Midnight Soundstage \u00b7 Encore (NM-2027-STAGE-081). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/jethro-tull-bursting",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/jethro-tull-bursting.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/jethro-tull-bursting.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-echo-stage.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/jethro-tull-bursting.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-echo-stage.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/jethro-tull-bursting.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "music_queue"
+    },
+    {
+      "name": "Art Units",
+      "value": "78"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "JT-1978-BURSTING"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-#4 \u00b7 glasses-#15 \u00b7 standard-edition \u00b7 MFH"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Midnight Soundstage \u00b7 Encore"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-STAGE-081"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "music_queue"
+  ]
+}

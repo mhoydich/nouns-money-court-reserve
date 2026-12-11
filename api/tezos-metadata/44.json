@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Come Undone \u00b7 1993 Velvet Nocturne",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Who do you need, who do you love when you come undone \u2014 1993 silver-indigo velvet soundstage scrip. \u2014 Paired Noggles-free sanctuary back: The Midnight Hi-Fi Listening Alcove (NM-2027-HIFI-339). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/duran-duran-come-undone",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/duran-duran-come-undone.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/duran-duran-come-undone.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-vinyl-listening-alcove.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/duran-duran-come-undone.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-vinyl-listening-alcove.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/duran-duran-come-undone.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "music_queue"
+    },
+    {
+      "name": "Art Units",
+      "value": "93"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "DD-1993-UNDONE"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-#179 \u00b7 glasses-#14 \u00b7 standard-edition \u00b7 MFH"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Midnight Hi-Fi Listening Alcove"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-HIFI-339"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "music_queue"
+  ]
+}

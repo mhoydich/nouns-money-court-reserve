@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Game Library \u00b7 Board & Court Loaner",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "From PointCast Commons: borrow a paddle, chess clock, or tabletop game for the weekend. \u2014 Paired Noggles-free sanctuary back: Pacific Twilight Pavilion (NM-2027-ES-90245). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/commons-game-library",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/commons-game-library.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/commons-game-library.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-coastal-pavilion.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/commons-game-library.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-coastal-pavilion.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/commons-game-library.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "commons"
+    },
+    {
+      "name": "Art Units",
+      "value": "5"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "CMN-GAME-014"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-#55 \u00b7 glasses-#14 \u00b7 standard-edition \u00b7 MFH"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "Pacific Twilight Pavilion"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-ES-90245"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "commons"
+  ]
+}

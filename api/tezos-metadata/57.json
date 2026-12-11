@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Long Table \u00b7 Community Supper Scrip",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "From PointCast Commons: pull up a chair at the Long Table \u2014 bring bread, wine, or a good story. \u2014 Paired Noggles-free sanctuary back: The Seven O'Clock Pergola Courtyard (NM-2027-CAFE-700). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/commons-long-table",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/commons-long-table.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/commons-long-table.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-dawn-roastery-courtyard.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/commons-long-table.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-dawn-roastery-courtyard.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/commons-long-table.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "commons"
+    },
+    {
+      "name": "Art Units",
+      "value": "12"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "CMN-TABLE-003"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-#160 \u00b7 glasses-#13 \u00b7 standard-edition \u00b7 MFH"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Seven O'Clock Pergola Courtyard"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-CAFE-700"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "commons"
+  ]
+}

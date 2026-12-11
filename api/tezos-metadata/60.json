@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Moonbounce \u00b7 EME Radio Signal Note",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "From PointCast Commons: Earth-Moon-Earth amateur radio QSL card printed as a collectible nocturnal note. \u2014 Paired Noggles-free sanctuary back: The Shortwave Broadcast Lattice \u00b7 Dusk (NM-2027-CAST-0697). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/commons-moonbounce",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/commons-moonbounce.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/commons-moonbounce.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-pointcast-shortwave-tower.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/commons-moonbounce.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-pointcast-shortwave-tower.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/commons-moonbounce.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "commons"
+    },
+    {
+      "name": "Art Units",
+      "value": "24"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "CMN-EME-006"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-#128 \u00b7 glasses-#16 \u00b7 standard-edition \u00b7 MFH"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Shortwave Broadcast Lattice \u00b7 Dusk"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-CAST-0697"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "commons"
+  ]
+}

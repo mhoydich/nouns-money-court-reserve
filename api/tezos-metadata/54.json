@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 MFH \u00b7 Studio Proof 1984 \u2192 2027",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "The director's colophon note: 1980s editorial advertising discipline fused with 2027 agentic publishing. \u2014 Paired Noggles-free sanctuary back: The Marine Layer Sanctuary \u00b7 10:14 PM (NM-2027-SANCTUARY-014). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/ogilvy-mfh-signature",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/ogilvy-mfh-signature.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/ogilvy-mfh-signature.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-marine-sanctuary.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/ogilvy-mfh-signature.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-marine-sanctuary.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/ogilvy-mfh-signature.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "ogilvy_80s"
+    },
+    {
+      "name": "Art Units",
+      "value": "1984"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "MFH-STUDIO-2027"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-#171 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MFH"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Marine Layer Sanctuary \u00b7 10:14 PM"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-SANCTUARY-014"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "ogilvy_80s"
+  ]
+}

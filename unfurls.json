@@ -1,6 +1,6 @@
 {
   "schema": "pointcast.unfurl-shrines/v2",
-  "count": 41,
+  "count": 102,
   "shrines": [
     {
       "slug": "nouns-money-court-reserve",
@@ -406,6 +406,616 @@
       "image": "/assets/og/dink-1.jpg",
       "serial": "PB-001-10001A",
       "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-frank-ocean-skyline",
+      "path": "/n/frank-ocean-skyline",
+      "title": "Skyline To \u00b7 Blond Summer Haze \u2014 Nouns Money",
+      "description": "This is joy, this is summer \u2014 Blond (2016) morning beams over Pacific haze. From Mike's midnight queue.",
+      "image": "/assets/og/frank-ocean-skyline.jpg",
+      "serial": "FO-2016-SKYLINE",
+      "reverse": "back-venice-drum-sunset",
+      "kind": "page"
+    },
+    {
+      "slug": "note-jethro-tull-bursting",
+      "path": "/n/jethro-tull-bursting",
+      "title": "Too Old to Rock 'n' Roll \u00b7 Bursting Out \u2014 Nouns Money",
+      "description": "Live theatrical prog-folk energy from Bursting Out (1978) \u2014 too old to rock 'n' roll, too young to die.",
+      "image": "/assets/og/jethro-tull-bursting.jpg",
+      "serial": "JT-1978-BURSTING",
+      "reverse": "back-echo-stage",
+      "kind": "page"
+    },
+    {
+      "slug": "note-asia-roundabout",
+      "path": "/n/asia-roundabout",
+      "title": "Roundabout \u00b7 Live In The Mountains \u2014 Nouns Money",
+      "description": "Mountains come out of the sky and they stand there \u2014 live prog-rock bassline & alpine engraving.",
+      "image": "/assets/og/asia-roundabout.jpg",
+      "serial": "ASIA-1983-ROUND",
+      "reverse": "back-joshua-tree-starvault",
+      "kind": "page"
+    },
+    {
+      "slug": "note-cpr-wooden-ships",
+      "path": "/n/cpr-wooden-ships",
+      "title": "Wooden Ships \u00b7 Live at Cuesta College \u2014 Nouns Money",
+      "description": "Crosby, Pevar & Raymond live at Cuesta College \u2014 sailing free and easy on wooden ships across calm water.",
+      "image": "/assets/og/cpr-wooden-ships.jpg",
+      "serial": "CPR-1998-SHIPS",
+      "reverse": "back-uncharted-atoll",
+      "kind": "page"
+    },
+    {
+      "slug": "note-drake-laugh-now",
+      "path": "/n/drake-laugh-now",
+      "title": "Laugh Now Cry Later \u00b7 Court Bullion \u2014 Nouns Money",
+      "description": "Sometimes we laugh and sometimes we cry \u2014 24K nocturnal owl bullion for late-night doubles victories.",
+      "image": "/assets/og/drake-laugh-now.jpg",
+      "serial": "DRK-2020-LNCL",
+      "reverse": "back-sovereign-vault-rotunda",
+      "kind": "page"
+    },
+    {
+      "slug": "note-duran-duran-come-undone",
+      "path": "/n/duran-duran-come-undone",
+      "title": "Come Undone \u00b7 1993 Velvet Nocturne \u2014 Nouns Money",
+      "description": "Who do you need, who do you love when you come undone \u2014 1993 silver-indigo velvet soundstage scrip.",
+      "image": "/assets/og/duran-duran-come-undone.jpg",
+      "serial": "DD-1993-UNDONE",
+      "reverse": "back-vinyl-listening-alcove",
+      "kind": "page"
+    },
+    {
+      "slug": "note-ogilvy-think-small",
+      "path": "/n/ogilvy-think-small",
+      "title": "Think Small. Print 100. \u00b7 DDB / MFH \u2014 Nouns Money",
+      "description": "Bill Bernbach's 1960s/80s DDB restraint meets 2027 currency: one crisp cotton note beats a thousand noisy tokens.",
+      "image": "/assets/og/ogilvy-think-small.jpg",
+      "serial": "MFH-DDB-1984-01",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-ogilvy-loudest-noise",
+      "path": "/n/ogilvy-loudest-noise",
+      "title": "At 0-0-2, The Loudest Noise Is Cotton. \u2014 Nouns Money",
+      "description": "Inspired by David Ogilvy's Rolls-Royce headline: at 0-0-2, the loudest sound at the net is a freshly cut cotton note.",
+      "image": "/assets/og/ogilvy-loudest-noise.jpg",
+      "serial": "MFH-OGM-1984-02",
+      "reverse": "back-sovereign-vault-rotunda",
+      "kind": "page"
+    },
+    {
+      "slug": "note-ogilvy-red-noggles",
+      "path": "/n/ogilvy-red-noggles",
+      "title": "The Man in the Red Noggles. \u00b7 MFH \u2014 Nouns Money",
+      "description": "A tribute to Ogilvy's Man in the Hathaway Shirt \u2014 unmistakable silhouette, zero explanation needed.",
+      "image": "/assets/og/ogilvy-red-noggles.jpg",
+      "serial": "MFH-OGM-1984-03",
+      "reverse": "back-elsegundo-watertower-dusk",
+      "kind": "page"
+    },
+    {
+      "slug": "note-ogilvy-enjoy-money",
+      "path": "/n/ogilvy-enjoy-money",
+      "title": "Enjoy. Money \u00b7 Hoydich Enterprises \u2014 Nouns Money",
+      "description": "Paper notes you scan to claim on Tezos, a public Ledger, and agent wallets that pay and earn Bot Notes.",
+      "image": "/assets/og/ogilvy-enjoy-money.jpg",
+      "serial": "MFH-ENJOY-2027",
+      "reverse": "back-coastal-pavilion",
+      "kind": "page"
+    },
+    {
+      "slug": "note-ogilvy-named-tender",
+      "path": "/n/ogilvy-named-tender",
+      "title": "A Note Is Finished When You Name Who It's For. \u2014 Nouns Money",
+      "description": "The core manifesto of Nouns Money: money becomes human the moment a pen writes a person's name on it.",
+      "image": "/assets/og/ogilvy-named-tender.jpg",
+      "serial": "MFH-OGM-1984-05",
+      "reverse": "back-twilight-rose-promenade",
+      "kind": "page"
+    },
+    {
+      "slug": "note-ogilvy-main-st-machine",
+      "path": "/n/ogilvy-main-st-machine",
+      "title": "A Machine That Dispenses Kindness. \u2014 Nouns Money",
+      "description": "A brushed-steel Main Street ATM that never charges an overdraft fee \u2014 only crisp dedicated art notes and thermal receipts.",
+      "image": "/assets/og/ogilvy-main-st-machine.jpg",
+      "serial": "MFH-OGM-1984-06",
+      "reverse": "back-elsegundo-watertower-dusk",
+      "kind": "page"
+    },
+    {
+      "slug": "note-ogilvy-chivas-pour",
+      "path": "/n/ogilvy-chivas-pour",
+      "title": "Why Pour Ordinary When You Own the Table? \u2014 Nouns Money",
+      "description": "1980s DDB Chivas Regal hospitality copy reimagined for local post-match tables, breweries, and neighborhood rounds.",
+      "image": "/assets/og/ogilvy-chivas-pour.jpg",
+      "serial": "MFH-DDB-1984-07",
+      "reverse": "back-mosaic-hop-conservatory",
+      "kind": "page"
+    },
+    {
+      "slug": "note-ogilvy-future-brief",
+      "path": "/n/ogilvy-future-brief",
+      "title": "The Future of Money Fits in a Shirt Pocket. \u2014 Nouns Money",
+      "description": "2027 sophistication: cryptographic provenance, AI agent discoverability, and a folded cotton note in your front pocket.",
+      "image": "/assets/og/ogilvy-future-brief.jpg",
+      "serial": "MFH-OGM-2027-08",
+      "reverse": "back-pointcast-shortwave-tower",
+      "kind": "page"
+    },
+    {
+      "slug": "note-ogilvy-small-paper",
+      "path": "/n/ogilvy-small-paper",
+      "title": "Small Paper. Big Ideas. \u00b7 UES Currency Lab \u2014 Nouns Money",
+      "description": "Direct from PointCast's University of El Segundo Currency Lab: four hands-on exercises in meaning and print.",
+      "image": "/assets/og/ogilvy-small-paper.jpg",
+      "serial": "MFH-UES-2027-09",
+      "reverse": "back-dawn-roastery-courtyard",
+      "kind": "page"
+    },
+    {
+      "slug": "note-ogilvy-mfh-signature",
+      "path": "/n/ogilvy-mfh-signature",
+      "title": "MFH \u00b7 Studio Proof 1984 \u2192 2027 \u2014 Nouns Money",
+      "description": "The director's colophon note: 1980s editorial advertising discipline fused with 2027 agentic publishing.",
+      "image": "/assets/og/ogilvy-mfh-signature.jpg",
+      "serial": "MFH-STUDIO-2027",
+      "reverse": "back-marine-sanctuary",
+      "kind": "page"
+    },
+    {
+      "slug": "note-commons-porch-note",
+      "path": "/n/commons-porch-note",
+      "title": "Porch Note \u00b7 Neighborhood Favor Scrip \u2014 Nouns Money",
+      "description": "From PointCast Commons: leave a Porch Note when watering a neighbor's plants or taking in the bins.",
+      "image": "/assets/og/commons-porch-note.jpg",
+      "serial": "CMN-PORCH-001",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-commons-carpool-note",
+      "path": "/n/commons-carpool-note",
+      "title": "Carpool Note \u00b7 Shared Ride Tender \u2014 Nouns Money",
+      "description": "From PointCast Commons: drop on the dashboard for the driver taking the early morning South Bay run.",
+      "image": "/assets/og/commons-carpool-note.jpg",
+      "serial": "CMN-CARPOOL-02",
+      "reverse": "back-california-poppy-coast",
+      "kind": "page"
+    },
+    {
+      "slug": "note-commons-long-table",
+      "path": "/n/commons-long-table",
+      "title": "Long Table \u00b7 Community Supper Scrip \u2014 Nouns Money",
+      "description": "From PointCast Commons: pull up a chair at the Long Table \u2014 bring bread, wine, or a good story.",
+      "image": "/assets/og/commons-long-table.jpg",
+      "serial": "CMN-TABLE-003",
+      "reverse": "back-dawn-roastery-courtyard",
+      "kind": "page"
+    },
+    {
+      "slug": "note-commons-little-library",
+      "path": "/n/commons-little-library",
+      "title": "Little Library \u00b7 Borrowed Book Token \u2014 Nouns Money",
+      "description": "From PointCast Commons: tuck inside a paperback left in a sidewalk Little Free Library.",
+      "image": "/assets/og/commons-little-library.jpg",
+      "serial": "CMN-BOOK-004",
+      "reverse": "back-eucalyptus-canyon",
+      "kind": "page"
+    },
+    {
+      "slug": "note-commons-microgrid",
+      "path": "/n/commons-microgrid",
+      "title": "Microgrid \u00b7 Rooftop Solar Watt Scrip \u2014 Nouns Money",
+      "description": "From PointCast Commons: peer-to-peer neighborhood kilowatt credit when the afternoon sun peaks.",
+      "image": "/assets/og/commons-microgrid.jpg",
+      "serial": "CMN-GRID-005",
+      "reverse": "back-deep-space-dish",
+      "kind": "page"
+    },
+    {
+      "slug": "note-commons-moonbounce",
+      "path": "/n/commons-moonbounce",
+      "title": "Moonbounce \u00b7 EME Radio Signal Note \u2014 Nouns Money",
+      "description": "From PointCast Commons: Earth-Moon-Earth amateur radio QSL card printed as a collectible nocturnal note.",
+      "image": "/assets/og/commons-moonbounce.jpg",
+      "serial": "CMN-EME-006",
+      "reverse": "back-pointcast-shortwave-tower",
+      "kind": "page"
+    },
+    {
+      "slug": "note-commons-ink-relay",
+      "path": "/n/commons-ink-relay",
+      "title": "Ink Relay \u00b7 Risograph & Zine Press \u2014 Nouns Money",
+      "description": "From PointCast Commons: credit for one risograph master drum pass or neighborhood zine run.",
+      "image": "/assets/og/commons-ink-relay.jpg",
+      "serial": "CMN-RISO-007",
+      "reverse": "back-coastal-pavilion",
+      "kind": "page"
+    },
+    {
+      "slug": "note-commons-screening-room",
+      "path": "/n/commons-screening-room",
+      "title": "Screening Room \u00b7 Backyard 35mm Pass \u2014 Nouns Money",
+      "description": "From PointCast Commons: admit two to the backyard projector & 35mm neighborhood movie night.",
+      "image": "/assets/og/commons-screening-room.jpg",
+      "serial": "CMN-FILM-008",
+      "reverse": "back-echo-stage",
+      "kind": "page"
+    },
+    {
+      "slug": "note-commons-spin-cycle",
+      "path": "/n/commons-spin-cycle",
+      "title": "Spin Cycle \u00b7 Shared Laundry Quarter \u2014 Nouns Money",
+      "description": "From PointCast Commons: four crisp units for the neighborhood wash-and-fold or shared utility room.",
+      "image": "/assets/og/commons-spin-cycle.jpg",
+      "serial": "CMN-SPIN-009",
+      "reverse": "back-kelp-forest-cathedral",
+      "kind": "page"
+    },
+    {
+      "slug": "note-commons-cookie-jar",
+      "path": "/n/commons-cookie-jar",
+      "title": "Cookie Jar \u00b7 Kitchen Counter Honor Box \u2014 Nouns Money",
+      "description": "From PointCast Commons: the honor-system kitchen jar for fresh-baked batches and studio snacks.",
+      "image": "/assets/og/commons-cookie-jar.jpg",
+      "serial": "CMN-JAR-010",
+      "reverse": "back-dawn-roastery-courtyard",
+      "kind": "page"
+    },
+    {
+      "slug": "note-commons-ring-network",
+      "path": "/n/commons-ring-network",
+      "title": "Ring Network \u00b7 Mesh Relay Token \u2014 Nouns Money",
+      "description": "From PointCast Commons: token-ring neighborhood Wi-Fi & LoRa mesh relay voucher.",
+      "image": "/assets/og/commons-ring-network.jpg",
+      "serial": "CMN-RING-011",
+      "reverse": "back-deep-space-dish",
+      "kind": "page"
+    },
+    {
+      "slug": "note-commons-planet-node",
+      "path": "/n/commons-planet-node",
+      "title": "Planet Node \u00b7 Civic Archive Mirror \u2014 Nouns Money",
+      "description": "From PointCast Commons: thank-you note for anyone pinning public CC0 art and civic archives.",
+      "image": "/assets/og/commons-planet-node.jpg",
+      "serial": "CMN-NODE-012",
+      "reverse": "back-tidal-bathymetry",
+      "kind": "page"
+    },
+    {
+      "slug": "note-commons-desk-day",
+      "path": "/n/commons-desk-day",
+      "title": "Desk Day \u00b7 Studio Co-Working Pass \u2014 Nouns Money",
+      "description": "From PointCast Commons: good for one quiet desk day, espresso pour, and whiteboard session.",
+      "image": "/assets/og/commons-desk-day.jpg",
+      "serial": "CMN-DESK-013",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-commons-game-library",
+      "path": "/n/commons-game-library",
+      "title": "Game Library \u00b7 Board & Court Loaner \u2014 Nouns Money",
+      "description": "From PointCast Commons: borrow a paddle, chess clock, or tabletop game for the weekend.",
+      "image": "/assets/og/commons-game-library.jpg",
+      "serial": "CMN-GAME-014",
+      "reverse": "back-coastal-pavilion",
+      "kind": "page"
+    },
+    {
+      "slug": "note-barter-amole-salt",
+      "path": "/n/barter-amole-salt",
+      "title": "Amole Bar \u00b7 Ethiopian Salt Currency \u2014 Nouns Money",
+      "description": "From PointCast Global Barter: historic highland salt bars \u2014 edible, divisible, and universally prized.",
+      "image": "/assets/og/barter-amole-salt.jpg",
+      "serial": "BRT-AMOLE-001",
+      "reverse": "back-joshua-tree-starvault",
+      "kind": "page"
+    },
+    {
+      "slug": "note-barter-dilmun-pearl",
+      "path": "/n/barter-dilmun-pearl",
+      "title": "Dilmun Pearl \u00b7 Gulf Maritime Trade \u2014 Nouns Money",
+      "description": "From PointCast Global Barter: ancient Dilmun oyster pearl weights connecting sea harbors across millennia.",
+      "image": "/assets/og/barter-dilmun-pearl.jpg",
+      "serial": "BRT-PEARL-002",
+      "reverse": "back-kelp-forest-cathedral",
+      "kind": "page"
+    },
+    {
+      "slug": "note-barter-copper-deben",
+      "path": "/n/barter-copper-deben",
+      "title": "Copper Deben \u00b7 91-Gram Ledger Unit \u2014 Nouns Money",
+      "description": "From PointCast Global Barter: Old Kingdom unit of account \u2014 goods priced in copper weight without metal changing hands.",
+      "image": "/assets/og/barter-copper-deben.jpg",
+      "serial": "BRT-DEBEN-003",
+      "reverse": "back-sovereign-vault-rotunda",
+      "kind": "page"
+    },
+    {
+      "slug": "note-barter-grain-de-sel",
+      "path": "/n/barter-grain-de-sel",
+      "title": "Grain de Sel \u00b7 Breton Sea Salt Note \u2014 Nouns Money",
+      "description": "From PointCast Global Barter: Atlantic tidal marsh salt harvest scrip \u2014 a pinch of flavor and critique.",
+      "image": "/assets/og/barter-grain-de-sel.jpg",
+      "serial": "BRT-SEL-004",
+      "reverse": "back-tidal-bathymetry",
+      "kind": "page"
+    },
+    {
+      "slug": "note-barter-brighton-seed",
+      "path": "/n/barter-brighton-seed",
+      "title": "Brighton Seed \u00b7 Heirloom Packet Note \u2014 Nouns Money",
+      "description": "From PointCast Global Barter: heirloom seed swap voucher \u2014 plant today, repay in next autumn's harvest.",
+      "image": "/assets/og/barter-brighton-seed.jpg",
+      "serial": "BRT-SEED-005",
+      "reverse": "back-california-poppy-coast",
+      "kind": "page"
+    },
+    {
+      "slug": "note-barter-okaz-verse",
+      "path": "/n/barter-okaz-verse",
+      "title": "Okaz Verse \u00b7 Poetic Market Scrip \u2014 Nouns Money",
+      "description": "From PointCast Global Barter: inspired by Souk Okaz where poets traded verses alongside silk and spice.",
+      "image": "/assets/og/barter-okaz-verse.jpg",
+      "serial": "BRT-OKAZ-006",
+      "reverse": "back-vinyl-listening-alcove",
+      "kind": "page"
+    },
+    {
+      "slug": "note-barter-nnoboa-turn",
+      "path": "/n/barter-nnoboa-turn",
+      "title": "Nnoboa Turn \u00b7 Mutual Harvest Day \u2014 Nouns Money",
+      "description": "From PointCast Global Barter: Akan mutual-aid harvest rotation \u2014 we clear your field today, mine tomorrow.",
+      "image": "/assets/og/barter-nnoboa-turn.jpg",
+      "serial": "BRT-NNOBOA-07",
+      "reverse": "back-redwood-amphitheater",
+      "kind": "page"
+    },
+    {
+      "slug": "note-barter-coastal-voucher",
+      "path": "/n/barter-coastal-voucher",
+      "title": "Coastal Voucher \u00b7 Tide-Line Exchange \u2014 Nouns Money",
+      "description": "From PointCast Global Barter: beach-town trade voucher connecting surfboards, coffee, and court time.",
+      "image": "/assets/og/barter-coastal-voucher.jpg",
+      "serial": "BRT-COAST-008",
+      "reverse": "back-coastal-pavilion",
+      "kind": "page"
+    },
+    {
+      "slug": "note-barter-dhofar-resin",
+      "path": "/n/barter-dhofar-resin",
+      "title": "Dhofar Resin \u00b7 Frankincense Trail \u2014 Nouns Money",
+      "description": "From PointCast Global Barter: sacred aromatic resin trade along the monsoon coast.",
+      "image": "/assets/og/barter-dhofar-resin.jpg",
+      "serial": "BRT-RESIN-009",
+      "reverse": "back-eucalyptus-canyon",
+      "kind": "page"
+    },
+    {
+      "slug": "note-barter-caring-ticket",
+      "path": "/n/barter-caring-ticket",
+      "title": "Caring Ticket \u00b7 Fureai Kippu Timebank \u2014 Nouns Money",
+      "description": "From PointCast Global Barter: Japan's Fureai Kippu caring-hour timebank \u2014 one hour of care banked for family.",
+      "image": "/assets/og/barter-caring-ticket.jpg",
+      "serial": "BRT-CARE-010",
+      "reverse": "back-twilight-rose-promenade",
+      "kind": "page"
+    },
+    {
+      "slug": "note-almanac-quadrantids",
+      "path": "/n/almanac-quadrantids",
+      "title": "Quadrantids \u00b7 Week 01 Meteor Scrip \u2014 Nouns Money",
+      "description": "Week 01 of the PointCast South Bay Almanac: January pre-dawn meteor shower above the El Segundo bluffs.",
+      "image": "/assets/og/almanac-quadrantids.jpg",
+      "serial": "ALM-WK01-QUAD",
+      "reverse": "back-deep-space-dish",
+      "kind": "page"
+    },
+    {
+      "slug": "note-almanac-grunion-run",
+      "path": "/n/almanac-grunion-run",
+      "title": "Grunion Run \u00b7 High-Tide Midnight Silver \u2014 Nouns Money",
+      "description": "Spring full-moon grunion run on Dockweiler & El Porto sand \u2014 silver flashes in the midnight surf.",
+      "image": "/assets/og/almanac-grunion-run.jpg",
+      "serial": "ALM-WK14-GRUN",
+      "reverse": "back-venice-drum-sunset",
+      "kind": "page"
+    },
+    {
+      "slug": "note-almanac-king-tide",
+      "path": "/n/almanac-king-tide",
+      "title": "King Tide \u00b7 Perigean Spring Swell \u2014 Nouns Money",
+      "description": "Winter King Tide exposing the deepest South Bay tide pools and pushing surf to the berm.",
+      "image": "/assets/og/almanac-king-tide.jpg",
+      "serial": "ALM-WK47-KING",
+      "reverse": "back-tidal-bathymetry",
+      "kind": "page"
+    },
+    {
+      "slug": "note-almanac-blue-butterfly",
+      "path": "/n/almanac-blue-butterfly",
+      "title": "El Segundo Blue \u00b7 Dune Buckwheat Note \u2014 Nouns Money",
+      "description": "Honoring Euphilotes battoides allyni \u2014 the native El Segundo blue butterfly and coastal seacliff buckwheat.",
+      "image": "/assets/og/almanac-blue-butterfly.jpg",
+      "serial": "ALM-WK28-BLUE",
+      "reverse": "back-elsegundo-watertower-dusk",
+      "kind": "page"
+    },
+    {
+      "slug": "note-almanac-christmas-bird",
+      "path": "/n/almanac-christmas-bird",
+      "title": "Christmas Bird Count \u00b7 Week 52 Census \u2014 Nouns Money",
+      "description": "Week 52 of the PointCast South Bay Almanac: binoculars, dawn coffee, and citizen ornithology.",
+      "image": "/assets/og/almanac-christmas-bird.jpg",
+      "serial": "ALM-WK52-BIRD",
+      "reverse": "back-eucalyptus-canyon",
+      "kind": "page"
+    },
+    {
+      "slug": "note-companion-officenoun",
+      "path": "/n/companion-officenoun",
+      "title": "OfficeNoun \u00b7 Daybook Desk Companion \u2014 Nouns Money",
+      "description": "A Noun keeps a daybook at the office \u2014 companion note for mhoydich/officenoun & familiar-mcp.",
+      "image": "/assets/og/companion-officenoun.jpg",
+      "serial": "CMP-OFFICE-01",
+      "reverse": "back-dawn-roastery-courtyard",
+      "kind": "page"
+    },
+    {
+      "slug": "note-companion-digital-fireplace",
+      "path": "/n/companion-digital-fireplace",
+      "title": "Digital Fireplace \u00b7 Good Feels Hearth \u2014 Nouns Money",
+      "description": "34 embeddable pixel-art digital fireplaces + MCP server, brought to you by Good Feels.",
+      "image": "/assets/og/companion-digital-fireplace.jpg",
+      "serial": "CMP-HEARTH-34",
+      "reverse": "back-vinyl-listening-alcove",
+      "kind": "page"
+    },
+    {
+      "slug": "note-companion-froggos-1710",
+      "path": "/n/companion-froggos-1710",
+      "title": "Froggos #1710 \u00b7 EVA-01 Pond Tribute \u2014 Nouns Money",
+      "description": "Playable Tezos/objkt tribute to Froggos #1710 with EVA-01 Sync, clip capture, and Tez402 ribbits.",
+      "image": "/assets/og/companion-froggos-1710.jpg",
+      "serial": "CMP-FROG-1710",
+      "reverse": "back-kelp-forest-cathedral",
+      "kind": "page"
+    },
+    {
+      "slug": "note-companion-thas-her",
+      "path": "/n/companion-thas-her",
+      "title": "THAS HER \u00b7 Ladies Pickleball Zine Scrip \u2014 Nouns Money",
+      "description": "Riso Thrasher-parody ladies pickleball zine (thasher.xyz) with Tezos self-rating passport.",
+      "image": "/assets/og/companion-thas-her.jpg",
+      "serial": "CMP-THASHER",
+      "reverse": "back-coastal-pavilion",
+      "kind": "page"
+    },
+    {
+      "slug": "note-companion-tez-drum",
+      "path": "/n/companion-tez-drum",
+      "title": "DRUM \u00b7 Venice Drum Circle FA2 Faucet \u2014 Nouns Money",
+      "description": "The fungible Tezos FA2 you earn by drumming (KT1P2F1...hhME) \u2014 a run of taps settles as one mint.",
+      "image": "/assets/og/companion-tez-drum.jpg",
+      "serial": "CMP-DRUM-808",
+      "reverse": "back-venice-drum-sunset",
+      "kind": "page"
+    },
+    {
+      "slug": "note-companion-tez-susu",
+      "path": "/n/companion-tez-susu",
+      "title": "SUSU \u00b7 Net-Zero Savings Circle & Fountain \u2014 Nouns Money",
+      "description": "From tez-experiments #08: ROSCA/tanda savings circle + 1-tez wishing fountain on Tezos.",
+      "image": "/assets/og/companion-tez-susu.jpg",
+      "serial": "CMP-SUSU-008",
+      "reverse": "back-sovereign-vault-rotunda",
+      "kind": "page"
+    },
+    {
+      "slug": "note-future-bot-money",
+      "path": "/n/future-bot-money",
+      "title": "Bot Money \u00b7 Internet Money for the Rest of Us \u2014 Nouns Money",
+      "description": "From pointcast.xyz/bot-money: make one useful thing, let people and their AI assistants find it and pay fairly.",
+      "image": "/assets/og/future-bot-money.jpg",
+      "serial": "FUT-BOT-2027",
+      "reverse": "back-pointcast-shortwave-tower",
+      "kind": "page"
+    },
+    {
+      "slug": "note-future-x402-micropay",
+      "path": "/n/future-x402-micropay",
+      "title": "HTTP 402 \u00b7 Payment Required Micro-Ticket \u2014 Nouns Money",
+      "description": "The 1997 HTTP status code finally awake in 2027: sub-cent API & content settlement without subscriptions.",
+      "image": "/assets/og/future-x402-micropay.jpg",
+      "serial": "FUT-X402-HTTP",
+      "reverse": "back-deep-space-dish",
+      "kind": "page"
+    },
+    {
+      "slug": "note-future-compute-reservoir",
+      "path": "/n/future-compute-reservoir",
+      "title": "The Reservoir \u00b7 Club Compute Susu Note \u2014 Nouns Money",
+      "description": "From tez-reservoir (KT1CRqD...MxTT): a local club pools dues into shared AI API credits & GPU compute.",
+      "image": "/assets/og/future-compute-reservoir.jpg",
+      "serial": "FUT-GPU-2027",
+      "reverse": "back-deep-space-dish",
+      "kind": "page"
+    },
+    {
+      "slug": "note-future-solar-kwh",
+      "path": "/n/future-solar-kwh",
+      "title": "Helios Kilowatt \u00b7 2030 Clean Energy Note \u2014 Nouns Money",
+      "description": "When intelligence and desalination become energy-bound, a crisp kilowatt-hour is the cleanest unit of account.",
+      "image": "/assets/og/future-solar-kwh.jpg",
+      "serial": "FUT-KWH-2030",
+      "reverse": "back-first-light",
+      "kind": "page"
+    },
+    {
+      "slug": "note-future-fresh-water",
+      "path": "/n/future-fresh-water",
+      "title": "Catalina Drop \u00b7 Pure Water Reserve \u2014 Nouns Money",
+      "description": "Fresh water as sacred civic commons \u2014 engraved with coastal fog harvesters and subtidal kelp currents.",
+      "image": "/assets/og/future-fresh-water.jpg",
+      "serial": "FUT-H2O-2032",
+      "reverse": "back-kelp-forest-cathedral",
+      "kind": "page"
+    },
+    {
+      "slug": "note-future-quiet-hour",
+      "path": "/n/future-quiet-hour",
+      "title": "One Quiet Hour \u00b7 Uninterrupted Attention \u2014 Nouns Money",
+      "description": "In an economy of infinite synthetic noise, sixty uninterrupted minutes of human presence is the scarcest asset.",
+      "image": "/assets/og/future-quiet-hour.jpg",
+      "serial": "FUT-QUIET-60",
+      "reverse": "back-redwood-amphitheater",
+      "kind": "page"
+    },
+    {
+      "slug": "note-future-agent-tip",
+      "path": "/n/future-agent-tip",
+      "title": "Agent Tip \u00b7 Verified MCP Helper Voucher \u2014 Nouns Money",
+      "description": "A tip jar for helpful AI agents & toolsmiths \u2014 verifiable over OAuth 2.1 MCP and settled on Tezos.",
+      "image": "/assets/og/future-agent-tip.jpg",
+      "serial": "FUT-MCP-TIP5",
+      "reverse": "back-pointcast-shortwave-tower",
+      "kind": "page"
+    },
+    {
+      "slug": "note-future-passkey-bearer",
+      "path": "/n/future-passkey-bearer",
+      "title": "Passkey Bearer \u00b7 Hardware Biometric Note \u2014 Nouns Money",
+      "description": "Zero seed phrases to lose: FaceID / WebAuthn passkeys + Kukai DirectAuth paired with physical cotton backup.",
+      "image": "/assets/og/future-passkey-bearer.jpg",
+      "serial": "FUT-P256-KEY",
+      "reverse": "back-sovereign-vault-rotunda",
+      "kind": "page"
+    },
+    {
+      "slug": "note-future-neighborhood-trust",
+      "path": "/n/future-neighborhood-trust",
+      "title": "El Segundo Trust \u00b7 Local Velocity Scrip \u2014 Nouns Money",
+      "description": "Local money that circulates seven times down Main Street before ever leaving zip code 90245.",
+      "image": "/assets/og/future-neighborhood-trust.jpg",
+      "serial": "FUT-TRUST-ES",
+      "reverse": "back-elsegundo-watertower-dusk",
+      "kind": "page"
+    },
+    {
+      "slug": "note-future-century-100",
+      "path": "/n/future-century-100",
+      "title": "Century Reserve \u00b7 Note #100 / 100 \u00b7 MFH \u2014 Nouns Money",
+      "description": "The 100th plate of the Nouns Money Century Archive \u2014 signed MFH for Morgan, El Segundo, and the future of human tender.",
+      "image": "/assets/og/future-century-100.jpg",
+      "serial": "MFH-CENTURY-100",
+      "reverse": "back-twilight-rose-promenade",
       "kind": "page"
     }
   ]

@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 Enjoy. Money \u00b7 Hoydich Enterprises",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "Paper notes you scan to claim on Tezos, a public Ledger, and agent wallets that pay and earn Bot Notes. \u2014 Paired Noggles-free sanctuary back: Pacific Twilight Pavilion (NM-2027-ES-90245). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/ogilvy-enjoy-money",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/ogilvy-enjoy-money.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/ogilvy-enjoy-money.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-coastal-pavilion.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/ogilvy-enjoy-money.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-coastal-pavilion.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/ogilvy-enjoy-money.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "ogilvy_80s"
+    },
+    {
+      "name": "Art Units",
+      "value": "27"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "MFH-ENJOY-2027"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-#192 \u00b7 glasses-#15 \u00b7 ogilvy-edition \u00b7 MFH"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "Pacific Twilight Pavilion"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-ES-90245"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "ogilvy_80s"
+  ]
+}

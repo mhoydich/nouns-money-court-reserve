@@ -1,0 +1,82 @@
+{
+  "name": "Nouns Money \u00b7 SUSU \u00b7 Net-Zero Savings Circle & Fountain",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "isBooleanAmount": false,
+  "shouldPreferSymbol": false,
+  "description": "From tez-experiments #08: ROSCA/tanda savings circle + 1-tez wishing fountain on Tezos. \u2014 Paired Noggles-free sanctuary back: The Rotunda of Quiet Promises (NM-2027-TREAS-5000). not legal tender. just tender.",
+  "minter": "tz2FjJhB1gb9Xc2qNB7QgFkdBZkGCCRMxdFw",
+  "creators": [
+    "@nounsmoneyxyz",
+    "mhoydich"
+  ],
+  "rights": "CC0-1.0 (Public Domain)",
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/n/companion-tez-susu",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/companion-tez-susu.webp",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/companion-tez-susu.jpg",
+  "reverseUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-sovereign-vault-rotunda.webp",
+  "formats": [
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/companion-tez-susu.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/back-sovereign-vault-rotunda.webp",
+      "mimeType": "image/webp",
+      "dimensions": {
+        "value": "1280x720",
+        "unit": "px"
+      }
+    },
+    {
+      "uri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/companion-tez-susu.jpg",
+      "mimeType": "image/jpeg",
+      "dimensions": {
+        "value": "1200x630",
+        "unit": "px"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Category",
+      "value": "companions"
+    },
+    {
+      "name": "Art Units",
+      "value": "100"
+    },
+    {
+      "name": "Serial Prefix",
+      "value": "CMP-SUSU-008"
+    },
+    {
+      "name": "CC0 Noun Traits",
+      "value": "head-#154 \u00b7 glasses-#11 \u00b7 standard-edition \u00b7 MFH"
+    },
+    {
+      "name": "Sanctuary Reverse",
+      "value": "The Rotunda of Quiet Promises"
+    },
+    {
+      "name": "Reverse Serial",
+      "value": "NM-2027-TREAS-5000"
+    },
+    {
+      "name": "ATM Cassette Spec",
+      "value": "156.0 x 66.3 mm (Puloon LCDM / Hyosung CDU)"
+    }
+  ],
+  "tags": [
+    "nouns-money",
+    "cc0",
+    "pickleball",
+    "el-segundo",
+    "pointcast",
+    "companions"
+  ]
+}
