@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #179/200 \u00b7 El Segundo Water Tower",
+  "description": "Standing watch over El Segundo's 5.5 square miles \u2014 an unmistakable dusk landmark from every court in town. (5.5 SQUARE MILES \u2014 Tier: VAULT)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-water-tower.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-water-tower.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-water-tower.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#179 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "5.5 SQUARE MILES"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "VAULT"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #181/200 \u00b7 Smoky Hollow District",
+  "description": "Historic brick warehouses reborn as El Segundo's maker, roastery, and hard-tech creative quarter. (SIERRA & ARENA ST \u2014 Tier: VAULT)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-smoky-hollow-alleys.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-smoky-hollow-alleys.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-smoky-hollow-alleys.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#181 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "SIERRA & ARENA ST"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "VAULT"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

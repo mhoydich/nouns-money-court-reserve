@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #187/200 \u00b7 Redondo King Harbor",
+  "description": "Working South Bay harbor where outrigger canoes launch at dawn past the breakwater. (REDONDO BEACH \u2014 Tier: UNCOMMON)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-king-harbor.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-king-harbor.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-king-harbor.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#187 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "REDONDO BEACH"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "UNCOMMON"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

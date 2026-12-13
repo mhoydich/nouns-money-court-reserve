@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #192/200 \u00b7 El Porto Surf Break",
+  "description": "Just south of the El Segundo border \u2014 punchy beach-break peaks from the underwater canyon. (NORTH MANHATTAN \u2014 Tier: RARE)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-el-porto-break.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-el-porto-break.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-el-porto-break.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#192 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "NORTH MANHATTAN"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "RARE"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

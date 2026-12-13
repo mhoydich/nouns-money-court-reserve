@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #188/200 \u00b7 Point Vicente Lighthouse",
+  "description": "White stucco lighthouse perched high on the Palos Verdes cliffs guiding Pacific mariners since 1926. (RANCHO PALOS VERDES \u2014 Tier: VAULT)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-point-vicente.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-point-vicente.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-point-vicente.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#188 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "RANCHO PALOS VERDES"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "VAULT"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

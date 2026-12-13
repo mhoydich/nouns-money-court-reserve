@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #191/200 \u00b7 Lax Theme Building",
+  "description": "Jet-age Googie masterpiece bordering El Segundo \u2014 retro-futurism cast in white steel and concrete. (1961 GOOGIE ICON \u2014 Tier: VAULT)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-lax-theme-building.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-lax-theme-building.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-lax-theme-building.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#191 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "1961 GOOGIE ICON"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "VAULT"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

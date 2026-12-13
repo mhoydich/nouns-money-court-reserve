@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #199/200 \u00b7 Twenty-One Years & Counting \u00b7 Morgan",
+  "description": "The companion bicentennial dedication to Note #001 \u2014 twenty-plus years of laughter, courts, and home. (FOREVER MIXED DOUBLES \u2014 Tier: ICON)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/chase-morgan-21.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/chase-morgan-21.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/chase-morgan-21.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#199 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "FOREVER MIXED DOUBLES"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "ICON"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #182/200 \u00b7 The Lakes At El Segundo",
+  "description": "South Bay twilight wedges under the floodlights with jets climbing over the Pacific. (400 S SEPULVEDA BLVD \u2014 Tier: UNCOMMON)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-the-lakes-golf.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-the-lakes-golf.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-the-lakes-golf.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#182 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "400 S SEPULVEDA BLVD"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "UNCOMMON"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

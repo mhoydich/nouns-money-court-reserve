@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #186/200 \u00b7 Hermosa Beach Pier",
+  "description": "Two square miles of sand, beach volleyball legends, and warm summer evenings on Pier Ave. (HERMOSA BEACH \u2014 Tier: RARE)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-hermosa-pier.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-hermosa-pier.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-hermosa-pier.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#186 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "HERMOSA BEACH"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "RARE"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

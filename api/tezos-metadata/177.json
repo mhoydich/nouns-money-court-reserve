@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #178/200 \u00b7 El Segundo Public Library",
+  "description": "Beloved civic sanctuary overlooking Library Park \u2014 free knowledge, local history, and summer concerts. (111 W MARIPOSA AVE \u2014 Tier: UNCOMMON)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-public-library.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-public-library.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-public-library.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#178 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "111 W MARIPOSA AVE"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "UNCOMMON"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

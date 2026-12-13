@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #177/200 \u00b7 El Segundo Beach & Strand",
+  "description": "Wide-open South Bay surf, marine-layer dawns, and salt air five minutes west of Main Street. (VISTA DEL MAR \u2014 Tier: RARE)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-beach-strand.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-beach-strand.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-beach-strand.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#177 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "VISTA DEL MAR"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "RARE"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

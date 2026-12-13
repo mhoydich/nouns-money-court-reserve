@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #194/200 \u00b7 Aviation Blvd Spirit",
+  "description": "From Douglas Aircraft to modern orbital startups \u2014 El Segundo builds things that fly. (EL SEGUNDO AEROSPACE \u2014 Tier: ICON)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-aerospace-corridor.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-aerospace-corridor.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-aerospace-corridor.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#194 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "EL SEGUNDO AEROSPACE"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "ICON"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

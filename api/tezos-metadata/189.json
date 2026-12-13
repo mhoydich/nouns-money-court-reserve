@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #190/200 \u00b7 Dockweiler Bonfire Pits",
+  "description": "Warm cedar fires right on the sand as evening flights rise over Santa Monica Bay. (PACIFIC DUSK \u2014 Tier: COMMON)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-dockweiler-bonfire.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-dockweiler-bonfire.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-dockweiler-bonfire.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#190 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "PACIFIC DUSK"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "COMMON"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

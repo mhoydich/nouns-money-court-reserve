@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #193/200 \u00b7 Malaga Cove Plaza",
+  "description": "Quiet eucalyptus-scented plaza overlooking the entire Santa Monica Bay curve. (PALOS VERDES ESTATES \u2014 Tier: VAULT)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-malaga-cove.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-malaga-cove.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-malaga-cove.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#193 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "PALOS VERDES ESTATES"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "VAULT"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

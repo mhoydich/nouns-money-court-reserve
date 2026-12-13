@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #189/200 \u00b7 The Strand Bike Path",
+  "description": "From El Segundo past Manhattan, Hermosa, and Redondo \u2014 the greatest coastal ribbon in California. (22 MILES COASTAL \u2014 Tier: ICON)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-the-strand-22.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-the-strand-22.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-the-strand-22.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#189 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "22 MILES COASTAL"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "ICON"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

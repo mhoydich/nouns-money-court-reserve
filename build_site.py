@@ -170,6 +170,16 @@ if os.path.exists(ES50_MANIFEST):
             CATALOG["notes"].append(en)
     print(f"Merged El Segundo 50 Actuals manifest -> Total catalog notes: {len(CATALOG['notes'])} | Reverses: {len(CATALOG['reverses'])}")
 
+BICENT_MANIFEST = os.path.join(SITE_DIR, "scripts", "bicentennial_26_manifest.json")
+if os.path.exists(BICENT_MANIFEST):
+    with open(BICENT_MANIFEST) as bf:
+        extra_200 = json.load(bf)
+    existing_ids = {n["id"] for n in CATALOG["notes"]}
+    for en in extra_200:
+        if en["id"] not in existing_ids:
+            CATALOG["notes"].append(en)
+    print(f"Merged Bicentennial 26 manifest -> Total catalog notes: {len(CATALOG['notes'])} | Reverses: {len(CATALOG['reverses'])}")
+
 with open(os.path.join(SITE_DIR, "catalog.json"), "w") as f:
     json.dump(CATALOG, f, indent=2)
 

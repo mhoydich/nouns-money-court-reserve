@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #183/200 \u00b7 Zimmerman Auto Museum",
+  "description": "Where visitors don't just look at vintage Packards and Mustangs \u2014 they ride in them on Sundays. (610 LAIRPORT ST \u2014 Tier: VAULT)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-auto-driving-museum.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-auto-driving-museum.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-auto-driving-museum.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#183 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "610 LAIRPORT ST"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "VAULT"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

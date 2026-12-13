@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #197/200 \u00b7 Crane 100% Cotton Press Proof",
+  "description": "Pressman's proof celebrating real ink pressed into 100% cotton-rag paper you can snap between your fingers. (32LB LINEN \u00b7 300 DPI \u2014 Tier: RARE)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/chase-crane-cotton-proof.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/chase-crane-cotton-proof.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/chase-crane-cotton-proof.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#197 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "32LB LINEN \u00b7 300 DPI"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "RARE"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

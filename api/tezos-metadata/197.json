@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #198/200 \u00b7 Tezos Fa2 Bicentennial Ledger",
+  "description": "Bridging tactile cotton banknotes to energy-efficient Tezos FA2 permanence and Kukai Sign-In. (200 ON-CHAIN PLATES \u2014 Tier: VAULT)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/chase-tezos-bicentennial.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/chase-tezos-bicentennial.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/chase-tezos-bicentennial.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#198 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "200 ON-CHAIN PLATES"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "VAULT"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

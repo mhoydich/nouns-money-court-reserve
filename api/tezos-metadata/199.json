@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #200/200 \u00b7 Bicentennial Reserve \u00b7 Note #200",
+  "description": "The 200th plate of the Nouns Money Bicentennial Archive \u2014 El Segundo's 5.5 square miles in cotton and ink. (EL SEGUNDO, CA \u00b7 90245 \u2014 Tier: ICON)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/bicentennial-200-mh.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/bicentennial-200-mh.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/bicentennial-200-mh.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#200 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "EL SEGUNDO, CA \u00b7 90245"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "ICON"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

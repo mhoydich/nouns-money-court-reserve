@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #175/200 \u00b7 El Segundo Rec Park",
+  "description": "The beating heart of El Segundo athletics at 401 Sheldon Street \u2014 where crisp cotton court notes first changed hands. (401 SHELDON ST \u2014 Tier: ICON)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-rec-park-courts.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-rec-park-courts.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-rec-park-courts.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#175 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "401 SHELDON ST"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "ICON"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

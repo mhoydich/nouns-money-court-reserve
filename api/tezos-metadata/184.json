@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #185/200 \u00b7 Manhattan Beach Pier",
+  "description": "Classic concrete pier jutting into the Pacific \u2014 morning surfers, sunset walkers, and volleyball courts. (MANHATTAN BEACH \u2014 Tier: ICON)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-manhattan-pier.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-manhattan-pier.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/sb-manhattan-pier.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#185 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "MANHATTAN BEACH"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "ICON"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

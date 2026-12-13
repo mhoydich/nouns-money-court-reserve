@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #184/200 \u00b7 Blue Butterfly Preserve",
+  "description": "Coastal buckwheat dunes protecting El Segundo's iridescent blue butterfly namesake. (LAX COASTAL DUNES \u2014 Tier: ICON)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-blue-butterfly-dunes.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-blue-butterfly-dunes.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/es-blue-butterfly-dunes.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#184 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "LAX COASTAL DUNES"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "ICON"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

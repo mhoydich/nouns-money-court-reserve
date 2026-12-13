@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #195/200 \u00b7 Glassine Blind-Pack Golden Ticket",
+  "description": "Tucked into 1 of every 50 wax-sealed glassine blind packs \u2014 the ultimate South Bay treasure hunt. (EL SEGUNDO 50 CHASE \u2014 Tier: ICON)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/chase-golden-ticket.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/chase-golden-ticket.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/chase-golden-ticket.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#195 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "EL SEGUNDO 50 CHASE"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "ICON"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Nouns Money Bicentennial #196/200 \u00b7 Main Street Atm Genesis Key",
+  "description": "Commemorating the first physical Nouns Money Main Street ATM dispenser built in El Segundo. (SERIAL ATM-001 \u00b7 PULOON \u2014 Tier: VAULT)",
+  "symbol": "NMONEY",
+  "decimals": 0,
+  "artifactUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/chase-atm-genesis.webp",
+  "displayUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/chase-atm-genesis.jpg",
+  "thumbnailUri": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/chase-atm-genesis.webp",
+  "attributes": [
+    {
+      "name": "Series",
+      "value": "Bicentennial 200 \u00b7 South Bay & El Segundo"
+    },
+    {
+      "name": "Plate",
+      "value": "#196 / 200"
+    },
+    {
+      "name": "Location",
+      "value": "SERIAL ATM-001 \u00b7 PULOON"
+    },
+    {
+      "name": "Rarity Tier",
+      "value": "VAULT"
+    },
+    {
+      "name": "Issuer",
+      "value": "MH \u00b7 The Hoydich Press"
+    }
+  ]
+}
