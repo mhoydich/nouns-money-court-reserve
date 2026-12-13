@@ -1,6 +1,6 @@
 {
   "schema": "pointcast.unfurl-shrines/v2",
-  "count": 176,
+  "count": 202,
   "shrines": [
     {
       "slug": "nouns-money-court-reserve",
@@ -1757,162 +1757,240 @@
       "serial": "ES50-50-2027",
       "reverse": "back-first-light",
       "kind": "page"
+    },
+    {
+      "slug": "es-rec-park-courts",
+      "title": "El Segundo Rec Park \u00b7 #175/200 \u2014 Nouns Money",
+      "description": "The beating heart of El Segundo athletics at 401 Sheldon Street \u2014 where crisp cotton court notes first changed hands.",
+      "og_image": "/assets/og/es-rec-park-courts.jpg",
+      "serial": "NM-175-2027",
+      "denom": "10",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "es-farmers-market",
+      "title": "El Segundo Farmers Market \u00b7 #176/200 \u2014 Nouns Money",
+      "description": "Weekly Main Street ritual of stone fruit, warm sourdough, live acoustic music, and neighbors catching up.",
+      "og_image": "/assets/og/es-farmers-market.jpg",
+      "serial": "NM-176-2027",
+      "denom": "5",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "es-beach-strand",
+      "title": "El Segundo Beach & Strand \u00b7 #177/200 \u2014 Nouns Money",
+      "description": "Wide-open South Bay surf, marine-layer dawns, and salt air five minutes west of Main Street.",
+      "og_image": "/assets/og/es-beach-strand.jpg",
+      "serial": "NM-177-2027",
+      "denom": "20",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "es-public-library",
+      "title": "El Segundo Public Library \u00b7 #178/200 \u2014 Nouns Money",
+      "description": "Beloved civic sanctuary overlooking Library Park \u2014 free knowledge, local history, and summer concerts.",
+      "og_image": "/assets/og/es-public-library.jpg",
+      "serial": "NM-178-2027",
+      "denom": "5",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "es-water-tower",
+      "title": "El Segundo Water Tower \u00b7 #179/200 \u2014 Nouns Money",
+      "description": "Standing watch over El Segundo's 5.5 square miles \u2014 an unmistakable dusk landmark from every court in town.",
+      "og_image": "/assets/og/es-water-tower.jpg",
+      "serial": "NM-179-2027",
+      "denom": "20",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "es-herald-press",
+      "title": "El Segundo Herald \u00b7 #180/200 \u2014 Nouns Money",
+      "description": "Over a century of El Segundo stories, high school scores, and local civic ink.",
+      "og_image": "/assets/og/es-herald-press.jpg",
+      "serial": "NM-180-2027",
+      "denom": "10",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "es-smoky-hollow-alleys",
+      "title": "Smoky Hollow District \u00b7 #181/200 \u2014 Nouns Money",
+      "description": "Historic brick warehouses reborn as El Segundo's maker, roastery, and hard-tech creative quarter.",
+      "og_image": "/assets/og/es-smoky-hollow-alleys.jpg",
+      "serial": "NM-181-2027",
+      "denom": "20",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "es-the-lakes-golf",
+      "title": "The Lakes At El Segundo \u00b7 #182/200 \u2014 Nouns Money",
+      "description": "South Bay twilight wedges under the floodlights with jets climbing over the Pacific.",
+      "og_image": "/assets/og/es-the-lakes-golf.jpg",
+      "serial": "NM-182-2027",
+      "denom": "10",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "es-auto-driving-museum",
+      "title": "Zimmerman Auto Museum \u00b7 #183/200 \u2014 Nouns Money",
+      "description": "Where visitors don't just look at vintage Packards and Mustangs \u2014 they ride in them on Sundays.",
+      "og_image": "/assets/og/es-auto-driving-museum.jpg",
+      "serial": "NM-183-2027",
+      "denom": "50",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "es-blue-butterfly-dunes",
+      "title": "Blue Butterfly Preserve \u00b7 #184/200 \u2014 Nouns Money",
+      "description": "Coastal buckwheat dunes protecting El Segundo's iridescent blue butterfly namesake.",
+      "og_image": "/assets/og/es-blue-butterfly-dunes.jpg",
+      "serial": "NM-184-2027",
+      "denom": "50",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "sb-manhattan-pier",
+      "title": "Manhattan Beach Pier \u00b7 #185/200 \u2014 Nouns Money",
+      "description": "Classic concrete pier jutting into the Pacific \u2014 morning surfers, sunset walkers, and volleyball courts.",
+      "og_image": "/assets/og/sb-manhattan-pier.jpg",
+      "serial": "NM-185-2027",
+      "denom": "20",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "sb-hermosa-pier",
+      "title": "Hermosa Beach Pier \u00b7 #186/200 \u2014 Nouns Money",
+      "description": "Two square miles of sand, beach volleyball legends, and warm summer evenings on Pier Ave.",
+      "og_image": "/assets/og/sb-hermosa-pier.jpg",
+      "serial": "NM-186-2027",
+      "denom": "20",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "sb-king-harbor",
+      "title": "Redondo King Harbor \u00b7 #187/200 \u2014 Nouns Money",
+      "description": "Working South Bay harbor where outrigger canoes launch at dawn past the breakwater.",
+      "og_image": "/assets/og/sb-king-harbor.jpg",
+      "serial": "NM-187-2027",
+      "denom": "20",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "sb-point-vicente",
+      "title": "Point Vicente Lighthouse \u00b7 #188/200 \u2014 Nouns Money",
+      "description": "White stucco lighthouse perched high on the Palos Verdes cliffs guiding Pacific mariners since 1926.",
+      "og_image": "/assets/og/sb-point-vicente.jpg",
+      "serial": "NM-188-2027",
+      "denom": "50",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "sb-the-strand-22",
+      "title": "The Strand Bike Path \u00b7 #189/200 \u2014 Nouns Money",
+      "description": "From El Segundo past Manhattan, Hermosa, and Redondo \u2014 the greatest coastal ribbon in California.",
+      "og_image": "/assets/og/sb-the-strand-22.jpg",
+      "serial": "NM-189-2027",
+      "denom": "22",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "sb-dockweiler-bonfire",
+      "title": "Dockweiler Bonfire Pits \u00b7 #190/200 \u2014 Nouns Money",
+      "description": "Warm cedar fires right on the sand as evening flights rise over Santa Monica Bay.",
+      "og_image": "/assets/og/sb-dockweiler-bonfire.jpg",
+      "serial": "NM-190-2027",
+      "denom": "10",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "sb-lax-theme-building",
+      "title": "Lax Theme Building \u00b7 #191/200 \u2014 Nouns Money",
+      "description": "Jet-age Googie masterpiece bordering El Segundo \u2014 retro-futurism cast in white steel and concrete.",
+      "og_image": "/assets/og/sb-lax-theme-building.jpg",
+      "serial": "NM-191-2027",
+      "denom": "100",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "sb-el-porto-break",
+      "title": "El Porto Surf Break \u00b7 #192/200 \u2014 Nouns Money",
+      "description": "Just south of the El Segundo border \u2014 punchy beach-break peaks from the underwater canyon.",
+      "og_image": "/assets/og/sb-el-porto-break.jpg",
+      "serial": "NM-192-2027",
+      "denom": "10",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "sb-malaga-cove",
+      "title": "Malaga Cove Plaza \u00b7 #193/200 \u2014 Nouns Money",
+      "description": "Quiet eucalyptus-scented plaza overlooking the entire Santa Monica Bay curve.",
+      "og_image": "/assets/og/sb-malaga-cove.jpg",
+      "serial": "NM-193-2027",
+      "denom": "50",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "sb-aerospace-corridor",
+      "title": "Aviation Blvd Spirit \u00b7 #194/200 \u2014 Nouns Money",
+      "description": "From Douglas Aircraft to modern orbital startups \u2014 El Segundo builds things that fly.",
+      "og_image": "/assets/og/sb-aerospace-corridor.jpg",
+      "serial": "NM-194-2027",
+      "denom": "100",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "chase-golden-ticket",
+      "title": "Glassine Blind-Pack Golden Ticket \u00b7 #195/200 \u2014 Nouns Money",
+      "description": "Tucked into 1 of every 50 wax-sealed glassine blind packs \u2014 the ultimate South Bay treasure hunt.",
+      "og_image": "/assets/og/chase-golden-ticket.jpg",
+      "serial": "NM-195-2027",
+      "denom": "500",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "chase-atm-genesis",
+      "title": "Main Street Atm Genesis Key \u00b7 #196/200 \u2014 Nouns Money",
+      "description": "Commemorating the first physical Nouns Money Main Street ATM dispenser built in El Segundo.",
+      "og_image": "/assets/og/chase-atm-genesis.jpg",
+      "serial": "NM-196-2027",
+      "denom": "100",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "chase-crane-cotton-proof",
+      "title": "Crane 100% Cotton Press Proof \u00b7 #197/200 \u2014 Nouns Money",
+      "description": "Pressman's proof celebrating real ink pressed into 100% cotton-rag paper you can snap between your fingers.",
+      "og_image": "/assets/og/chase-crane-cotton-proof.jpg",
+      "serial": "NM-197-2027",
+      "denom": "100",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "chase-tezos-bicentennial",
+      "title": "Tezos Fa2 Bicentennial Ledger \u00b7 #198/200 \u2014 Nouns Money",
+      "description": "Bridging tactile cotton banknotes to energy-efficient Tezos FA2 permanence and Kukai Sign-In.",
+      "og_image": "/assets/og/chase-tezos-bicentennial.jpg",
+      "serial": "NM-198-2027",
+      "denom": "200",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "chase-morgan-21",
+      "title": "Twenty-One Years & Counting \u00b7 Morgan \u00b7 #199/200 \u2014 Nouns Money",
+      "description": "The companion bicentennial dedication to Note #001 \u2014 twenty-plus years of laughter, courts, and home.",
+      "og_image": "/assets/og/chase-morgan-21.jpg",
+      "serial": "NM-199-2027",
+      "denom": "21+",
+      "category": "bicentennial_200"
+    },
+    {
+      "slug": "bicentennial-200-mh",
+      "title": "Bicentennial Reserve \u00b7 Note #200 \u00b7 #200/200 \u2014 Nouns Money",
+      "description": "The 200th plate of the Nouns Money Bicentennial Archive \u2014 El Segundo's 5.5 square miles in cotton and ink.",
+      "og_image": "/assets/og/bicentennial-200-mh.jpg",
+      "serial": "NM-200-2027",
+      "denom": "200",
+      "category": "bicentennial_200"
     }
-  ],
-  "es-rec-park-courts": {
-    "title": "El Segundo Rec Park \u00b7 #175/200 \u2014 Nouns Money",
-    "description": "The beating heart of El Segundo athletics at 401 Sheldon Street \u2014 where crisp cotton court notes first changed hands.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-rec-park-courts.jpg",
-    "serial": "NM-175-2027"
-  },
-  "es-farmers-market": {
-    "title": "El Segundo Farmers Market \u00b7 #176/200 \u2014 Nouns Money",
-    "description": "Weekly Main Street ritual of stone fruit, warm sourdough, live acoustic music, and neighbors catching up.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-farmers-market.jpg",
-    "serial": "NM-176-2027"
-  },
-  "es-beach-strand": {
-    "title": "El Segundo Beach & Strand \u00b7 #177/200 \u2014 Nouns Money",
-    "description": "Wide-open South Bay surf, marine-layer dawns, and salt air five minutes west of Main Street.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-beach-strand.jpg",
-    "serial": "NM-177-2027"
-  },
-  "es-public-library": {
-    "title": "El Segundo Public Library \u00b7 #178/200 \u2014 Nouns Money",
-    "description": "Beloved civic sanctuary overlooking Library Park \u2014 free knowledge, local history, and summer concerts.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-public-library.jpg",
-    "serial": "NM-178-2027"
-  },
-  "es-water-tower": {
-    "title": "El Segundo Water Tower \u00b7 #179/200 \u2014 Nouns Money",
-    "description": "Standing watch over El Segundo's 5.5 square miles \u2014 an unmistakable dusk landmark from every court in town.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-water-tower.jpg",
-    "serial": "NM-179-2027"
-  },
-  "es-herald-press": {
-    "title": "El Segundo Herald \u00b7 #180/200 \u2014 Nouns Money",
-    "description": "Over a century of El Segundo stories, high school scores, and local civic ink.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-herald-press.jpg",
-    "serial": "NM-180-2027"
-  },
-  "es-smoky-hollow-alleys": {
-    "title": "Smoky Hollow District \u00b7 #181/200 \u2014 Nouns Money",
-    "description": "Historic brick warehouses reborn as El Segundo's maker, roastery, and hard-tech creative quarter.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-smoky-hollow-alleys.jpg",
-    "serial": "NM-181-2027"
-  },
-  "es-the-lakes-golf": {
-    "title": "The Lakes At El Segundo \u00b7 #182/200 \u2014 Nouns Money",
-    "description": "South Bay twilight wedges under the floodlights with jets climbing over the Pacific.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-the-lakes-golf.jpg",
-    "serial": "NM-182-2027"
-  },
-  "es-auto-driving-museum": {
-    "title": "Zimmerman Auto Museum \u00b7 #183/200 \u2014 Nouns Money",
-    "description": "Where visitors don't just look at vintage Packards and Mustangs \u2014 they ride in them on Sundays.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-auto-driving-museum.jpg",
-    "serial": "NM-183-2027"
-  },
-  "es-blue-butterfly-dunes": {
-    "title": "Blue Butterfly Preserve \u00b7 #184/200 \u2014 Nouns Money",
-    "description": "Coastal buckwheat dunes protecting El Segundo's iridescent blue butterfly namesake.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/es-blue-butterfly-dunes.jpg",
-    "serial": "NM-184-2027"
-  },
-  "sb-manhattan-pier": {
-    "title": "Manhattan Beach Pier \u00b7 #185/200 \u2014 Nouns Money",
-    "description": "Classic concrete pier jutting into the Pacific \u2014 morning surfers, sunset walkers, and volleyball courts.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-manhattan-pier.jpg",
-    "serial": "NM-185-2027"
-  },
-  "sb-hermosa-pier": {
-    "title": "Hermosa Beach Pier \u00b7 #186/200 \u2014 Nouns Money",
-    "description": "Two square miles of sand, beach volleyball legends, and warm summer evenings on Pier Ave.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-hermosa-pier.jpg",
-    "serial": "NM-186-2027"
-  },
-  "sb-king-harbor": {
-    "title": "Redondo King Harbor \u00b7 #187/200 \u2014 Nouns Money",
-    "description": "Working South Bay harbor where outrigger canoes launch at dawn past the breakwater.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-king-harbor.jpg",
-    "serial": "NM-187-2027"
-  },
-  "sb-point-vicente": {
-    "title": "Point Vicente Lighthouse \u00b7 #188/200 \u2014 Nouns Money",
-    "description": "White stucco lighthouse perched high on the Palos Verdes cliffs guiding Pacific mariners since 1926.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-point-vicente.jpg",
-    "serial": "NM-188-2027"
-  },
-  "sb-the-strand-22": {
-    "title": "The Strand Bike Path \u00b7 #189/200 \u2014 Nouns Money",
-    "description": "From El Segundo past Manhattan, Hermosa, and Redondo \u2014 the greatest coastal ribbon in California.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-the-strand-22.jpg",
-    "serial": "NM-189-2027"
-  },
-  "sb-dockweiler-bonfire": {
-    "title": "Dockweiler Bonfire Pits \u00b7 #190/200 \u2014 Nouns Money",
-    "description": "Warm cedar fires right on the sand as evening flights rise over Santa Monica Bay.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-dockweiler-bonfire.jpg",
-    "serial": "NM-190-2027"
-  },
-  "sb-lax-theme-building": {
-    "title": "Lax Theme Building \u00b7 #191/200 \u2014 Nouns Money",
-    "description": "Jet-age Googie masterpiece bordering El Segundo \u2014 retro-futurism cast in white steel and concrete.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-lax-theme-building.jpg",
-    "serial": "NM-191-2027"
-  },
-  "sb-el-porto-break": {
-    "title": "El Porto Surf Break \u00b7 #192/200 \u2014 Nouns Money",
-    "description": "Just south of the El Segundo border \u2014 punchy beach-break peaks from the underwater canyon.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-el-porto-break.jpg",
-    "serial": "NM-192-2027"
-  },
-  "sb-malaga-cove": {
-    "title": "Malaga Cove Plaza \u00b7 #193/200 \u2014 Nouns Money",
-    "description": "Quiet eucalyptus-scented plaza overlooking the entire Santa Monica Bay curve.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-malaga-cove.jpg",
-    "serial": "NM-193-2027"
-  },
-  "sb-aerospace-corridor": {
-    "title": "Aviation Blvd Spirit \u00b7 #194/200 \u2014 Nouns Money",
-    "description": "From Douglas Aircraft to modern orbital startups \u2014 El Segundo builds things that fly.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/sb-aerospace-corridor.jpg",
-    "serial": "NM-194-2027"
-  },
-  "chase-golden-ticket": {
-    "title": "Glassine Blind-Pack Golden Ticket \u00b7 #195/200 \u2014 Nouns Money",
-    "description": "Tucked into 1 of every 50 wax-sealed glassine blind packs \u2014 the ultimate South Bay treasure hunt.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/chase-golden-ticket.jpg",
-    "serial": "NM-195-2027"
-  },
-  "chase-atm-genesis": {
-    "title": "Main Street Atm Genesis Key \u00b7 #196/200 \u2014 Nouns Money",
-    "description": "Commemorating the first physical Nouns Money Main Street ATM dispenser built in El Segundo.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/chase-atm-genesis.jpg",
-    "serial": "NM-196-2027"
-  },
-  "chase-crane-cotton-proof": {
-    "title": "Crane 100% Cotton Press Proof \u00b7 #197/200 \u2014 Nouns Money",
-    "description": "Pressman's proof celebrating real ink pressed into 100% cotton-rag paper you can snap between your fingers.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/chase-crane-cotton-proof.jpg",
-    "serial": "NM-197-2027"
-  },
-  "chase-tezos-bicentennial": {
-    "title": "Tezos Fa2 Bicentennial Ledger \u00b7 #198/200 \u2014 Nouns Money",
-    "description": "Bridging tactile cotton banknotes to energy-efficient Tezos FA2 permanence and Kukai Sign-In.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/chase-tezos-bicentennial.jpg",
-    "serial": "NM-198-2027"
-  },
-  "chase-morgan-21": {
-    "title": "Twenty-One Years & Counting \u00b7 Morgan \u00b7 #199/200 \u2014 Nouns Money",
-    "description": "The companion bicentennial dedication to Note #001 \u2014 twenty-plus years of laughter, courts, and home.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/chase-morgan-21.jpg",
-    "serial": "NM-199-2027"
-  },
-  "bicentennial-200-mh": {
-    "title": "Bicentennial Reserve \u00b7 Note #200 \u00b7 #200/200 \u2014 Nouns Money",
-    "description": "The 200th plate of the Nouns Money Bicentennial Archive \u2014 El Segundo's 5.5 square miles in cotton and ink.",
-    "image": "https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/bicentennial-200-mh.jpg",
-    "serial": "NM-200-2027"
-  }
+  ]
 }
