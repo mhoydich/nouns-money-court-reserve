@@ -1,6 +1,6 @@
 {
   "schema": "pointcast.unfurl-shrines/v2",
-  "count": 202,
+  "count": 207,
   "shrines": [
     {
       "slug": "nouns-money-court-reserve",
@@ -1991,6 +1991,56 @@
       "serial": "NM-200-2027",
       "denom": "200",
       "category": "bicentennial_200"
+    },
+    {
+      "slug": "froggos-sunday-night-1",
+      "title": "Sunday Night Money \u00b7 $1 The Pond Reserve \u2014 Sunday Night Money",
+      "description": "Pass-it-forward $1 cotton banknote \u2014 deep emerald steel engraving under a crescent moon on Crane linen. Signed MH.",
+      "image": "/assets/og/froggos-sunday-night-1.jpg",
+      "og_image": "/assets/og/froggos-sunday-night-1.jpg",
+      "serial": "FROG-SUN-001",
+      "denom": "1",
+      "category": "froggos_club"
+    },
+    {
+      "slug": "froggos-1710-eva01",
+      "title": "Froggos #1710 \u00b7 objkt Pond Reserve (EVA-01) \u2014 Sunday Night Money",
+      "description": "Swiss-grade violet & acid-mint homage to Froggos #1710 (Rank #423 \u00b7 Tezos objkt & PointCast) with holographic security thread.",
+      "image": "/assets/og/froggos-1710-eva01.jpg",
+      "og_image": "/assets/og/froggos-1710-eva01.jpg",
+      "serial": "TEZ-1710-423",
+      "denom": "1710",
+      "category": "froggos_club"
+    },
+    {
+      "slug": "froggos-club-10",
+      "title": "The Froggos Club \u00b7 10-Hop Appreciation Note \u2014 Sunday Night Money",
+      "description": "Cannot be spent on yourself \u2014 only passed in appreciation. Two engraved frogs passing a golden lily-pad coin across El Segundo.",
+      "image": "/assets/og/froggos-club-10.jpg",
+      "og_image": "/assets/og/froggos-club-10.jpg",
+      "serial": "CLUB-001-MH",
+      "denom": "10",
+      "category": "froggos_club"
+    },
+    {
+      "slug": "froggos-midnight-5",
+      "title": "Midnight Lily Pad \u00b7 $5 Sunday Night Money \u2014 Sunday Night Money",
+      "description": "Lantern-lit California coastal pond chorus \u2014 five hops for the neighbor, barista, or friend who made your week.",
+      "image": "/assets/og/froggos-midnight-5.jpg",
+      "og_image": "/assets/og/froggos-midnight-5.jpg",
+      "serial": "POND-005-2027",
+      "denom": "5",
+      "category": "froggos_club"
+    },
+    {
+      "slug": "froggos-golden-bullfrog-100",
+      "title": "The Golden Bullfrog \u00b7 $100 7-Hop Reserve \u2014 Sunday Night Money",
+      "description": "1928 Gold Certificate inspired bullfrog crowned with a golden lotus \u2014 earned only after completing 7 real local appreciation hops.",
+      "image": "/assets/og/froggos-golden-bullfrog-100.jpg",
+      "og_image": "/assets/og/froggos-golden-bullfrog-100.jpg",
+      "serial": "GOLD-100-7HOP",
+      "denom": "100",
+      "category": "froggos_club"
     }
   ]
 }
