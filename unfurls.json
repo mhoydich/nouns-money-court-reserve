@@ -1,6 +1,6 @@
 {
   "schema": "pointcast.unfurl-shrines/v2",
-  "count": 207,
+  "count": 211,
   "shrines": [
     {
       "slug": "nouns-money-court-reserve",
@@ -2040,6 +2040,46 @@
       "og_image": "/assets/og/froggos-golden-bullfrog-100.jpg",
       "serial": "GOLD-100-7HOP",
       "denom": "100",
+      "category": "froggos_club"
+    },
+    {
+      "slug": "froggos-sunday-coffee-2",
+      "title": "Sunday Morning Coffee Run \u00b7 2 Frogs \u2014 Sunday Night Money",
+      "description": "Espresso-brown & ochre pour-over banknote for the Main Street or Smoky Hollow barista who made your morning. Signed MH.",
+      "image": "/assets/og/froggos-sunday-coffee-2.jpg",
+      "og_image": "/assets/og/froggos-sunday-coffee-2.jpg",
+      "serial": "FROG-AM-002",
+      "denom": "2",
+      "category": "froggos_club"
+    },
+    {
+      "slug": "froggos-beach-sunset-20",
+      "title": "El Segundo Strand \u00b7 20 Frogs Pacific Dusk \u2014 Sunday Night Money",
+      "description": "Coastal teal & twilight copper banknote of a Froggo beside a vintage surfboard on El Segundo dunes watching sunset over Santa Monica Bay.",
+      "image": "/assets/og/froggos-beach-sunset-20.jpg",
+      "og_image": "/assets/og/froggos-beach-sunset-20.jpg",
+      "serial": "FROG-SEA-020",
+      "denom": "20",
+      "category": "froggos_club"
+    },
+    {
+      "slug": "froggos-court-doubles-50",
+      "title": "Rec Park Doubles \u00b7 50 Frogs Court Note \u2014 Sunday Night Money",
+      "description": "Court-emerald & brass steel-plate engraving of two Froggos tapping paddles across the Rec Park net under dusk floodlights.",
+      "image": "/assets/og/froggos-court-doubles-50.jpg",
+      "og_image": "/assets/og/froggos-court-doubles-50.jpg",
+      "serial": "FROG-CRT-050",
+      "denom": "50",
+      "category": "froggos_club"
+    },
+    {
+      "slug": "froggos-club-patron-cert",
+      "title": "The Froggos Club \u00b7 Founding Pond Patron Certificate \u2014 Sunday Night Money",
+      "description": "American Bank Note Co. engraved Founding Pond Patron art certificate \u2014 moss-green & copper guilloche border, blind-embossed seal, not legal tender, signed MH.",
+      "image": "/assets/og/froggos-club-patron-cert.jpg",
+      "og_image": "/assets/og/froggos-club-patron-cert.jpg",
+      "serial": "POND-CERT-001",
+      "denom": "ONE (1)",
       "category": "froggos_club"
     }
   ]

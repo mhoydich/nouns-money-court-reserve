@@ -315,30 +315,30 @@
           <p>The back carries a <strong>7-Hop Appreciation Ledger</strong>. Each holder writes who they thanked and passes it on. A 7-hop bill is worth infinitely more than a crisp uncirculated note.</p>
         </div>
         <div class="pillar">
-          <div class="num">03 · SUNDAY NIGHT CLEARING</div>
-          <h3>The 7 PM – Midnight Ritual</h3>
-          <p>Before Monday’s noise hits, Froggos Club members log the week’s hops. The most-appreciated El Segundo spot or neighbor gets featured in next Sunday’s cotton press run.</p>
+          <div class="num">03 · SUNDAY NIGHT RITUAL (CONCEPT)</div>
+          <h3>The 7 PM – Midnight Gathering</h3>
+          <p>A weekly moment to slow down before Monday and notice who made your week better. As physical notes circulate, the Pond is designed to spotlight favorite local counters and neighbors — starting as a simple human habit, with room to grow into printed editions or shared dispatches.</p>
         </div>
         <div class="pillar">
           <div class="num">04 · THE GOLDEN BULLFROG</div>
-          <h3>Unlocked Only by Community</h3>
-          <p>When a physical note completes all 7 hops on Main St, Richmond St, or Smoky Hollow, the final holder scans its QR to mint &amp; claim the <strong>\$100 Golden Bullfrog Reserve</strong>.</p>
+          <h3>A 7-Hop Keepsake — Not an Automated Mint</h3>
+          <p>The <strong>100 Golden Bullfrog</strong> plate is a commemorative art edition designed for notes that complete seven real-world handoffs across El Segundo. No automated on-chain mint or cash redemption is active today — fill all seven lines on paper, share a photo with the Pond, or keep the completed sheet as a one-of-one neighborhood artifact. <em>Not legal tender; open-ended cultural value.</em></p>
         </div>
       </div>
     </section>
 
     <div class="sec-head">
-      <h2>The Froggos &amp; Sunday Night Reserve (Nano Banana 3 Plates)</h2>
+      <h2>The Froggos &amp; Sunday Night Reserve (10 Nano Banana 3 Plates)</h2>
       <span>CLICK ANY NOTE TO FLIP TO THE 7-HOP APPRECIATION LEDGER QR BACK</span>
     </div>
 
     <div class="vault-grid" id="vault-grid"></div>
 
     <section class="pond-box" id="pond-ledger">
-      <div class="kicker">LIVE SUNDAY NIGHT POND LEDGER · LOCAL GRAVITY RELAY</div>
-      <h2 style="margin:0 0 8px;">Pass a Note Across El Segundo (7-Hop Relay)</h2>
-      <p style="margin:0;color:var(--muted);max-width:740px;">
-        Record a real-world appreciation hop on <strong>CLUB-001-MH</strong>. Each hop plays a quiet Cmaj9 pond chime and brings the note one lily pad closer to unlocking <strong>The Golden Bullfrog (\$100)</strong>.
+      <div class="kicker">LOCAL SCRATCHPAD · REHEARSE A 7-HOP RELAY (BROWSER-LOCAL)</div>
+      <h2 style="margin:0 0 8px;">Try Passing a Note Across El Segundo (7-Hop Scratchpad)</h2>
+      <p style="margin:0;color:var(--muted);max-width:760px;">
+        Rehearse a seven-hop relay on <strong>CLUB-001-MH</strong>. Entries stay in your own browser (<code>localStorage</code>) and play a quiet Cmaj9 pond chime — nothing is published or minted on-chain. The first three lines are illustrative examples; clear them anytime to test your own seven-hop chain.
       </p>
 
       <div class="pond-grid">
@@ -384,12 +384,30 @@
     const PLATES = [
       {
         id: 'froggos-sunday-night-1',
-        title: 'Sunday Night Money · $1 The Pond Reserve',
+        title: 'Sunday Night Money · 1 Frog Pond Reserve',
         serial: 'FROG-SUN-001',
         denom: '1 FROG',
         img: '/assets/froggos-sunday-night-1.webp',
         back: '/assets/froggos-ledger-back.webp',
-        story: 'Crisp emerald Crane-cotton $1 banknote engraved under a crescent moon — the everyday pass-it-forward unit of El Segundo.'
+        story: 'Crisp emerald Crane-cotton 1-Frog banknote engraved under a crescent moon — the everyday pass-it-forward unit of El Segundo.'
+      },
+      {
+        id: 'froggos-sunday-coffee-2',
+        title: 'Sunday Morning Coffee Run · 2 Frogs',
+        serial: 'FROG-AM-002',
+        denom: '2 FROGS',
+        img: '/assets/froggos-sunday-coffee-2.webp',
+        back: '/assets/froggos-ledger-back.webp',
+        story: 'Espresso-brown & ochre pour-over banknote for the Main Street or Smoky Hollow barista who made your morning. Signed MH.'
+      },
+      {
+        id: 'froggos-midnight-5',
+        title: 'Midnight Lily Pad · 5 Frogs Sunday Night',
+        serial: 'POND-005-2027',
+        denom: '5 FROGS',
+        img: '/assets/froggos-midnight-5.webp',
+        back: '/assets/froggos-ledger-back.webp',
+        story: 'Paper-lantern twilight pond chorus with ornate golden MH monogram seal — for the neighbor who made your week.'
       },
       {
         id: 'froggos-club-10',
@@ -398,7 +416,34 @@
         denom: '10 HOPS',
         img: '/assets/froggos-club-10.webp',
         back: '/assets/froggos-ledger-back.webp',
-        story: 'Flagship Froggos Club tender: cannot be spent on yourself — only passed across a counter or porch in local appreciation.'
+        story: 'Flagship Froggos Club tender: designed to be passed across a counter or porch in local appreciation, never spent on yourself.'
+      },
+      {
+        id: 'froggos-beach-sunset-20',
+        title: 'El Segundo Strand · 20 Frogs Pacific Dusk',
+        serial: 'FROG-SEA-020',
+        denom: '20 FROGS',
+        img: '/assets/froggos-beach-sunset-20.webp',
+        back: '/assets/froggos-ledger-back.webp',
+        story: 'Coastal teal & twilight copper banknote of a Froggo beside a vintage surfboard on El Segundo dunes watching sunset over Santa Monica Bay.'
+      },
+      {
+        id: 'froggos-court-doubles-50',
+        title: 'Rec Park Doubles · 50 Frogs Court Note',
+        serial: 'FROG-CRT-050',
+        denom: '50 FROGS',
+        img: '/assets/froggos-court-doubles-50.webp',
+        back: '/assets/froggos-ledger-back.webp',
+        story: 'Court-emerald & brass steel-plate engraving of two Froggos tapping paddles across the Rec Park net under dusk floodlights.'
+      },
+      {
+        id: 'froggos-golden-bullfrog-100',
+        title: 'The Golden Bullfrog · 100 Keepsake Plate',
+        serial: 'GOLD-100-7HOP',
+        denom: '100 GOLD',
+        img: '/assets/froggos-golden-bullfrog-100.webp',
+        back: '/assets/froggos-ledger-back.webp',
+        story: '1928 Gold Certificate–inspired art plate created as the commemorative finale for a completed 7-hop paper note. Open-ended cultural value — no cash value or automated claim.'
       },
       {
         id: 'froggos-1710-eva01',
@@ -410,22 +455,13 @@
         story: 'Swiss-grade violet & acid-mint homage to Froggos #1710 (Rank #423 · Tezos objkt & PointCast) with holographic thread.'
       },
       {
-        id: 'froggos-midnight-5',
-        title: 'Midnight Lily Pad · $5 Sunday Night Money',
-        serial: 'POND-005-2027',
-        denom: '5 HOPS',
-        img: '/assets/froggos-midnight-5.webp',
+        id: 'froggos-club-patron-cert',
+        title: 'The Froggos Club · Founding Pond Patron Certificate',
+        serial: 'POND-CERT-001',
+        denom: 'ONE (1)',
+        img: '/assets/froggos-club-patron-cert.webp',
         back: '/assets/froggos-ledger-back.webp',
-        story: 'Paper-lantern twilight pond chorus with ornate golden MH monogram seal — for the neighbor who made your week.'
-      },
-      {
-        id: 'froggos-golden-bullfrog-100',
-        title: 'The Golden Bullfrog · $100 7-Hop Reserve',
-        serial: 'GOLD-100-7HOP',
-        denom: '100 GOLD',
-        img: '/assets/froggos-golden-bullfrog-100.webp',
-        back: '/assets/froggos-ledger-back.webp',
-        story: '1928 Gold Certificate inspired Bullfrog — cannot be bought, only unlocked once a physical Froggos note completes 7 real local hops.'
+        story: 'American Bank Note Co. engraved Founding Pond Patron art certificate — moss-green & copper guilloche border, blind-embossed seal, not legal tender, signed MH.'
       },
       {
         id: 'froggos-ledger-back',
@@ -434,7 +470,7 @@
         denom: '7 LINES',
         img: '/assets/froggos-ledger-back.webp',
         back: '/assets/froggos-club-10.webp',
-        story: 'Every Froggos Club back carries 7 handwritten appreciation lines, a compass-and-lily seal, and a real scannable QR into the Pond.'
+        story: 'Every Froggos Club back carries 7 handwritten appreciation lines, a compass-and-lily seal, and a real scannable QR into /froggos.'
       }
     ];
 
@@ -484,17 +520,17 @@
     }
 
     const DEFAULT_HOPS = [
-      { who: 'Blue Butterfly Coffee · Barista Crew', dist: 'Main Street · 90245', why: 'Remembered the Sunday morning cortado before we even reached the door.' },
-      { who: 'Old Town Music Hall · Projectionist', dist: 'Richmond Street · Old Town', why: 'Kept the 1925 Mighty Wurlitzer singing for a packed Saturday matinee.' },
-      { who: 'Smoky Hollow Roasters · Dale & Team', dist: 'Smoky Hollow', why: 'Shared a fresh Half-Kaf pour-over sample right off the roaster.' }
+      { who: '[Example] Blue Butterfly Coffee · Barista Crew', dist: 'Main Street · 90245', why: 'Remembered the Sunday morning cortado before we even reached the door.' },
+      { who: '[Example] Old Town Music Hall · Projectionist', dist: 'Richmond Street · Old Town', why: 'Kept the 1925 Mighty Wurlitzer singing for a packed Saturday matinee.' },
+      { who: '[Example] Smoky Hollow Roasters · Dale & Team', dist: 'Smoky Hollow', why: 'Shared a fresh Half-Kaf pour-over sample right off the roaster.' }
     ];
     let hops = JSON.parse(localStorage.getItem('froggos_hops_v1') || 'null') || DEFAULT_HOPS.slice();
 
     function renderHops() {
       const done = hops.length >= 7;
       document.getElementById('hop-counter').textContent = done
-        ? '★ 7 / 7 HOPS COMPLETE — GOLDEN BULLFROG UNLOCKED! ★'
-        : `${hops.length} / 7 HOPS COMPLETED`;
+        ? '★ 7 / 7 SAMPLE HOPS LOGGED LOCALLY — GOLDEN BULLFROG KEEPSAKE CONCEPT ★'
+        : `${hops.length} / 7 HOPS LOGGED LOCALLY`;
       let html = '';
       for (let i = 0; i < 7; i++) {
         const h = hops[i];
