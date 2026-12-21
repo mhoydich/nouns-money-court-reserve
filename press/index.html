@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Hoydich Press · New Formats Lab — Stamps, Vertical Notes, Stubs &amp; Struck Tokens · MH</title>
+  <meta name="description" content="Beyond horizontal bills: perforated El Segundo Local Post stamps, vertical Swiss-style 9:16 coastal & court banknotes, engraved concert ticket stubs, and struck brass/silver neighborhood tokens. Signed MH." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="The Hoydich Press · New Formats Lab (Stamps, Vertical Notes, Stubs &amp; Tokens) · MH" />
+  <meta property="og:description" content="Five brand-new tactile physical art formats for El Segundo & the South Bay — collectible specimens with open-ended cultural value." />
+  <meta property="og:image" content="https://nouns-money-court-reserve.mhoydich.workers.dev/assets/og/press-new-formats.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <style>
+    :root {
+      --paper: #f5f0e6;
+      --paper-2: #eae2d2;
+      --ink: #161412;
+      --muted: #5c554a;
+      --accent: #9a3412;
+      --cobalt: #1d4e89;
+      --rule: #d5cbb8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Liberation Serif", serif;
+      line-height: 1.55;
+    }
+    .topbar {
+      border-bottom: 2px solid var(--ink);
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      background: var(--paper-2);
+    }
+    .topbar a {
+      color: var(--ink);
+      text-decoration: none;
+      border: 1px solid var(--ink);
+      padding: 5px 10px;
+    }
+    .topbar a:hover { background: var(--ink); color: var(--paper); }
+    .nav-links { display: flex; gap: 8px; flex-wrap: wrap; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 48px 24px 88px; }
+    .kicker {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      letter-spacing: 0.15em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    h1 { font-size: clamp(34px, 5vw, 56px); line-height: 1.06; margin: 0 0 16px; letter-spacing: -0.02em; }
+    .lead { font-size: 19px; color: var(--muted); max-width: 800px; margin: 0 0 28px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 44px; }
+    .btn {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      padding: 11px 18px;
+      background: var(--ink);
+      color: var(--paper);
+      text-decoration: none;
+      border: 1px solid var(--ink);
+    }
+    .btn.ghost { background: transparent; color: var(--ink); }
+
+    .showcase {
+      display: flex;
+      flex-direction: column;
+      gap: 44px;
+    }
+    .feature-card {
+      background: #fffdf8;
+      border: 1px solid var(--ink);
+      padding: 26px;
+      box-shadow: 0 8px 28px rgba(22, 20, 18, 0.07);
+    }
+    .feature-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 12px;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 12px;
+      margin-bottom: 20px;
+    }
+    .feature-head h2 { margin: 0; font-size: 26px; }
+    .feature-head span {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+    }
+    .feature-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border: 1px solid var(--rule);
+      cursor: zoom-in;
+    }
+    .vert-pair {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+      align-items: start;
+    }
+    .vert-item img {
+      max-height: 680px;
+      width: auto;
+      max-width: 100%;
+      margin: 0 auto;
+    }
+    .caption {
+      margin-top: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .caption p { margin: 0; font-size: 15px; color: var(--muted); max-width: 760px; }
+    .caption a {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      color: var(--cobalt);
+      text-decoration: underline;
+    }
+    .fab-box {
+      margin-top: 56px;
+      background: var(--paper-2);
+      border: 2px solid var(--ink);
+      padding: 32px;
+    }
+    .fab-box h2 { margin-top: 0; font-size: 26px; }
+    .fab-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 16px;
+    }
+    .fab-grid h3 { margin: 0 0 6px; font-size: 16px; }
+    .fab-grid p { margin: 0; font-size: 14px; color: var(--muted); }
+    .sig {
+      margin-top: 48px;
+      text-align: center;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+    }
+    .lightbox {
+      position: fixed; inset: 0; background: rgba(12, 12, 14, 0.92);
+      display: none; align-items: center; justify-content: center;
+      padding: 24px; z-index: 999; cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 96vw; max-height: 92vh; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div><strong>THE HOYDICH PRESS · NEW FORMATS LAB · MH</strong></div>
+    <nav class="nav-links">
+      <a href="/">← 214-Edition Archive</a>
+      <a href="/froggos">🐸 Sunday Night Froggos</a>
+      <a href="/passport">🎟️ Blind-Pack Passport</a>
+      <a href="/elsegundo-50">📍 El Segundo 50</a>
+      <a href="/certificates">📜 Art Stock Certs</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <div class="kicker">EXPERIMENTAL PHYSICAL ART FORMATS · NANO BANANA 3 · EL SEGUNDO 90245</div>
+    <h1>Beyond horizontal bills: stamps, vertical notes, concert stubs &amp; struck tokens.</h1>
+    <p class="lead">
+      Testing four new physical art surfaces for El Segundo &amp; the South Bay — perforated cinderella postage sheets, vertical Swiss-style 9:16 coastal &amp; night-court banknotes, steel-engraved listening-room ticket stubs, and struck brass/silver neighborhood tokens. <em>Collectible art specimens — not legal tender or USPS postage; open-ended cultural value.</em>
+    </p>
+
+    <div class="cta-row">
+      <a class="btn" href="/dist/Hoydich_Press_New_Formats_300DPI.pdf" target="_blank">↓ Download 5-Page Press Proof Folio (PDF)</a>
+      <a class="btn ghost" href="/froggos">Explore Sunday Night Froggos →</a>
+    </div>
+
+    <div class="showcase">
+      <article class="feature-card">
+        <div class="feature-head">
+          <h2>01. El Segundo Local Post — 6-Stamp Perforated Sheet</h2>
+          <span>POST-90245-MH · 1¢ TO 50¢ · CINDERELLA ART STAMPS</span>
+        </div>
+        <img src="/assets/press-es-local-post-stamps.webp" alt="El Segundo Local Post 6-Stamp Sheet" onclick="openLb(this.src)" />
+        <div class="caption">
+          <p>Six intaglio stamps celebrating 5.5 square miles: Water Tower, El Segundo Blue Butterfly, 1925 Cinema &amp; Pipe Organ, Pour-Over Coffee, Pickleball, and Pacific Sunset Wave. Designed for real pinhole-perforated sticker or gummed-cotton sheets.</p>
+          <a href="/n/press-es-local-post-stamps">Open Unfurl Shrine →</a>
+        </div>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-head">
+          <h2>02. Vertical 9:16 Banknotes — Swiss Polymer &amp; Nocturne Architecture</h2>
+          <span>TIDE-010-2027 &amp; CRT-025-2027 · PORTRAIT ORIENTATION</span>
+        </div>
+        <div class="vert-pair">
+          <div class="vert-item">
+            <img src="/assets/press-vertical-pacific-tide-10.webp" alt="Pacific Tide 10 Vertical Note" onclick="openLb(this.src)" />
+            <div class="caption">
+              <p><strong>Pacific Tide · 10</strong> — California brown pelican over Santa Monica Bay tide waveforms (33.92°N 118.42°W) with a holographic vertical security window.</p>
+              <a href="/n/press-vertical-pacific-tide-10">Open Unfurl →</a>
+            </div>
+          </div>
+          <div class="vert-item">
+            <img src="/assets/press-vertical-night-court-25.webp" alt="Rec Park Nocturne 25 Vertical Note" onclick="openLb(this.src)" />
+            <div class="caption">
+              <p><strong>Rec Park Nocturne · 25</strong> — Obsidian &amp; metallic gold architectural banknote of El Segundo’s evening floodlit pickleball courts.</p>
+              <a href="/n/press-vertical-night-court-25">Open Unfurl →</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-head">
+          <h2>03. Admit One — Sunday Night Listening Room Engraved Ticket</h2>
+          <span>SND-1979-MH · PERFORATED TEAR-OFF STUB · ROW A SEAT 07</span>
+        </div>
+        <img src="/assets/press-listening-room-ticket.webp" alt="Sunday Night Listening Room Engraved Ticket" onclick="openLb(this.src)" />
+        <div class="caption">
+          <p>American Bank Note Co.–inspired admission pass for analog vinyl &amp; cinema nights — glowing vacuum tubes, tonearm medallion, and a perforated right-hand collector stub.</p>
+          <a href="/n/press-listening-room-ticket">Open Unfurl Shrine →</a>
+        </div>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-head">
+          <h2>04. Local Commerce Tokens — 4-Coin Brass &amp; Silver Foundry Proof</h2>
+          <span>MINT-90245-MH · 32MM REEDED EDGE · CONCEPT SPECIMEN</span>
+        </div>
+        <img src="/assets/press-local-brass-tokens.webp" alt="El Segundo 4-Coin Brass and Silver Token Proof" onclick="openLb(this.src)" />
+        <div class="caption">
+          <p>Four die-struck 32mm metal token designs in brushed antique brass and satin silver: <strong>One Coffee</strong> (Main St), <strong>One Pint</strong> (El Segundo), <strong>One Game</strong> (Rec Park), and <strong>One Hop</strong> (Froggos Club).</p>
+          <a href="/n/press-local-brass-tokens">Open Unfurl Shrine →</a>
+        </div>
+      </article>
+    </div>
+
+    <section class="fab-box">
+      <h2>How These Actually Get Made (Real-World Small-Batch Specs)</h2>
+      <div class="fab-grid">
+        <div>
+          <h3>Perforated Stamp Sheets</h3>
+          <p>Print on kiss-cut or pinhole-perforated matte cotton adhesive sheets (StickerApp / Moo / local die-cutter). Great for sealing glassine blind packs.</p>
+        </div>
+        <div>
+          <h3>Vertical 9:16 Notes</h3>
+          <p>Sized for phone screens and shirt pockets alike — print on 110lb Crane Lettra or synthetic Yupo polymer for crisp vertical snap.</p>
+        </div>
+        <div>
+          <h3>Perforated Ticket Stubs</h3>
+          <p>Heavy 16pt uncoated cotton cardstock with a micro-perf wheel down the right stub — ideal for small Main Street listening nights or tournaments.</p>
+        </div>
+        <div>
+          <h3>Struck Brass Tokens</h3>
+          <p>Standard 32mm (1.25") custom brass/nickel tokens run ~$1.20–$2.20/coin at 100-piece minimums via US custom mints (Osborne Coinage / TokensDirect).</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="sig">THE HOYDICH PRESS · NEW FORMATS LAB · EL SEGUNDO, CA 90245 · SIGNED MH</div>
+  </main>
+
+  <div class="lightbox" id="lb" onclick="this.classList.remove('open')">
+    <img id="lb-img" src="" alt="Enlarged specimen" />
+  </div>
+  <script>
+    function openLb(src) {
+      document.getElementById('lb-img').src = src;
+      document.getElementById('lb').classList.add('open');
+    }
+  </script>
+</body>
+</html>

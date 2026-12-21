@@ -1,6 +1,6 @@
 {
   "schema": "pointcast.unfurl-shrines/v2",
-  "count": 211,
+  "count": 216,
   "shrines": [
     {
       "slug": "nouns-money-court-reserve",
@@ -2081,6 +2081,56 @@
       "serial": "POND-CERT-001",
       "denom": "ONE (1)",
       "category": "froggos_club"
+    },
+    {
+      "slug": "press-es-local-post-stamps",
+      "title": "El Segundo Local Post \u00b7 6-Stamp Perforated Sheet \u2014 The Hoydich Press",
+      "description": "Six intaglio commemorative stamps on gummed-style cotton paper: Water Tower, Blue Butterfly, 1925 Cinema & Pipe Organ, Pour-Over Coffee, Pickleball, and Pacific Sunset Wave. Collectible cinderella art stamps \u2014 not USPS postage.",
+      "image": "/assets/og/press-es-local-post-stamps.jpg",
+      "og_image": "/assets/og/press-es-local-post-stamps.jpg",
+      "serial": "POST-90245-MH",
+      "denom": "1\u00a2\u201350\u00a2",
+      "category": "press_formats"
+    },
+    {
+      "slug": "press-vertical-pacific-tide-10",
+      "title": "Pacific Tide \u00b7 10 Vertical Swiss-Style Coastal Note \u2014 The Hoydich Press",
+      "description": "Vertical 9:16 polymer-window banknote concept honoring El Segundo's 33.92\u00b0N 118.42\u00b0W coastline \u2014 engraved California brown pelican, tide waveforms, and holographic foil ribbon.",
+      "image": "/assets/og/press-vertical-pacific-tide-10.jpg",
+      "og_image": "/assets/og/press-vertical-pacific-tide-10.jpg",
+      "serial": "TIDE-010-2027",
+      "denom": "10",
+      "category": "press_formats"
+    },
+    {
+      "slug": "press-vertical-night-court-25",
+      "title": "Rec Park Nocturne \u00b7 25 Vertical Architectural Note \u2014 The Hoydich Press",
+      "description": "Vertical 9:16 obsidian-and-gold architectural specimen depicting Rec Park pickleball courts under evening floodlights with electric chartreuse shadow numerals and silver security strip.",
+      "image": "/assets/og/press-vertical-night-court-25.jpg",
+      "og_image": "/assets/og/press-vertical-night-court-25.jpg",
+      "serial": "CRT-025-2027",
+      "denom": "25",
+      "category": "press_formats"
+    },
+    {
+      "slug": "press-listening-room-ticket",
+      "title": "Admit One \u00b7 Sunday Night Listening Room Stub \u2014 The Hoydich Press",
+      "description": "1970s-meets-2027 engraved admission pass with perforated tear-off stub, glowing vacuum tubes, and vinyl tonearm medallion \u2014 'No Phones \u00b7 Good Speakers \u00b7 El Segundo, CA'.",
+      "image": "/assets/og/press-listening-room-ticket.jpg",
+      "og_image": "/assets/og/press-listening-room-ticket.jpg",
+      "serial": "SND-1979-MH",
+      "denom": "ADMIT 1",
+      "category": "press_formats"
+    },
+    {
+      "slug": "press-local-brass-tokens",
+      "title": "El Segundo Local Commerce \u00b7 4-Coin Foundry Proof \u2014 The Hoydich Press",
+      "description": "Numismatic proof plate for four struck antique-brass & satin-silver 32mm neighborhood tokens: One Coffee (Main St), One Pint (El Segundo), One Game (Rec Park), and One Hop (Froggos Club).",
+      "image": "/assets/og/press-local-brass-tokens.jpg",
+      "og_image": "/assets/og/press-local-brass-tokens.jpg",
+      "serial": "MINT-90245-MH",
+      "denom": "4 COINS",
+      "category": "press_formats"
     }
   ]
 }
